@@ -1,0 +1,14 @@
+feature (from app strings),1.2025.007 (Jan 2025) matching strings,1.2025.035 (Feb 2025) matching strings,1.2025.238 (31 Aug 2025) matching strings,1.2026.111 (Apr 2026) matching strings,1.2026.314 (Nov 2026) matching strings
+"In-app advertising interface (sponsored ads, ad history, ad personalisation)",0,0,0,10,21
+Interface text requesting SMS access to find and read text messages,0,0,0,0,4
+Precise-location interface text,0,0,0,5,12
+"Location ""shared with trusted providers"" text",0,0,0,0,1
+Age verification,0,0,0,7,9
+Parental controls and guardian linking,0,0,0,14,19
+Health Connect integration,0,0,0,0,255
+Voice recordings used to train models (opt-in toggle),2,2,2,2,2
+Calendar reading interface text,0,0,0,0,1
+Notification access interface text,0,0,0,0,2
+Shopping and checkout,1,1,114,99,225
+Memory,16,16,31,38,74
+Parental or guardian consent confirmation text,1,1,1,3,1

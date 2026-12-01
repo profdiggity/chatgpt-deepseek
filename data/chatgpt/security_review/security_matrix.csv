@@ -1,0 +1,81 @@
+check,1.2025.007,1.2025.035,1.2025.238,1.2026.111,1.2026.314
+APK signature schemes,v1+v2+v3,v1+v2+v3,v1+v2+v3,v2+v3,v2+v3
+signing certificate (SHA-256 prefix; key),b24f4bfbb3cf293f; rsa 4096,b24f4bfbb3cf293f; rsa 4096,b24f4bfbb3cf293f; rsa 4096,b24f4bfbb3cf293f; rsa 4096,b24f4bfbb3cf293f; rsa 4096
+manifest debuggable,(not set),(not set),(not set),(not set),(not set)
+manifest allowBackup,true,true,false,false,false
+manifest fullBackupContent_xml,<full-backup-content/> ,<full-backup-content/> ,<full-backup-content/> ,<full-backup-content/> ,<full-backup-content/> 
+manifest dataExtractionRules_xml,<data-extraction-rules> <cloud-backup/> </data-extraction-rules> ,<data-extraction-rules> <cloud-backup/> </data-extraction-rules> ,<data-extraction-rules> <cloud-backup/> </data-extraction-rules> ,<data-extraction-rules> <cloud-backup/> </data-extraction-rules> ,<data-extraction-rules> <cloud-backup/> </data-extraction-rules> 
+manifest usesCleartextTraffic,(not set),(not set),(not set),(not set),(not set)
+manifest extractNativeLibs,false,false,false,false,false
+"exported components (unprotected, no permission)",11 (4),11 (4),19 (11),23 (14),31 (20)
+browsable exported activities,2,2,5,7,8
+API referenced: WebView.addJavascriptInterface,2,2,3,4,5
+API referenced: WebSettings.setJavaScriptEnabled,2,2,3,4,5
+API referenced: WebView.setWebContentsDebuggingEnabled,0,0,0,1,1
+API referenced: WebSettings.setAllowFileAccess,0,0,1,2,5
+API referenced: WebSettings.setAllowUniversalAccessFromFileURLs,0,0,0,0,0
+API referenced: WebSettings.setAllowFileAccessFromFileURLs,0,0,0,0,0
+API referenced: SslErrorHandler.proceed,0,0,0,0,0
+API referenced: OkHttp CertificatePinner (Builder.add),0,0,0,0,0
+API referenced: Settings.Secure.getString (e.g. ANDROID_ID),1,1,3,3,4
+API referenced: TelephonyManager.getDeviceId,0,0,0,0,0
+API referenced: TelephonyManager.getImei,0,0,0,0,0
+API referenced: TelephonyManager.getLine1Number,0,0,0,0,0
+API referenced: TelephonyManager.getSubscriberId,0,0,0,0,0
+API referenced: TelephonyManager.getSimOperator,2,1,1,2,2
+API referenced: TelephonyManager.getNetworkOperatorName,0,0,0,0,2
+API referenced: Build.getSerial,0,0,0,0,0
+API referenced: AdvertisingIdClient.getAdvertisingIdInfo,0,0,0,0,0
+API referenced: ClipboardManager.getPrimaryClip,1,2,1,2,3
+API referenced: LocationManager.getLastKnownLocation,2,2,2,1,1
+API referenced: LocationManager.requestLocationUpdates,0,0,0,0,0
+API referenced: FusedLocationProviderClient.getCurrentLocation,0,0,0,0,0
+API referenced: SmsManager.sendTextMessage,0,0,0,0,1
+API referenced: SmsManager.sendMultipartTextMessage,0,0,0,0,1
+API referenced: TelecomManager.placeCall,0,0,0,0,2
+API referenced: AccessibilityService.getRootInActiveWindow,0,0,0,1,0
+API referenced: NotificationListenerService.getActiveNotifications,0,0,0,0,1
+API referenced: MediaProjection.createVirtualDisplay,1,1,1,1,1
+API referenced: AudioRecord.startRecording,1,1,2,3,4
+API referenced: MediaRecorder.start,1,2,2,1,2
+API referenced: Runtime.exec,3,4,4,2,2
+API referenced: DexClassLoader.<init> (dynamic code),0,0,0,0,0
+API referenced: InMemoryDexClassLoader.<init>,0,0,0,0,0
+API referenced: PackageManager.getInstalledPackages,0,0,0,0,0
+API referenced: PackageManager.getInstalledApplications,0,0,0,0,0
+API referenced: Window.setFlags (FLAG_SECURE candidate),1,2,4,4,5
+API referenced: Window.addFlags,2,1,4,4,9
+API referenced: Activity.setRecentsScreenshotEnabled,0,0,0,0,1
+API referenced: View.setFilterTouchesWhenObscured (tapjacking),0,0,0,0,2
+API referenced: KeyGenParameterSpec.Builder (Android Keystore),0,0,0,1,2
+API referenced: BiometricPrompt.authenticate,0,0,0,0,0
+API referenced: IntegrityManager.requestIntegrityToken,0,0,0,0,0
+API referenced: StandardIntegrityManager.prepareIntegrityToken,0,0,0,0,0
+API referenced: InstallReferrerClient.getInstallReferrer,0,0,0,0,0
+API referenced: ContentResolver.query,2,3,4,6,9
+API referenced: HealthConnectClient.readRecords,0,0,0,0,0
+API referenced: WifiManager.getConnectionInfo,0,0,1,1,1
+API referenced: BluetoothAdapter.getBondedDevices,0,0,0,0,1
+API referenced: NfcAdapter.enableReaderMode,0,0,0,0,1
+API referenced: Log.d,5,5,10,1,2
+strings: android_id string,1,1,1,1,1
+strings: ECB cipher mode string,0,0,1,1,1
+strings: DES/RC4 cipher strings,0,0,0,1,3
+strings: MD5 digest string,1,1,1,1,1
+strings: SHA-1 digest string,2,2,2,2,2
+strings: pin-sha256 / sha256/ pin strings,0,0,0,0,0
+strings: root-detection strings,5,5,5,5,5
+strings: emulator-detection strings,3,3,3,3,3
+strings: Frida/hook detection strings,5,5,6,5,6
+strings: sendDefaultPii (Sentry),3,3,3,3,3
+strings: Sentry screenshot/view-hierarchy attachment,5,5,5,5,5
+strings: Session replay masking options,2,4,4,4,4
+strings: Datadog site US1,1,1,1,1,1
+strings: Datadog site EU,1,1,1,1,1
+strings: Segment API host,1,1,1,1,1
+strings: Statsig API host,1,2,2,2,2
+strings: Bitdrift API host,0,0,0,0,1
+strings: chatgpt-staging / dev endpoints,2,2,2,2,3
+strings: http:// third-party URLs,14,14,13,6,17
+custom X509TrustManager / HostnameVerifier implementations,3,3,4,2,1
+WebView onReceivedSslError overrides that call proceed(),0,0,0,0,0

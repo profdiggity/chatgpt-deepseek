@@ -1,0 +1,6 @@
+http://www.eclipse.org/legal/epl-v20.html
+https://developer.android.com/studio/terms.html
+https://developers.google.com/ml-kit/terms
+https://firebase.google.com/support/privacy/init-options
+https://openai.com/privacy/
+https://openai.com/terms/

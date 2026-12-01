@@ -1,0 +1,51 @@
+sdk,vendor,country,category,1.2025.007 classes,1.2025.035 classes,1.2025.238 classes,1.2026.111 classes,1.2026.314 classes
+Segment Analytics,Twilio Segment,US,Analytics,33,33,32,33,63
+Statsig,Statsig (acquired by OpenAI 2025),US,Experimentation / event logging,207,236,284,57,3
+Firebase Cloud Messaging,Google,US,Push messaging,6,6,6,6,6
+Firebase Installations,Google,US,Device installation ID,3,3,3,3,4
+Play Automatic Integrity Protection (pairip),Google,US,Licence check / anti-tamper,28,28,29,40,
+Google Play Billing,Google,US,In-app purchases,4,4,3,3,3
+Google Sign-In / Identity,Google,US,Authentication,6,6,6,6,6
+Android Credential Manager (passkeys),Google,US,Authentication,108,109,122,60,28
+Fused Location Provider,Google,US,Location,1,1,3,3,3
+ML Kit,Google,US,On-device ML,7,7,7,7,8
+FIDO2 / passkeys,Google,US,Authentication,1,1,1,1,11
+Sentry Session Replay,Sentry (Functional Software),US,Session replay,53,50,65,72,109
+Sentry,Sentry (Functional Software),US,"Crash/error reporting, performance",452,489,559,654,815
+Datadog RUM,Datadog,US,Real-user monitoring,1,1,50,51,41
+Datadog (core),Datadog,US,Monitoring,2,2,51,53,46
+RevenueCat,RevenueCat,US,Subscriptions,834,836,1720,2,11
+Persona,Persona Identities,US,"Identity verification (ID, selfie)",1561,1562,1647,1934,1496
+LiveKit (WebRTC fork),LiveKit,US,Real-time voice/video,658,672,684,171,177
+LiveKit,LiveKit,US,Real-time voice/video,18,18,28,,
+Auth0,Okta,US,Authentication,24,24,25,11,
+Lottie,Airbnb (open source),US,Animation,1,1,2,1,6
+OkHttp,Square/Block (open source),US,Networking,1,1,1,1,4
+Ktor,JetBrains (open source),CZ,Networking,46,45,83,1,37
+Apollo GraphQL,Apollo,US,Networking,1,1,1,,
+Coil,open source,-,Image loading,5,5,5,,
+CameraX,Google,US,Camera,63,63,86,96,118
+WorkManager,Google,US,Background work,23,22,20,14,17
+Room,Google,US,Local database,1,1,1,1,1
+Protocol Buffers,Google,US,Serialisation,168,167,167,,15
+Google Maps SDK,Google,US,Maps,,,2,2,1
+Google Places SDK,Google,US,Places,,,2753,2747,
+Stripe Financial Connections,Stripe,US,Bank-account linking,,,32,16,16
+Stripe Link,Stripe,US,Payments,,,102,7,14
+Stripe 3DS2,Stripe,US,Payment authentication,,,21,10,13
+Stripe (core),Stripe,US,Payments,,,650,106,165
+Glide,open source,-,Image loading,,,18,3,
+Media3 / ExoPlayer,Google,US,Media playback,,,6,5,57
+Datadog Tracing,Datadog,US,Tracing,,,,1,1
+Cronet,Google (open source),US,Networking,,,,57,154
+Play Integrity API,Google,US,App/device integrity attestation,,,,,2
+Google ID (Credential Manager),Google,US,Authentication,,,,,1
+Play services tasks,Google,US,Infrastructure,,,,,3
+Health Connect client,Google (Android),US,Health data,,,,,54
+Bitdrift Capture,Bitdrift,US,Observability / session replay,,,,,53
+Plaid Link,Plaid,US,Bank-account linking,,,,,1087
+VGS Collect,Very Good Security,US,Card-data tokenisation,,,,,2
+Model Context Protocol SDK,Open standard,-,Tool connectivity,,,,,2
+Valdi UI framework,Snap Inc. (open source),US,UI framework,,,,,169
+Nimbus JOSE+JWT,Connect2id,BG,Tokens,,,,,9
+Kronos (NTP time),Lyft (open source),US,Time sync,,,,,3

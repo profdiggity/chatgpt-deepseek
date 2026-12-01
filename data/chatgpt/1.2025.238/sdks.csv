@@ -1,0 +1,38 @@
+sdk,vendor,country,category,classes,namespace
+Segment Analytics,Twilio Segment,US,Analytics,32,com.segment.analytics
+Statsig,Statsig (acquired by OpenAI 2025),US,Experimentation / event logging,284,com.statsig
+Firebase Cloud Messaging,Google,US,Push messaging,6,com.google.firebase.messaging
+Firebase Installations,Google,US,Device installation ID,3,com.google.firebase.installations
+Play Automatic Integrity Protection (pairip),Google,US,Licence check / anti-tamper,29,com.pairip
+Google Play Billing,Google,US,In-app purchases,3,com.android.billingclient
+Google Sign-In / Identity,Google,US,Authentication,6,com.google.android.gms.auth.api
+Android Credential Manager (passkeys),Google,US,Authentication,122,androidx.credentials
+Fused Location Provider,Google,US,Location,3,com.google.android.gms.location
+Google Maps SDK,Google,US,Maps,2,com.google.android.gms.maps
+Google Places SDK,Google,US,Places,2753,com.google.android.libraries.places
+ML Kit,Google,US,On-device ML,7,com.google.mlkit
+FIDO2 / passkeys,Google,US,Authentication,1,com.google.android.gms.fido
+Sentry Session Replay,Sentry (Functional Software),US,Session replay,65,io.sentry.android.replay
+Sentry,Sentry (Functional Software),US,"Crash/error reporting, performance",559,io.sentry
+Datadog RUM,Datadog,US,Real-user monitoring,50,com.datadog.android.rum
+Datadog (core),Datadog,US,Monitoring,51,com.datadog
+RevenueCat,RevenueCat,US,Subscriptions,1720,com.revenuecat
+Persona,Persona Identities,US,"Identity verification (ID, selfie)",1647,com.withpersona
+Stripe Financial Connections,Stripe,US,Bank-account linking,32,com.stripe.android.financialconnections
+Stripe Link,Stripe,US,Payments,102,com.stripe.android.link
+Stripe 3DS2,Stripe,US,Payment authentication,21,com.stripe.android.stripe3ds2
+Stripe (core),Stripe,US,Payments,650,com.stripe
+LiveKit (WebRTC fork),LiveKit,US,Real-time voice/video,684,livekit
+LiveKit,LiveKit,US,Real-time voice/video,28,io.livekit
+Auth0,Okta,US,Authentication,25,com.auth0
+Lottie,Airbnb (open source),US,Animation,2,com.airbnb.lottie
+OkHttp,Square/Block (open source),US,Networking,1,okhttp3
+Ktor,JetBrains (open source),CZ,Networking,83,io.ktor
+Apollo GraphQL,Apollo,US,Networking,1,com.apollographql
+Coil,open source,-,Image loading,5,coil
+Glide,open source,-,Image loading,18,com.bumptech.glide
+Media3 / ExoPlayer,Google,US,Media playback,6,androidx.media3
+CameraX,Google,US,Camera,86,androidx.camera
+WorkManager,Google,US,Background work,20,androidx.work
+Room,Google,US,Local database,1,androidx.room
+Protocol Buffers,Google,US,Serialisation,167,com.google.protobuf

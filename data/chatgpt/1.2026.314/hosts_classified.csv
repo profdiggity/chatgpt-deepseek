@@ -1,0 +1,262 @@
+host,organisation,country,role
+.css,,,
+.jpg,,,
+116111.pl,,,
+127.0.0.1,,,
+6884768431e4ba548d58cbf3ad96e4ce@o33249.ingest.sentry.io,Sentry,US,Third party
+a.revenue.cat,RevenueCat,US,Third party
+ab.chatgpt.com,OpenAI,US,First party
+accounts.google.com,Google,US,Third party
+analytics.plaid.com,Plaid,US,Third party
+android.chat.openai.com,OpenAI,US,First party
+aomedia.org,,,
+api-diagnostics.revenuecat.com,RevenueCat,US,Third party
+api-paywalls.revenuecat.com,RevenueCat,US,Third party
+api-production.8-lives-cat.io,RevenueCat,US,Third party
+api.census.gov,US Census Bureau,US,Third party
+api.mapbox.com,Mapbox,US,Third party
+api.openai-staging.com,OpenAI,US,First party
+api.openai.com,OpenAI,US,First party
+api.rc-backup.com,RevenueCat,US,Third party
+api.revenuecat.com,RevenueCat,US,Third party
+api.stripe.com,Stripe,US,Third party
+app.box.com,Box,US,Third party
+auth.api.openai.org,OpenAI,US,First party
+auth.openai.com,OpenAI,US,First party
+auth0.com,Auth0 (Okta),US,Third party
+avatar.com,,,
+aw.api.openai.com,OpenAI,US,First party
+awesomestore.com,,,
+b.stripecdn.com,Stripe,US,Third party
+barnaheill.is,,,
+bornetelefonen.dk,,,
+bzr.openai.com,OpenAI,US,First party
+calendar.google.com,Google,US,Third party
+cdn.jsdelivr.net,,,
+cdn.openai.com,OpenAI,US,First party
+cdn.platform.openai.com,OpenAI,US,First party
+centrumseksueelgeweld.nl,,,
+chat.com,OpenAI,US,First party
+chat.openai.com,OpenAI,US,First party
+chatgpt-staging.com,OpenAI,US,First party
+chatgpt.com,OpenAI,US,First party
+checkout.link.com,Stripe,US,Third party
+childfocus.be,,,
+childhelphotline.org,Child-safety / crisis helpline,INT,Third party
+childhelpline.ru,,,
+childhelplineinternational.org,Child-safety / crisis helpline,INT,Third party
+cislab.cncs.gov.pt,,,
+clients3.google.com,Google,US,Third party
+cloudflare-dns.com,Cloudflare,US,Third party
+codex-cloud-backend.chatgpt.com,OpenAI,US,First party
+codex-cloud-environments.chatgpt.com,OpenAI,US,First party
+crbug.com,,,
+crimessexuais.apav.pt,,,
+csi.hr,,,
+cybertip.ca,Child-safety / crisis helpline,INT,Third party
+datavision.com,,,
+developer.apple.com,Apple,US,Third party
+developers.google.com,Google,US,Third party
+device.payfone.com,Prove (Payfone),US,Third party
+diffs.com,,,
+dinutvei.no,,,
+disno.ch,,,
+docs.github.com,GitHub (Microsoft),US,Third party
+docs.google.com,Google,US,Third party
+docs.revenuecat.com,RevenueCat,US,Third party
+docs.sentry.io,Sentry,US,Third party
+docs.stripe.com,Stripe,US,Third party
+docs.withpersona.com,Persona,US,Third party
+dontoffendindia.org,,,
+drive.google.com,Google,US,Third party
+drossinternets.lv,,,
+dyzurnet.pl,,,
+ecpat.se,Child-safety / crisis helpline,INT,Third party
+ehelp.org.hk,,,
+en.wikipedia.org,Wikimedia,US,Third party
+encrypted-tbn0.gstatic.com,Google,US,Third party
+encrypted-tbn1.gstatic.com,Google,US,Third party
+encrypted-tbn2.gstatic.com,Google,US,Third party
+encrypted-tbn3.gstatic.com,Google,US,Third party
+errors.rev.cat,RevenueCat,US,Third party
+errors.stripe.com,Stripe,US,Third party
+expercom.com,,,
+fastly.4sqi.net,Foursquare,US,Third party
+fbernadet.org,,,
+featureassets.org,Statsig,US,Third party
+fileserviceuploadsperm.blob.core.windows.net,Microsoft Azure,US,Third party
+findahelpline.com,Child-safety / crisis helpline,INT,Third party
+firebase.google.com,Google,US,Third party
+firebaseinstallations.googleapis.com,Google,US,Third party
+fonts.googleapis.com,Google,US,Third party
+fonts.gstatic.com,Google,US,Third party
+form.esafety.gov.au,Child-safety / crisis helpline,INT,Third party
+fsws.gov.mt,,,
+g.co,Google,US,Third party
+github.com,GitHub (Microsoft),US,Third party
+github.githubassets.com,GitHub (Microsoft),US,Third party
+help.openai.com,OpenAI,US,First party
+helpwantedmexico.org,,,
+hooks.stripe.com,Stripe,US,Third party
+hotline.friendlyrunet.ru,Child-safety / crisis helpline,INT,Third party
+hotline.ie,Child-safety / crisis helpline,INT,Third party
+hrabritelefon.hr,,,
+iacrianca.pt,,,
+img.stripecdn.com,Stripe,US,Third party
+inquiry-fallback.withpersona.com,Persona,US,Third party
+issuetracker.google.com,Google,US,Third party
+js.hcaptcha.com,hCaptcha (Intuition Machines),US,Third party
+jsoup.org,,,
+kellimni.com,,,
+kidshelpline.com.au,Child-safety / crisis helpline,INT,Third party
+kidshelpphone.ca,Child-safety / crisis helpline,INT,Third party
+kotl.in,,,
+ktor.io,,,
+levudenvold.dk,,,
+link.com,Stripe,US,Third party
+m.stripe.com,Stripe,US,Third party
+mail.google.com,Google,US,Third party
+meldpunt.offlimits.nl,,,
+mfe.integration.us-exp-api.experiancs.com,Experian,US,Third party
+mfe.prod.us-exp-api.experiancs.com,Experian,US,Third party
+mfe.uat.us-exp-api.experiancs.com,Experian,US,Third party
+napac.org.uk,Child-safety / crisis helpline,INT,Third party
+netsafe.org.nz,Child-safety / crisis helpline,INT,Third party
+netty.io,,,
+nomoredirectory.org,,,
+ogimg.chatgpt.com,OpenAI,US,First party
+oneinfour.ie,,,
+onelink.com,AppsFlyer,US/IL,Third party
+openai.com,OpenAI,US,First party
+oradenet.ro,,,
+pagead2.googlesyndication.com,Google (advertising),US,Third party
+parafilik.cz,,,
+peachpalace.chatgpt.site,OpenAI,US,First party
+persistent.oaistatic.com,OpenAI,US,First party
+picsum.photos,,,
+plaid.com,Plaid,US,Third party
+platform.openai.com,OpenAI,US,First party
+play.google.com,Google,US,Third party
+policies.google.com,Google,US,Third party
+ppm.stripe.com,Stripe,US,Third party
+prevensi.es,,,
+preventell.se,,,
+preventielijn.offlimits.nl,,,
+privacy.openai.com,OpenAI,US,First party
+prodregistryv2.org,Statsig,US,Third party
+production.plaid.com,Plaid,US,Third party
+pzs.hr,,,
+q.stripe.com,Stripe,US,Third party
+r.stripe.com,Stripe,US,Third party
+rainlily.org.hk,,,
+rainn.org,,,
+redbarnet.dk,,,
+report.cybertip.org,Child-safety / crisis helpline,INT,Third party
+report.iwf.org.uk,,,
+resy.com,Resy (American Express),US,Third party
+rev.cat,RevenueCat,US,Third party
+sandbox.plaid.com,Plaid,US,Third party
+sisters-help.ru,,,
+skybridge.oaistatic.com,OpenAI,US,First party
+smalldog.com,,,
+start.1password.com,1Password,CA,Third party
+static.afterpay.com,Afterpay (Block),US,Third party
+status.stripe.com,Stripe,US,Third party
+stigamot.is,,,
+stop-it.savethechildren.it,,,
+stopitnow.be,,,
+stopitnow.org.hk,,,
+stoponline.cz,,,
+stopviolence.gov.mt,,,
+stripe.com,Stripe,US,Third party
+support.stripe.com,Stripe,US,Third party
+t2.gstatic.com,Google,US,Third party
+taktuskrefid.is,,,
+talkingforchange.ca,,,
+telefonulcopilului.ro,,,
+teprotejomexico.org,,,
+tg.withpersona.com,Persona,US,Third party
+troubled-desire.com,,,
+unpkg.com,,,
+uzticibastalrunis.lv,,,
+vedavidus.lt,,,
+vgs-collect-keeper.apps.verygood.systems,Very Good Security,US,Third party
+wcd.gov.in,,,
+webrtc-consumer.withpersona.com,Persona,US,Third party
+withpersona.com,Persona,US,Third party
+workflow.gov.mt,,,
+www.,,,
+www.116111.no,,,
+www.147.ch,,,
+www.1712.be,,,
+www.1800respect.org.au,,,
+www.a,,,
+www.aca.org.hk,,,
+www.adorama.com,Adorama,US,Third party
+www.allianceforeatingdisorders.com,,,
+www.anar.org,,,
+www.apple.com,Apple,US,Third party
+www.arpan.org.in,,,
+www.awel.be,,,
+www.azzurro.it,,,
+www.bestbuy.com,Best Buy,US,Third party
+www.bhphotovideo.com,B&H Photo,US,Third party
+www.bkb.cz,,,
+www.bris.se,,,
+www.brottsofferjouren.se,,,
+www.c,,,
+www.chatgpt.com,OpenAI,US,First party
+www.childline.ie,Child-safety / crisis helpline,INT,Third party
+www.childline.org.uk,Child-safety / crisis helpline,INT,Third party
+www.clickandstop.ch,,,
+www.css,,,
+www.detfinneshjelp.no,,,
+www.eco.de,,,
+www.ftc.go.kr,,,
+www.google.com,Google,US,Third party
+www.googleapis.com,Google,US,Third party
+www.hilfe-portal-missbrauch.de,,,
+www.hortcut,,,
+www.icon,,,
+www.image.url,,,
+www.incibe.es,,,
+www.inhope.org,,,
+www.insight.com,,,
+www.interpretation,,,
+www.iwf.org.uk,,,
+www.kindertelefoon.nl,,,
+www.language=,,,
+www.linkabezpeci.cz,,,
+www.mapbox.com,Mapbox,US,Third party
+www.mll.fi,,,
+www.musas.org.mx,,,
+www.nfm.com,,,
+www.nummergegenkummer.de,,,
+www.opferhilfe-schweiz.ch,,,
+www.pelastakaalapset.fi,,,
+www.protectchildren.ca,,,
+www.psykiatri-regionh.dk,,,
+www.raudikrossinn.is,,,
+www.recent,,,
+www.reddit.com,Reddit,US,Third party
+www.redirectionprogram.com,,,
+www.retedafne.it,,,
+www.riku.fi,,,
+www.safetotalk.nz,,,
+www.saucedemo.com,,,
+www.slf4j.org,,,
+www.stopitnow.org,,,
+www.stopitnow.org.au,,,
+www.stopitnow.org.uk,,,
+www.style=,,,
+www.svarusinternetas.lt,,,
+www.text-decoration,,,
+www.vaikulinija.lt,,,
+www.walmart.com,Walmart,US,Third party
+www.webrtc.org,,,
+www.wencodeuricomponent(,,,
+www.world,,,
+www.years,,,
+www.youtube.com,Google,US,Third party
+youthline.co.nz,,,
+youtrack.jetbrains.com,,,

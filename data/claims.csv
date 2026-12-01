@@ -1,0 +1,14 @@
+id,provider,date_scope,evidence_class,claim,source_keys,limitations
+CL-001,ChatGPT,2025-01 to 2026-11,Android static inventory,permissions 23 to 85 in sampled principal builds,obrien_android_static_comparison_2026,Historical source summary; original APKs not in update
+CL-002,ChatGPT,2026-11,Android manifest,43 Health Connect declarations in 1.2026.314,obrien_android_static_comparison_2026,Not evidence of records read or transmitted
+CL-003,DeepSeek,2025-01 to 2026-11,Android static inventory,permissions 7 to 23 in sampled principal builds,obrien_android_static_comparison_2026,Not equivalent provider privacy measure
+CL-004,DeepSeek,2025-01-27,author network observation,contacts with ByteDance-related services; approximate 30% China-related traffic attributed,obrien_deepseek_thread_2025,Raw per-IP counts do not reproduce a traffic percentage
+CL-005,DeepSeek,2025-01-29,third-party security disclosure,Wiz publicly accessible ClickHouse database containing operational logs,wiz_deepseek_exposure_2025,Exposure not proof additional actors accessed it
+CL-006,DeepSeek,2025,regulatory findings,PIPC documented historical transfers and notice issues,pipc_deepseek_2025,"Korean jurisdiction, period-specific"
+CL-007,ChatGPT,2024-12 to 2026-03,regulatory and judicial record,Italian Garante OpenAI administrative decision subsequently annulled on competence grounds,rome_openai_2026,Not an operative final penalty
+CL-008,Both,2025,third-party transparency study,"FMTI average 58 in 2024, 40 in 2025; disclosure gaps",stanford_fmti_2025,Transparency index not network telemetry
+CL-010,DeepSeek,2025-09,static inventory and Exodus signature,AppLog and monitoring code identified; Pangle scanner label disputed,exodus_deepseek_141_2025;obrien_android_static_comparison_2026,No proof advertising function was active
+CL-011,ChatGPT,2026-11,static network configuration,base-level cleartext prohibited; verygoodproxy.com and emulator hosts named,android_network_security_2026,No observed network contact inferred
+CL-012,DeepSeek,2025-01 to 2026-11,static network configuration,some inspected builds allow cleartext; plain-HTTP endpoint string,obrien_android_static_comparison_2026,Not proof of plaintext traffic
+CL-013,Both,2026,legal analysis,foreign legal findings cannot be automatically transposed into POPIA violations,popia,"Requires actor, operation, duty and evidence"
+CL-014,Both,2026,digital commons analysis,locally deployable weights not equivalent to full FLOSS or sustainable deployment,dpga;deepseek_r1_2025,"Hardware, licence, provenance and governance matter"

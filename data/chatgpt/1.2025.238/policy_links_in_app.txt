@@ -1,0 +1,17 @@
+http://www.eclipse.org/legal/epl-v20.html
+https://cloud.google.com/maps-platform/terms/
+https://developer.android.com/studio/terms.html
+https://developers.google.com/ml-kit/terms
+https://firebase.google.com/support/privacy/init-options
+https://link.com/privacy
+https://link.com/promotion-terms
+https://link.com/terms
+https://link.com/terms/ach-authorization
+https://livekit.io/legal/terms-of-service
+https://openai.com/privacy/
+https://openai.com/terms/
+https://policies.google.com/privacy
+https://stripe.com/au-becs-dd-service-agreement/legal
+https://stripe.com/legal/bacs-direct-debit-guarantee
+https://support.google.com/contributionpolicy/answer/7422880
+https://www.google.com/help/terms_maps/

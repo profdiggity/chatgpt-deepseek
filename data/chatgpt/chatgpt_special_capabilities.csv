@@ -1,0 +1,19 @@
+capability,1.2025.007 (Jan 2025),1.2025.035 (Feb 2025),1.2025.238 (31 Aug 2025),1.2026.111 (Apr 2026),1.2026.314 (Nov 2026)
+Default digital assistant (voice interaction service),,,yes,yes,yes
+Accessibility service,,,,yes,
+Notification listener service,,,,,yes
+Telecom connection service (phone calls),,,,,yes
+Quick settings tile,yes,yes,yes,yes,yes
+Screen capture (media projection foreground service),yes,yes,yes,yes,yes
+Screen-content assist structure,,,,,yes
+Google advertising ID,,,,yes,yes
+Health Connect permissions (count),0,0,0,0,43
+Precise location,,,yes,yes,yes
+Contacts,yes,yes,yes,yes,yes
+Calendar write,,,,,yes
+Send SMS,,,,,yes
+Place and manage phone calls,,,,,yes
+Phone state,,,,,yes
+NFC,,,,,yes
+Bluetooth connect,,,,,yes
+Network security configuration,no custom config; target API 35 default disallows cleartext,no custom config; target API 35 default disallows cleartext,no custom config; target API 36 default disallows cleartext,no custom config; target API 36 default disallows cleartext,cleartext disallowed (explicit)

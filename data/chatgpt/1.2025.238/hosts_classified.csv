@@ -1,0 +1,111 @@
+host,organisation,country,role
+10.0.2.2,,,
+6884768431e4ba548d58cbf3ad96e4ce@o33249.ingest.sentry.io,Sentry,US,Third party
+ab.chatgpt.com,OpenAI,US,First party
+android.chat.openai.com,OpenAI,US,First party
+aomedia.org,,,
+aomediacodec.github.io,,,
+api-diagnostics.revenuecat.com,RevenueCat,US,Third party
+api-paywalls.revenuecat.com,RevenueCat,US,Third party
+api-production.8-lives-cat.io,RevenueCat,US,Third party
+api.mapbox.com,Mapbox,US,Third party
+api.openai.com,OpenAI,US,First party
+api.revenuecat.com,RevenueCat,US,Third party
+api.stripe.com,Stripe,US,Third party
+api.whatsapp.com,Meta,US,Third party
+auth.openai.com,OpenAI,US,First party
+auth0.com,Auth0 (Okta),US,Third party
+b.stripecdn.com,Stripe,US,Third party
+bitbucket.org,,,
+cdn.jsdelivr.net,,,
+cdn.openai.com,OpenAI,US,First party
+chat.com,OpenAI,US,First party
+chatgpt.com,OpenAI,US,First party
+checkout.link.com,Stripe,US,Third party
+chromium.googlesource.com,,,
+cloud.google.com,Google,US,Third party
+cloudflare-dns.com,Cloudflare,US,Third party
+code.google.com,Google,US,Third party
+console.statsig.com,Statsig,US,Third party
+cs.android.com,,,
+datavision.com,,,
+developer.apple.com,Apple,US,Third party
+developers.google.com,Google,US,Third party
+docs.google.com,Google,US,Third party
+docs.revenuecat.com,RevenueCat,US,Third party
+docs.sentry.io,Sentry,US,Third party
+docs.stripe.com,Stripe,US,Third party
+docs.withpersona.com,Persona,US,Third party
+drive.google.com,Google,US,Third party
+en.wikipedia.org,Wikimedia,US,Third party
+encrypted-tbn0.gstatic.com,Google,US,Third party
+encrypted-tbn1.gstatic.com,Google,US,Third party
+encrypted-tbn2.gstatic.com,Google,US,Third party
+encrypted-tbn3.gstatic.com,Google,US,Third party
+errors.rev.cat,RevenueCat,US,Third party
+errors.stripe.com,Stripe,US,Third party
+expercom.com,,,
+fastly.4sqi.net,Foursquare,US,Third party
+featureassets.org,Statsig,US,Third party
+firebase.google.com,Google,US,Third party
+firebaseinstallations.googleapis.com,Google,US,Third party
+foursquare.com,Foursquare,US,Third party
+g.co,Google,US,Third party
+github.com,GitHub (Microsoft),US,Third party
+golang.org,,,
+help.openai.com,OpenAI,US,First party
+hooks.stripe.com,Stripe,US,Third party
+inquiry-fallback.withpersona.com,Persona,US,Third party
+issuetracker.google.com,Google,US,Third party
+jgrapht.sourceforge.net,,,
+js.hcaptcha.com,hCaptcha (Intuition Machines),US,Third party
+js.stripe.com,Stripe,US,Third party
+jsoup.org,,,
+ktor.io,,,
+link.com,Stripe,US,Third party
+livekit.io,LiveKit,US,Third party
+m.stripe.com,Stripe,US,Third party
+manage.auth0.com,Auth0 (Okta),US,Third party
+maps.googleapis.com,Google,US,Third party
+openai.com,OpenAI,US,First party
+opensource.org,,,
+pagead2.googlesyndication.com,Google (advertising),US,Third party
+persistent.oaistatic.com,OpenAI,US,First party
+platform.openai.com,OpenAI,US,First party
+play.google.com,Google,US,Third party
+plus.google.com,Google,US,Third party
+policies.google.com,Google,US,Third party
+prodregistryv2.org,Statsig,US,Third party
+q.stripe.com,Stripe,US,Third party
+r.stripe.com,Stripe,US,Third party
+raw.githubusercontent.com,GitHub (Microsoft),US,Third party
+realtime.chatgpt.com,OpenAI,US,First party
+rev.cat,RevenueCat,US,Third party
+smalldog.com,,,
+source.android.com,,,
+stackoverflow.com,,,
+static.afterpay.com,Afterpay (Block),US,Third party
+stripe.com,Stripe,US,Third party
+support.google.com,Google,US,Third party
+support.stripe.com,Stripe,US,Third party
+t2.gstatic.com,Google,US,Third party
+twitter.com,X Corp,US,Third party
+wa.me,Meta (WhatsApp),US,Third party
+webrtc-consumer.withpersona.com,Persona,US,Third party
+withpersona.com,Persona,US,Third party
+www.adorama.com,Adorama,US,Third party
+www.apple.com,Apple,US,Third party
+www.benusf.com,,,
+www.bestbuy.com,Best Buy,US,Third party
+www.bhphotovideo.com,B&H Photo,US,Third party
+www.eclipse.org,,,
+www.gnu.org,,,
+www.google.com,Google,US,Third party
+www.googleapis.com,Google,US,Third party
+www.insight.com,,,
+www.nfm.com,,,
+www.reddit.com,Reddit,US,Third party
+www.slf4j.org,,,
+www.walmart.com,Walmart,US,Third party
+www.youtube.com,Google,US,Third party
+youtrack.jetbrains.com,,,

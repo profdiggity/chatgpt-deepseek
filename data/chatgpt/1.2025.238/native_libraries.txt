@@ -1,0 +1,10 @@
+libandroidx.graphics.path.so
+libimage_processing_util_jni.so
+libkrisp-audio-sdk.so
+libkrisp_noise_cancellation.so
+liblkjingle_peerconnection_so.so
+libpairipcore.so
+librenderscript-toolkit.so
+libsentry-android.so
+libsentry.so
+libsurface_util_jni.so

@@ -1,0 +1,73 @@
+tag,package,children
+intent,,"[{""name"": ""android.support.customtabs.action.CustomTabsService""}]"
+intent,,"[{""name"": ""android.settings.VIEW_ADVANCED_POWER_USAGE_DETAIL""}, {""scheme"": ""package""}]"
+package,com.onepassword.android,[]
+intent,,"[{""name"": ""android.intent.action.PROCESS_TEXT""}, {""mimeType"": ""text/plain""}]"
+intent,,"[{""name"": ""android.intent.action.SENDTO""}, {""scheme"": ""mailto""}]"
+intent,,"[{""name"": ""android.intent.action.VIEW""}, {""name"": ""android.intent.category.DEFAULT""}, {""mimeType"": ""*/*"", ""scheme"": ""content""}]"
+intent,,"[{""name"": ""androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE""}]"
+intent,,"[{""name"": ""android.intent.action.VIEW_PERMISSION_USAGE""}, {""name"": ""android.intent.category.HEALTH_PERMISSIONS""}]"
+package,com.google.android.apps.healthdata,[]
+intent,,"[{""name"": ""android.intent.action.SENDTO""}, {""scheme"": ""smsto""}]"
+intent,,"[{""name"": ""android.intent.action.SEND""}, {""mimeType"": ""image/*""}]"
+intent,,"[{""name"": ""android.intent.action.SEND""}, {""mimeType"": ""text/plain""}]"
+package,com.google.android.gm,[]
+intent,,"[{""name"": ""android.intent.action.VIEW""}, {""scheme"": ""http""}]"
+intent,,"[{""name"": ""com.whatsapp.intent.action.ENABLE_STICKER_PACK""}]"
+package,com.google.android.apps.maps,[]
+package,com.google.android.contacts,[]
+package,com.google.android.youtube,[]
+package,com.linkedin.android,[]
+package,com.spotify.music,[]
+package,com.ubercab,[]
+package,com.waymo.carapp,[]
+package,me.lyft.android,[]
+intent,,"[{""name"": ""android.intent.action.SET_ALARM""}]"
+intent,,"[{""name"": ""android.intent.action.SHOW_ALARMS""}]"
+intent,,"[{""name"": ""android.intent.action.SET_TIMER""}]"
+intent,,"[{""name"": ""android.intent.action.CREATE_REMINDER""}]"
+provider,,[]
+intent,,"[{""name"": ""android.intent.action.MAIN""}, {""name"": ""android.intent.category.LAUNCHER""}]"
+intent,,"[{""name"": ""android.intent.action.VIEW""}, {""name"": ""android.intent.category.BROWSABLE""}, {""scheme"": ""https""}]"
+package,com.google.android.apps.messaging,[]
+package,com.samsung.android.messaging,[]
+package,com.android.mms,[]
+package,com.instagram.android,[]
+package,com.instagram.lite,[]
+package,com.facebook.orca,[]
+package,com.facebook.mlite,[]
+package,com.facebook.katana,[]
+package,com.whatsapp,[]
+package,com.whatsapp.w4b,[]
+package,org.telegram.messenger,[]
+package,org.thunderdog.challegram,[]
+package,org.thoughtcrime.securesms,[]
+package,com.kakao.talk,[]
+package,com.viber.voip,[]
+package,com.zing.zalo,[]
+package,com.tencent.mm,[]
+package,jp.naver.line.android,[]
+package,com.snapchat.android,[]
+package,com.google.android.gm.lite,[]
+package,com.microsoft.office.outlook,[]
+package,com.samsung.android.email.provider,[]
+package,com.yahoo.mobile.client.android.mail,[]
+package,com.zhiliaoapp.musically,[]
+package,com.ss.android.ugc.trill,[]
+package,com.twitter.android,[]
+package,com.android.vending,[]
+package,com.google.android.gms,[]
+intent,,"[{""name"": ""android.intent.action.VIEW""}, {""name"": ""android.intent.category.BROWSABLE""}]"
+intent,,"[{""name"": ""android.intent.action.VIEW""}]"
+intent,,"[{""name"": ""android.settings.NOTIFICATION_LISTENER_DETAIL_SETTINGS""}]"
+intent,,"[{""name"": ""android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS""}]"
+intent,,"[{""name"": ""android.intent.action.VIEW""}, {""scheme"": ""https""}]"
+intent,,"[{""name"": ""android.intent.action.DIAL""}, {""scheme"": ""tel""}]"
+intent,,"[{""name"": ""android.provider.Telephony.SMS_DELIVER""}]"
+package,com.heytap.market,[]
+package,com.oppo.market,[]
+provider,,[]
+provider,,[]
+package,com.android.chrome,[]
+intent,,"[{""name"": ""com.android.vending.billing.InAppBillingService.BIND""}]"
+intent,,"[{""name"": ""com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND""}]"

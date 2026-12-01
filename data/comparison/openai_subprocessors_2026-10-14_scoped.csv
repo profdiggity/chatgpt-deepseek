@@ -1,0 +1,17 @@
+named_vendor,purpose,published_product_scope,processing_location_summary,source_url
+"Cloudflare, Ltd.",Content delivery network / hosting,"API, ChatGPT Enterprise, Edu, Business; extra hosting scope Enterprise/Edu/Business",Nearest data center by request; hosting United States,https://openai.com/policies/sub-processor-list/
+Microsoft Corporation,Cloud infrastructure,"API, ChatGPT Enterprise, Edu, Business",Numerous locations incl United States and EU,https://openai.com/policies/sub-processor-list/
+"CoreWeave, Inc.",Cloud infrastructure,"API, ChatGPT Enterprise, Edu, Business","Norway, Spain, Sweden, UK, US",https://openai.com/policies/sub-processor-list/
+Oracle Cloud Infrastructure,Cloud infrastructure,"API, ChatGPT Enterprise, Edu, Business","Brazil, Japan, Malaysia, Netherlands, UK, US",https://openai.com/policies/sub-processor-list/
+Google Cloud Platform,Cloud infrastructure,"API, ChatGPT Enterprise, Edu, Business","Finland, Japan, Netherlands, Norway, Singapore, UK, US",https://openai.com/policies/sub-processor-list/
+"Amazon Web Services, Inc.",Cloud infrastructure,"API, ChatGPT Enterprise, Edu, Business",United States,https://openai.com/policies/sub-processor-list/
+Cerebras,Cloud infrastructure,"API, ChatGPT Enterprise, Edu, Business","United States, Canada",https://openai.com/policies/sub-processor-list/
+"Snowflake, Inc.",Data warehousing,"API, ChatGPT Enterprise, Edu, Business; not ZDR",United States,https://openai.com/policies/sub-processor-list/
+"TaskUs, LLC",Customer support / moderation,"API, ChatGPT Enterprise, Edu, Business",Philippines,https://openai.com/policies/sub-processor-list/
+Salesforce,Customer support,"API, ChatGPT Enterprise, Edu, Business",Multiple countries,https://openai.com/policies/sub-processor-list/
+Pylon Labs,Customer support,"API, ChatGPT Enterprise, Edu",United States; customer elected premium support,https://openai.com/policies/sub-processor-list/
+Accenture International Limited,Customer support / moderation,"API, ChatGPT Enterprise, Edu, Business","United States, Canada, Philippines",https://openai.com/policies/sub-processor-list/
+"Fivetran, Inc.",ETL,"API, ChatGPT Enterprise, Edu, Business",United States,https://openai.com/policies/sub-processor-list/
+"Cinder Technologies, Inc.",Moderation platform,"API, ChatGPT Enterprise, Edu, Business; not ZDR",United States,https://openai.com/policies/sub-processor-list/
+"WorkOS, Inc.",Identity management,"ChatGPT Enterprise, Edu, Business",United States; customer elected,https://openai.com/policies/sub-processor-list/
+"Merge API, Inc.",Infrastructure management,"ChatGPT Enterprise, Edu, Business",Multiple countries; customer elected,https://openai.com/policies/sub-processor-list/

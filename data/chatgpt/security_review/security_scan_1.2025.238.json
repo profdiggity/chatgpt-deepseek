@@ -1,0 +1,516 @@
+{
+ "version": "1.2025.238",
+ "manifest_flags": {
+  "debuggable": null,
+  "allowBackup": "false",
+  "fullBackupContent": "@7F170002",
+  "dataExtractionRules": "@7F170005",
+  "usesCleartextTraffic": null,
+  "networkSecurityConfig": null,
+  "requestLegacyExternalStorage": null,
+  "extractNativeLibs": "false",
+  "testOnly": null,
+  "hasFragileUserData": null,
+  "largeHeap": null,
+  "allowNativeHeapPointerTagging": null,
+  "enableOnBackInvokedCallback": null,
+  "localeConfig": "@7F170000",
+  "memtagMode": null,
+  "fullBackupContent_xml": "<full-backup-content/>\n",
+  "dataExtractionRules_xml": "<data-extraction-rules>\n  <cloud-backup/>\n</data-extraction-rules>\n"
+ },
+ "signing": {
+  "v1": true,
+  "v2": true,
+  "v3": true
+ },
+ "cert": {
+  "sha256": "b24f4bfbb3cf293f938703b9d87027c1102cc36dc4fa206910e08927db40473c",
+  "subject": "Common Name: Android, Organizational Unit: Android, Organization: Google Inc., Locality: Mountain View, State/Province: California, Country: US",
+  "issuer": "Common Name: Android, Organizational Unit: Android, Organization: Google Inc., Locality: Mountain View, State/Province: California, Country: US",
+  "not_before": "2023-06-08 18:11:25+00:00",
+  "not_after": "2053-06-08 18:11:25+00:00",
+  "key_algo": "rsa",
+  "key_bits": 4096,
+  "sig_algo": "rsassa_pkcs1v15",
+  "hash_algo": "sha256"
+ },
+ "exported": [
+  {
+   "type": "activity",
+   "name": "com.openai.chatgpt.MainActivity",
+   "permission": null,
+   "browsable": true,
+   "autoVerify": true,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "activity",
+   "name": "com.auth0.android.provider.RedirectActivity",
+   "permission": null,
+   "browsable": true,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "activity",
+   "name": "com.openai.feature.assistant.impl.AssistantProxyActivity",
+   "permission": null,
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "activity",
+   "name": "com.openai.voice.assistant.AssistantActivity",
+   "permission": null,
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "activity",
+   "name": "com.stripe.android.link.LinkRedirectHandlerActivity",
+   "permission": null,
+   "browsable": true,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "activity",
+   "name": "com.stripe.android.payments.StripeBrowserProxyReturnActivity",
+   "permission": null,
+   "browsable": true,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "activity",
+   "name": "com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteRedirectActivity",
+   "permission": null,
+   "browsable": true,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "activity-alias",
+   "name": "com.openai.chatgpt.TextProcessorActivity",
+   "permission": null,
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "service",
+   "name": "com.openai.feature.assistant.impl.AssistantVoiceInteractionService",
+   "permission": "android.permission.BIND_VOICE_INTERACTION",
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": false
+  },
+  {
+   "type": "service",
+   "name": "com.openai.feature.voice.impl.quicktile.QuickTileService",
+   "permission": "android.permission.BIND_QUICK_SETTINGS_TILE",
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": false
+  },
+  {
+   "type": "service",
+   "name": "androidx.glance.appwidget.GlanceRemoteViewsService",
+   "permission": "android.permission.BIND_REMOTEVIEWS",
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": false
+  },
+  {
+   "type": "service",
+   "name": "com.google.android.gms.auth.api.signin.RevocationBoundService",
+   "permission": "com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION",
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": false
+  },
+  {
+   "type": "service",
+   "name": "androidx.work.impl.background.systemjob.SystemJobService",
+   "permission": "android.permission.BIND_JOB_SERVICE",
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": false
+  },
+  {
+   "type": "receiver",
+   "name": "com.openai.feature.widget.WidgetReceiver",
+   "permission": null,
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "receiver",
+   "name": "com.openai.feature.widget.DefaultVoiceWidgetReceiver",
+   "permission": null,
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "receiver",
+   "name": "com.openai.feature.widget.WidgetInstallBroadcastReceiver",
+   "permission": null,
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "receiver",
+   "name": "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+   "permission": "com.google.android.c2dm.permission.SEND",
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": false
+  },
+  {
+   "type": "receiver",
+   "name": "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+   "permission": "android.permission.DUMP",
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": false
+  },
+  {
+   "type": "receiver",
+   "name": "androidx.profileinstaller.ProfileInstallReceiver",
+   "permission": "android.permission.DUMP",
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": false
+  }
+ ],
+ "file_provider_paths": {
+  "androidx.core.content.FileProvider (com.openai.chatgpt.screenshots)": "<paths>\n  <cache-path name=\"screenshots\" path=\".\"/>\n</paths>\n",
+  "com.openai.files.ChatFileProvider (com.openai.chatgpt.files)": "<paths>\n  <cache-path name=\"files\" path=\"files/\"/>\n  <external-media-path name=\"pictures\" path=\"/\"/>\n</paths>\n",
+  "com.openai.draw.GlyphsFileProvider (com.openai.chatgpt.glyphs)": "<paths>\n  <cache-path name=\"screenshots\" path=\".\"/>\n</paths>\n",
+  "com.withpersona.sdk2.inquiry.DocumentFileProvider (com.openai.chatgpt.persona.provider)": "<paths>\n  <files-path name=\".com.withpersona.sdk2.inquiry\" path=\".\"/>\n</paths>\n"
+ },
+ "service_configs": {
+  "android.voice_interaction": "<voice-interaction-service xmlns:android=\"http://schemas.android.com/apk/res/android\" android:sessionService=\"com.openai.feature.assistant.impl.AssistantVoiceInteractionSessionService\" android:recognitionService=\"com.openai.feature.assistant.impl.AssistantVoiceInteractionService\" android:supportsAssist=\"true\"/>\n"
+ },
+ "api_refs": {
+  "WebView.addJavascriptInterface": 3,
+  "WebSettings.setJavaScriptEnabled": 3,
+  "WebView.setWebContentsDebuggingEnabled": 0,
+  "WebSettings.setAllowFileAccess": 1,
+  "WebSettings.setAllowUniversalAccessFromFileURLs": 0,
+  "WebSettings.setAllowFileAccessFromFileURLs": 0,
+  "SslErrorHandler.proceed": 0,
+  "OkHttp CertificatePinner (Builder.add)": 0,
+  "Settings.Secure.getString (e.g. ANDROID_ID)": 3,
+  "TelephonyManager.getDeviceId": 0,
+  "TelephonyManager.getImei": 0,
+  "TelephonyManager.getLine1Number": 0,
+  "TelephonyManager.getSubscriberId": 0,
+  "TelephonyManager.getSimOperator": 1,
+  "TelephonyManager.getNetworkOperatorName": 0,
+  "Build.getSerial": 0,
+  "AdvertisingIdClient.getAdvertisingIdInfo": 0,
+  "ClipboardManager.getPrimaryClip": 1,
+  "LocationManager.getLastKnownLocation": 2,
+  "LocationManager.requestLocationUpdates": 0,
+  "FusedLocationProviderClient.getCurrentLocation": 0,
+  "SmsManager.sendTextMessage": 0,
+  "SmsManager.sendMultipartTextMessage": 0,
+  "TelecomManager.placeCall": 0,
+  "AccessibilityService.getRootInActiveWindow": 0,
+  "NotificationListenerService.getActiveNotifications": 0,
+  "MediaProjection.createVirtualDisplay": 1,
+  "AudioRecord.startRecording": 2,
+  "MediaRecorder.start": 2,
+  "Runtime.exec": 4,
+  "DexClassLoader.<init> (dynamic code)": 0,
+  "InMemoryDexClassLoader.<init>": 0,
+  "PackageManager.getInstalledPackages": 0,
+  "PackageManager.getInstalledApplications": 0,
+  "Window.setFlags (FLAG_SECURE candidate)": 4,
+  "Window.addFlags": 4,
+  "Activity.setRecentsScreenshotEnabled": 0,
+  "View.setFilterTouchesWhenObscured (tapjacking)": 0,
+  "KeyGenParameterSpec.Builder (Android Keystore)": 0,
+  "BiometricPrompt.authenticate": 0,
+  "IntegrityManager.requestIntegrityToken": 0,
+  "StandardIntegrityManager.prepareIntegrityToken": 0,
+  "InstallReferrerClient.getInstallReferrer": 0,
+  "ContentResolver.query": 4,
+  "HealthConnectClient.readRecords": 0,
+  "WifiManager.getConnectionInfo": 1,
+  "BluetoothAdapter.getBondedDevices": 0,
+  "NfcAdapter.enableReaderMode": 0,
+  "Log.d": 10
+ },
+ "string_checks": {
+  "android_id string": {
+   "count": 1,
+   "samples": [
+    "android_id"
+   ]
+  },
+  "ECB cipher mode string": {
+   "count": 1,
+   "samples": [
+    "/ECB/"
+   ]
+  },
+  "DES/RC4 cipher strings": {
+   "count": 0,
+   "samples": []
+  },
+  "MD5 digest string": {
+   "count": 1,
+   "samples": [
+    "MD5"
+   ]
+  },
+  "SHA-1 digest string": {
+   "count": 2,
+   "samples": [
+    "SHA-1",
+    "SHA1"
+   ]
+  },
+  "pin-sha256 / sha256/ pin strings": {
+   "count": 0,
+   "samples": []
+  },
+  "root-detection strings": {
+   "count": 5,
+   "samples": [
+    "/system/xbin/su",
+    "Superuser.apk",
+    "Test-keys",
+    "com.topjohnwu.magisk",
+    "test-keys"
+   ]
+  },
+  "emulator-detection strings": {
+   "count": 3,
+   "samples": [
+    "goldfish",
+    "ranchu",
+    "sdk_gphone"
+   ]
+  },
+  "Frida/hook detection strings": {
+   "count": 6,
+   "samples": [
+    "FRIDA",
+    "Frida",
+    "XPOSED",
+    "frida",
+    "substrate",
+    "xposed"
+   ]
+  },
+  "sendDefaultPii (Sentry)": {
+   "count": 3,
+   "samples": [
+    "SendDefaultPii",
+    "send-default-pii",
+    "sendDefaultPii"
+   ]
+  },
+  "Sentry screenshot/view-hierarchy attachment": {
+   "count": 5,
+   "samples": [
+    "AttachScreenshot",
+    "AttachViewHierarchy",
+    "attach-screenshot",
+    "attachScreenshot",
+    "attachViewHierarchy"
+   ]
+  },
+  "Session replay masking options": {
+   "count": 4,
+   "samples": [
+    "mask-all-text",
+    "maskAllImages",
+    "maskAllText",
+    "unmask"
+   ]
+  },
+  "Datadog site US1": {
+   "count": 1,
+   "samples": [
+    "datadoghq.com"
+   ]
+  },
+  "Datadog site EU": {
+   "count": 1,
+   "samples": [
+    "datadoghq.eu"
+   ]
+  },
+  "Segment API host": {
+   "count": 1,
+   "samples": [
+    "api.segment.io"
+   ]
+  },
+  "Statsig API host": {
+   "count": 2,
+   "samples": [
+    "featureassets.org",
+    "prodregistryv2.org"
+   ]
+  },
+  "Bitdrift API host": {
+   "count": 0,
+   "samples": []
+  },
+  "chatgpt-staging / dev endpoints": {
+   "count": 2,
+   "samples": [
+    "localhost",
+    "staging"
+   ]
+  },
+  "http:// third-party URLs": {
+   "count": 13,
+   "samples": [
+    "http://auth0.com",
+    "http://code.google.com",
+    "http://g.co",
+    "http://github.com",
+    "http://jgrapht.sourceforge.net",
+    "http://opensource.org",
+    "http://source.android.com",
+    "http://www.benusf.com",
+    "http://www.eclipse.org",
+    "http://www.example.com",
+    "http://www.gnu.org",
+    "http://www.slf4j.org"
+   ]
+  }
+ },
+ "trust_impl": {
+  "Ljavax/net/ssl/HostnameVerifier;": [
+   {
+    "class": "Lax/c;",
+    "method": "verify",
+    "code_units": 37,
+    "instructions": [
+     "const-string",
+     "invoke-static",
+     "const-string",
+     "invoke-static",
+     "invoke-static",
+     "move-result",
+     "const/4",
+     "if-nez",
+     "goto",
+     "invoke-interface",
+     "move-result-object",
+     "aget-object"
+    ]
+   },
+   {
+    "class": "Lcom/google/android/libraries/places/internal/zzbyp;",
+    "method": "verify",
+    "code_units": 237,
+    "instructions": [
+     "invoke-virtual",
+     "move-result",
+     "const/4",
+     "move",
+     "if-ge",
+     "invoke-virtual",
+     "move-result",
+     "const/16",
+     "if-ge",
+     "add-int/lit8",
+     "goto",
+     "move"
+    ]
+   }
+  ],
+  "Ljavax/net/ssl/X509TrustManager;": [
+   {
+    "class": "Landroid/gov/nist/core/net/SslNetworkLayer$1;",
+    "method": "checkServerTrusted",
+    "code_units": 42,
+    "instructions": [
+     "invoke-static",
+     "move-result-object",
+     "const/16",
+     "invoke-interface",
+     "move-result",
+     "if-eqz",
+     "invoke-static",
+     "move-result-object",
+     "new-instance",
+     "const-string",
+     "invoke-direct",
+     "invoke-virtual"
+    ]
+   },
+   {
+    "class": "Landroid/gov/nist/javax/sip/stack/NioTlsMessageProcessor$1;",
+    "method": "checkServerTrusted",
+    "code_units": 42,
+    "instructions": [
+     "invoke-static",
+     "move-result-object",
+     "const/16",
+     "invoke-interface",
+     "move-result",
+     "if-eqz",
+     "invoke-static",
+     "move-result-object",
+     "new-instance",
+     "const-string",
+     "invoke-direct",
+     "invoke-virtual"
+    ]
+   }
+  ]
+ }
+}

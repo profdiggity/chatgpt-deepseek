@@ -1,0 +1,14 @@
+measure,1.2025.007 (Jan 2025),1.2025.035 (Feb 2025),1.2025.238 (31 Aug 2025),1.2026.111 (Apr 2026),1.2026.314 (Nov 2026)
+version code,2500706,2503514,2523809,2611126,2631431
+min / target SDK,23 / 35,23 / 35,23 / 36,32 / 36,32 / 37
+declared permissions,23,23,31,31,85
+runtime (dangerous) permissions,6,6,10,9,55
+components (exported),58 (11),57 (11),102 (19),107 (23),135 (31)
+DEX classes,28814,29877,41833,45409,94723
+third-party service SDK families,10,10,13,12,14
+third-party organisations named in code,12,13,25,23,32
+URLs in code / hosts,225 / 73,231 / 74,342 / 122,250 / 116,676 / 326
+native libraries,10,10,10,10,12
+Exodus trackers / permissions,"2 (Segment, Sentry) / 23",2 / 23,2 / 31,2 / 31,2 / 85
+VirusTotal,no vendor flags,no vendor flags,no vendor flags,no vendor flags,no vendor flags
+signing certificate SHA-256 (prefix),b24f4bfbb3cf293f,b24f4bfbb3cf293f,b24f4bfbb3cf293f,b24f4bfbb3cf293f,b24f4bfbb3cf293f

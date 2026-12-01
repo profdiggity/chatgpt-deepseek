@@ -1,0 +1,4 @@
+tag,package,children
+intent,,"[{""name"": ""android.intent.action.VIEW""}, {""name"": ""android.intent.category.BROWSABLE""}, {""scheme"": ""https""}]"
+intent,,"[{""name"": ""com.android.vending.billing.InAppBillingService.BIND""}]"
+intent,,"[{""name"": ""com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND""}]"

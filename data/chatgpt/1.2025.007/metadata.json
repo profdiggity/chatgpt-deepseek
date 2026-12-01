@@ -1,0 +1,39 @@
+{
+ "package": "com.openai.chatgpt",
+ "version_name": "1.2025.007",
+ "version_code": "2500706",
+ "min_sdk": "23",
+ "target_sdk": "35",
+ "signing_cert_sha256": [
+  "b24f4bfbb3cf293f938703b9d87027c1102cc36dc4fa206910e08927db40473c"
+ ],
+ "signing_subject": [
+  "Common Name: Android, Organizational Unit: Android, Organization: Google Inc., Locality: Mountain View, State/Province: California, Country: US"
+ ],
+ "file_sha256": {
+  "com.openai.chatgpt.apk": "cbd38162ea36134b4a80e796c2a569b2cdcff0a6a768dee229778977219bcc57",
+  "config.mdpi.apk": "d4327939b3aba79e5a55815dc7ecd9c84f234c71bc76b7f0474735a112c0b863",
+  "config.en.apk": "9cc12e63019d80441c54e34f9a557e071d13e438433e2cd7f7bbf8afde1db39f",
+  "config.armeabi_v7a.apk": "a745db7390b0ae8d34d07b2240b5bcb23a2ba95a655fbffdfc75a16a98517398"
+ },
+ "class_count": 28814,
+ "res_strings_count": 1278,
+ "uses_features": [
+  "android.hardware.microphone",
+  null
+ ],
+ "app_attrs": {
+  "theme": "@7F14024E",
+  "label": "@7F130024",
+  "icon": "@7F100000",
+  "name": "com.pairip.application.Application",
+  "allowBackup": "true",
+  "supportsRtl": "true",
+  "extractNativeLibs": "false",
+  "fullBackupContent": "@7F160001",
+  "resizeableActivity": "true",
+  "appComponentFactory": "androidx.core.app.CoreComponentFactory",
+  "dataExtractionRules": "@7F160004",
+  "localeConfig": "@7F160000"
+ }
+}

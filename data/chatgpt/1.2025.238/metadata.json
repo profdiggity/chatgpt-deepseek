@@ -1,0 +1,59 @@
+{
+ "package": "com.openai.chatgpt",
+ "version_name": "1.2025.238",
+ "version_code": "2523809",
+ "min_sdk": "23",
+ "target_sdk": "36",
+ "signing_cert_sha256": [
+  "b24f4bfbb3cf293f938703b9d87027c1102cc36dc4fa206910e08927db40473c"
+ ],
+ "signing_subject": [
+  "Common Name: Android, Organizational Unit: Android, Organization: Google Inc., Locality: Mountain View, State/Province: California, Country: US"
+ ],
+ "file_sha256": {
+  "com.openai.chatgpt.apk": "ac93cb172e38ee2bf796aef8a606506d8ac76c38792ea54f7ff0d5aaef616624",
+  "config.vi.apk": "7d0eecb8c24d3cfe04a1a2112c4815239da6d54b5b1ae8971df870d8aef015ac",
+  "config.ko.apk": "d97506c19b63bbe252fe47ba288e8ed714b82ca9be74ed7dffdcb278b2d74670",
+  "config.en.apk": "485727c5d21c12a97ffdd21c6e521d361eee7e1cb9f55c21ffac7da4c1c797bd",
+  "config.de.apk": "33e9de0a0dd667f8285c37351489113743c74fcc4a0cdf5491e73beaddc1038c",
+  "config.pt.apk": "34c2b986089482f340d2446169f09d52f60a267f712a41483b8f3046f61d9cda",
+  "config.in.apk": "04b5186f05eb1f46b6d457100c4f077f9a9fab7f729e233e9d11f837e9ec616d",
+  "config.tr.apk": "d1449d512fb3f44a86c1b0f01e7ae3dbbd7b830fcd7017ba64c98b09d3341a52",
+  "config.xxhdpi.apk": "dc8f90df0f4dbfb8257576797b8220f9f655bc550eea88cbb0e1ddff8cae3968",
+  "config.th.apk": "10051fe712fb777b546a238722d055413fdba8c49b4bf079597713899ae8c6d1",
+  "config.ja.apk": "0cf9c5a5177d681320b358bbd0c468fd0e2152cf65931f2b7d213e0163e999d3",
+  "config.fr.apk": "bcddc21120c54a4454b7a059235c09bb8c323cfead7929cb1b8f722b131b3722",
+  "config.hi.apk": "e1ce67035aa03d7e6f87a7907757f3b0050578384078ffddd8e2ae5486f08f2f",
+  "config.it.apk": "5a5aa47d53f8300afa6fea727c943ee5fdd7aaf1961058cb12e3331176cf9c90",
+  "config.arm64_v8a.apk": "2ac5690f41872eeb7f0dc1f6e1e4b723ec23663005d882e2d0c077f674d02596",
+  "config.ru.apk": "c25bb8387a0078a6708ee4dbe36326c21d1e722fa2cd877f85fb1cfc4e497fc9",
+  "config.my.apk": "e7b7c4430a95ddddac2c8041a1b85f97e35e395eb5f363d3105a50b090c35964",
+  "config.ar.apk": "57018eb11289f51574d67b55e30becd469a882beb85f52c983028ee860cd78ac",
+  "config.es.apk": "dbfa9d394e643412b5ad540a3ae2948b7848a10ce078b8c0da3d102c9a170456",
+  "config.zh.apk": "99cf5997c705c6a072a0835e0bbc97677de5a83366273a639f74b662f22dc423"
+ },
+ "class_count": 41833,
+ "res_strings_count": 2558,
+ "uses_features": [
+  "android.hardware.camera.any",
+  "android.hardware.camera",
+  "android.hardware.camera.autofocus",
+  "android.hardware.camera.flash",
+  "android.hardware.microphone",
+  null
+ ],
+ "app_attrs": {
+  "theme": "@7F1502D0",
+  "label": "@7F140039",
+  "icon": "@7F110000",
+  "name": "com.pairip.application.Application",
+  "allowBackup": "false",
+  "supportsRtl": "true",
+  "extractNativeLibs": "false",
+  "fullBackupContent": "@7F170002",
+  "resizeableActivity": "true",
+  "appComponentFactory": "androidx.core.app.CoreComponentFactory",
+  "dataExtractionRules": "@7F170005",
+  "localeConfig": "@7F170000"
+ }
+}
