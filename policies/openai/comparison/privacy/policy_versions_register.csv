@@ -1,0 +1,11 @@
+region,updated,file (as supplied),official URL (as captured),governs these app builds (South Africa uses the rest-of-world policy)
+Rest of world,23 June 2023,GEN_privacy_policy_OpenAI_02_2023-06-03.pdf (date in document: 23 June 2023),https://openai.com/policies/row-privacy-policy/revisions/2023-06-23/,"1.2025.007 (Jan 2025), 1.2025.035 (Feb 2025)"
+Rest of world,27 June 2025,GEN_privacy_policy_OpenAI_01_2025-06-27.pdf,https://openai.com/policies/row-privacy-policy/revisions/2025-06-27/,1.2025.238 (31 Aug 2025)
+Rest of world,6 February 2026,GEN_privacy_policy_OpenAI_02_2026-02-06.pdf,https://openai.com/policies/row-privacy-policy/,"1.2026.111 (Apr 2026), 1.2026.314 (Nov 2026)"
+United States,1 April 2026,US_privacy_policy_OpenAI_03_2026-04-01.pdf,https://openai.com/policies/us-privacy-policy/revisions/2026-04-01/,reference (US users; in force for 1.2026.111)
+United States,18 May 2026,US_privacy_policy_OpenAI_02_2026-05-18.pdf,https://openai.com/policies/us-privacy-policy/revisions/2026-05-18/,reference (US users)
+United States,10 September 2026,US_privacy_policy_OpenAI_01_2026-09-10.pdf,https://openai.com/policies/us-privacy-policy/,reference (US users; in force for 1.2026.314)
+Europe (EEA/UK/CH),4 November 2024,EU_privacy_policy_OpenAI_04_2024-11-04.pdf,https://openai.com/policies/eu-privacy-policy/revisions/2024-11-04/,reference (in force for the 2025 builds in Europe)
+Europe (EEA/UK/CH),6 February 2026,EU_privacy_policy_OpenAI_03_2026-02-06.pdf,https://openai.com/policies/eu-privacy-policy/revisions/2026-02-06/,reference (in force for 1.2026.111 in Europe)
+Europe (EEA/UK/CH),4 June 2026,EU_privacy_policy_OpenAI_02_2026-06-04.pdf,https://openai.com/policies/eu-privacy-policy/revisions/2026-06-04/,reference
+Europe (EEA/UK/CH),24 August 2026,EU_privacy_policy_OpenAI_01_2026-08-24.pdf,https://openai.com/policies/eu-privacy-policy/,reference (in force for 1.2026.314 in Europe)

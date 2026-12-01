@@ -1,0 +1,39 @@
+topic,ROW 2023-06-23,ROW 2025-06-27,ROW 2026-02-06,US 2026-04-01,US 2026-05-18,US 2026-09-10,EU 2024-11-04,EU 2026-02-06,EU 2026-06-04,EU 2026-08-24
+Audio/video content,0,1,2,2,2,2,1,2,2,2
+Contacts upload,0,0,3,3,3,3,0,2,2,2
+Precise location / GPS,0,3,4,3,3,3,2,2,2,2
+Device identifiers,0,0,0,0,0,0,0,0,0,0
+Advertising / ads,1,2,2,12,12,13,0,0,0,37
+Marketing partners,0,0,0,0,7,7,0,0,0,0
+Age estimation / verification,0,1,4,4,3,4,1,2,2,2
+Parental permission / under 18,2,2,4,4,5,5,1,4,4,4
+Children under 13,3,3,3,3,3,3,3,3,3,3
+Health / Health Connect,0,0,1,2,1,1,0,1,1,1
+SMS / text messages,0,0,0,0,0,0,0,0,0,0
+Phone calls,0,0,0,0,0,0,0,0,0,0
+Notifications (device),0,0,0,0,0,0,0,0,0,0
+Screen / screenshots,0,0,0,0,0,0,0,0,0,0
+Calendar,0,0,0,0,0,0,0,0,0,0
+Connected services / apps,0,0,1,1,1,1,0,1,1,1
+Memory,0,0,2,2,2,2,0,4,4,4
+Browser (Atlas / in-app),0,0,4,4,4,2,0,4,4,2
+Shopping providers,0,0,2,2,2,2,0,2,2,2
+Payment processors,2,3,5,5,5,5,2,5,5,5
+Web analytics,4,1,1,1,1,1,1,2,2,2
+Cookies,11,6,6,6,7,7,10,12,12,12
+Session replay,0,0,0,0,0,0,0,0,0,0
+Model training,6,4,6,6,6,6,6,8,8,8
+Retention,5,7,18,18,19,18,7,19,20,19
+International transfer / US servers,12,8,10,9,10,10,13,14,13,14
+Sale / sharing (US state law),1,1,1,1,1,1,0,0,0,0
+"Data from other sources (advertisers, partners)",0,2,3,5,5,5,5,7,7,9
+Publicly available data for models,0,1,1,1,1,1,1,2,2,2
+Safety monitoring of content,0,1,2,2,2,2,1,3,3,3
+Identity / ID verification vendor,2,3,5,5,5,5,1,2,2,2
+Biometric,0,0,0,0,0,0,0,0,0,0
+Other users / social features,0,0,2,2,2,2,0,2,2,2
+Sora / characters,0,0,3,3,3,0,0,4,4,0
+Law enforcement / government,6,2,3,3,3,3,2,3,3,3
+Legal bases table (EU),3,1,1,1,1,1,3,3,3,5
+South Africa / POPIA,0,0,0,0,0,0,0,0,0,0
+Data protection officer,0,0,0,0,0,0,0,0,0,0
