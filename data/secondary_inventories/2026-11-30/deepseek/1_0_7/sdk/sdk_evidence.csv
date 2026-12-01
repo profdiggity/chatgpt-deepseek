@@ -1,0 +1,26 @@
+sdk_family,matched_class_count,source_dexes,samples
+ByteDance AppLog,15,DeepSeek_1.0.7.apk/classes.dex,Lcom/bytedance/applog/DynamicValueCallback;; Lcom/bytedance/applog/alink/util/LinkUtils;; Lcom/bytedance/applog/collector/Collector;; Lcom/bytedance/applog/encryptor/EncryptorUtil;
+ByteDance APM,30,DeepSeek_1.0.7.apk/classes.dex,Lcom/bytedance/apm/agent/instrumentation/HttpInstrumentation;; Lcom/bytedance/apm/agent/instrumentation/OkHttp3Instrumentation;; Lcom/bytedance/apm/agent/v2/InstructOperationSwitch;; Lcom/bytedance/apm/agent/v2/instrumentation/ActivityAgent;
+Volcengine telemetry,0,,
+MobTech / FlyVerify,0,,
+Tencent SDK,292,DeepSeek_1.0.7.apk/classes.dex,Lcom/tencent/wcdb/core/Transaction;; Lcom/tencent/wcdb/base/CppObject;; Lcom/tencent/wcdb/winq/Identifier;; Lcom/tencent/wcdb/winq/ExpressionOperable;
+Tencent LiteAV/TRTC,0,,
+WeChat OpenSDK,217,DeepSeek_1.0.7.apk/classes.dex,Lcom/tencent/mm/opensdk/openapi/IWXAPIEventHandler;; Lcom/tencent/mm/opensdk/R;; Lcom/tencent/mm/opensdk/channel/MMessageActV2$1;; Lcom/tencent/mm/opensdk/channel/MMessageActV2$Args;
+Alibaba / Aliyun,0,,
+Google Firebase,0,,
+Google Play services,20,DeepSeek_1.0.7.apk/classes.dex,Lcom/google/android/gms/common/internal/a;; Lcom/google/android/gms/common/api/internal/BasePendingResult;; Lcom/google/android/gms/common/api/internal/LifecycleCallback;; Lcom/google/android/gms/common/internal/ReflectedParcelable;
+Google billing,0,,
+OkHttp,1,DeepSeek_1.0.7.apk/classes.dex,Lokhttp3/internal/publicsuffix/PublicSuffixDatabase;
+Retrofit,0,,
+WebRTC,0,,
+Sentry,0,,
+Pangle ads,0,,
+Shumei anti-fraud,188,DeepSeek_1.0.7.apk/classes.dex,Lcom/ishumei/sdk/captcha/SmCaptchaWebView$ResultListener;; Lcom/ishumei/sdk/captcha/SimpleResultListener;; Lcom/ishumei/sdk/captcha/O0000O000000oO;; Lcom/ishumei/sdk/captcha/O000O00000OoO;
+hCaptcha,0,,
+Huawei device id,0,,
+Facebook,0,,
+AppsFlyer,0,,
+Adjust,0,,
+GMS advertising,0,,
+AndroidX,205,DeepSeek_1.0.7.apk/classes.dex,Landroidx/lifecycle/D;; Landroidx/lifecycle/u;; Landroidx/lifecycle/t;; Landroidx/lifecycle/e;
+Kotlin,0,,

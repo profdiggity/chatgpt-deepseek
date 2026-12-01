@@ -1,0 +1,18 @@
+type,name,exported,permission,read_permission,write_permission,authorities,enabled,intent_filters
+activity,com.deepseek.chat.MainActivity,true,,,,,,actions=android.intent.action.MAIN;data=
+activity,com.deepseek.chat.wxapi.WXEntryActivity,true,,,,,,
+provider,androidx.core.content.FileProvider,false,,,,com.deepseek.chat.provider,,
+service,com.deepseek.chat.services.ChatCompletionForegroundService,false,,,,,true,
+service,androidx.appcompat.app.AppLocalesMetadataHolderService,false,,,,,false,
+provider,ru.noties.jlatexmath.JLatexMathInitProvider,false,,,,com.deepseek.chat.jlatexmathinitprovider,,
+service,androidx.credentials.playservices.CredentialProviderMetadataHolder,false,,,,,true,
+activity,androidx.credentials.playservices.HiddenActivity,false,,,,,true,
+activity,com.google.android.gms.auth.api.signin.internal.SignInHubActivity,false,,,,,,
+service,com.google.android.gms.auth.api.signin.RevocationBoundService,true,com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION,,,,,
+activity,com.google.android.gms.common.api.GoogleApiActivity,false,,,,,,
+provider,androidx.startup.InitializationProvider,false,,,,com.deepseek.chat.androidx-startup,,
+receiver,androidx.profileinstaller.ProfileInstallReceiver,true,android.permission.DUMP,,,,true,actions=androidx.profileinstaller.action.INSTALL_PROFILE;data= | actions=androidx.profileinstaller.action.SKIP_FILE;data= | actions=androidx.profileinstaller.action.SAVE_PROFILE;data= | actions=androidx.profileinstaller.action.BENCHMARK_OPERATION;data=
+activity,com.bytedance.applog.migrate.MigrateDetectorActivity,false,,,,,,
+receiver,com.bytedance.applog.collector.Collector,false,,,,,true,
+provider,com.bytedance.frameworks.core.apm.contentprovider.MonitorContentProvider,false,,,,com.deepseek.chat.apm,,
+service,com.bytedance.apm6.traffic.TrafficTransportService,false,,,,,true,
