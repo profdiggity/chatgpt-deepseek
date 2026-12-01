@@ -25,3 +25,12 @@ does not change copyright ownership.
 Logo and trademark rights remain reserved. Prior versions licensed under
 GPL-3.0-or-later or CC0 retain their historic rights grants. See
 [`LICENSING.md`](LICENSING.md) and [`REUSE.toml`](REUSE.toml).
+
+## AI companion-toy study
+
+The restored companion-toy materials contain separate references to Zigma, Tuya Smart, Smile World, and reporting by NBC News. Product/vendor names are used for identification. The six research PDFs are offered under CC0 solely for Ivy Cyber's own
+original contributions. Their supporting research tables and methodological
+notes are AGPL-3.0-or-later. Any quotations, external graphics, reported
+claims or provider materials retain their original rights; no third-party
+publication is relicensed as a result of format conversion, indexing or
+inclusion here. See [`studies/ai-companion-toys/LICENSE.md`](studies/ai-companion-toys/LICENSE.md).

@@ -21,7 +21,9 @@ content are not converted into proprietary work or re-licensed.
 ## CC0 original reports
 
 Original Ivy Cyber research reports in `reports/` (PDF, HTML, and Markdown)
-are dedicated to the public domain through **CC0 1.0 Universal**. Where
+and the six authored AI companion-toy PDFs in `studies/ai-companion-toys/reports/`
+are offered through **CC0 1.0 Universal** for the publisher-controlled
+original expression. Where
 reports reproduce external figures, logos, legal text, or quotations, only
 Ivy Cyber's own authorship is covered by CC0. External content retains its
 original rights. Independently authored underlying code or datasets under
@@ -43,7 +45,10 @@ of a third-party document is still third-party text.
 
 ## Branding
 
-`assets/` includes Ivy Cyber's logo, names, and related branding; the
+`assets/` includes the **official, publisher-supplied** Ivy Cyber SVG logos,
+their faithful raster renditions, and the accompanying research banner.
+These assets are *not* part of the CC0 dedication or AGPL grant. No
+approximated or generated Ivy Cyber logo should be substituted. The
 source distributions do not grant rights to misleading trademark use.
 Reference the [trademark notice](TRADEMARKS.md).
 
@@ -75,3 +80,11 @@ The documentary record includes full-text policy archives, historical translatio
 text files use SPDX headers where doing so does not alter evidence;
 original PDF data, vendor policy originals and third-party publications
 are never modified just to add a header.
+
+## AI companion-toy study
+
+The six authored research reports are CC0 for Ivy Cyber's original material.
+The original study datasets, source records, methodology, annotations and
+supporting documentation are AGPL-3.0-or-later. External images, quotations,
+policies, vendor names and marks retain the rights of their respective
+owners. See the [study-specific license explanation](studies/ai-companion-toys/LICENSE.md).

@@ -51,3 +51,33 @@ path = ["LICENSE", "LICENSES/**"]
 precedence = "override"
 SPDX-FileCopyrightText = "Respective license authors"
 SPDX-License-Identifier = "LicenseRef-License-Texts"
+
+# Related AI-toy study: source records and author-owned commentary are AGPL.
+# CC0 is reserved for the six separately identified authored report PDFs.
+[[annotations]]
+path = ["studies/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Ivy Cyber LLC (original contributions only)"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+# These six reports are CC0 for original work only. Third-party passages,
+# vendor art, logos and interface screenshots are not relicensed by this label.
+[[annotations]]
+path = [
+  "studies/ai-companion-toys/reports/AI_Companion_Toys_and_Apps_Overview.pdf",
+  "studies/ai-companion-toys/reports/AI_Companion_Toys_and_Apps_Summary_Report.pdf",
+  "studies/ai-companion-toys/reports/AI_Toys_and_Their_Apps_Media_Quotes.pdf",
+  "studies/ai-companion-toys/reports/Smile_World_App_Privacy_Report.pdf",
+  "studies/ai-companion-toys/reports/Tuya_Smart_App_Privacy_Report.pdf",
+  "studies/ai-companion-toys/reports/Zigma_App_Privacy_Report.pdf"
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Ivy Cyber LLC (original report authorship only; embedded external material excluded)"
+SPDX-License-Identifier = "CC0-1.0"
+
+# The NBC article is linked and summarized but not reproduced or relicensed.
+[[annotations]]
+path = ["sources/journalism/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Ivy Cyber LLC (original source description only)"
+SPDX-License-Identifier = "AGPL-3.0-or-later"

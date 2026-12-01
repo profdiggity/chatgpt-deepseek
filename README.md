@@ -3,7 +3,7 @@
 
 <div align="center">
 
-![Ivy Cyber research: ChatGPT vs. DeepSeek](assets/research-banner.png)
+<img src="assets/research-banner.png" alt="ChatGPT vs. DeepSeek research banner featuring the official Ivy Cyber logo" width="100%">
 
 # ChatGPT vs. DeepSeek
 
@@ -12,7 +12,7 @@
 **An independent, versioned Android privacy and security investigation**  
 **Sean O'Brien · Ivy Cyber LLC · Research edition: 30 November 2026**
 
-[Read the reports](#research-reports) · [Explore the evidence](#where-to-start) · [Compare releases](#android-builds-examined) · [Methods](#verification-and-reproducibility) · [License and citation](#license-attribution-and-citation)
+[Read the reports](#research-reports) · [AI toy study](#related-research-ai-companion-toys) · [Explore the evidence](#where-to-start) · [Compare releases](#android-builds-examined) · [Methods](#verification-and-reproducibility) · [License and citation](#license-attribution-and-citation)
 
 **5 ChatGPT releases · 6 DeepSeek installation samples · January 2025 to November 2026**
 
@@ -36,7 +36,7 @@ A software identifier is **not a packet capture**, and the presence of an SDK do
 
 ## Research reports
 
-All **19 original Ivy Cyber reports** have offline-readable **PDF, HTML and Markdown** editions. The four feature reports provide an illustrated introduction. The additional technical reports retain detailed version, SDK, policy and security tables.
+The **19 main comparative and technical reports** have offline-readable **PDF, HTML and Markdown** editions. The four feature reports provide an illustrated introduction. The additional technical reports retain detailed version, SDK, policy and security tables. Six AI-toy PDFs are presented separately below.
 
 | Start with | PDF | Offline HTML | Markdown |
 | --- | --- | --- | --- |
@@ -46,6 +46,23 @@ All **19 original Ivy Cyber reports** have offline-readable **PDF, HTML and Mark
 | **Privacy Policies, Terms and Accountability** | [Read PDF](reports/pdf/privacy-policies-accountability-2026.pdf) | [Open HTML](reports/html/privacy-policies-accountability-2026.html) | [Read text](reports/markdown/privacy-policies-accountability-2026.md) |
 
 **[Browse the complete report series, including historical deep dives →](reports/README.md)**
+
+## Related research: AI companion toys
+
+The **[AI companion toys and applications investigation](studies/ai-companion-toys/README.md)** has been restored from the earlier Ivy Cyber research repository. It provides **six original research PDFs**, methodology and source registers for **Zigma, Tuya Smart and Smile World**, plus an overview and media material from the November 2026 AI-toy investigation.
+
+| Investigative report | Original PDF |
+| --- | --- |
+| AI companion toys and apps: overview | [Read PDF](studies/ai-companion-toys/reports/AI_Companion_Toys_and_Apps_Overview.pdf) |
+| AI companion toys and apps: summary | [Read PDF](studies/ai-companion-toys/reports/AI_Companion_Toys_and_Apps_Summary_Report.pdf) |
+| AI toys and their apps: media quotations | [Read PDF](studies/ai-companion-toys/reports/AI_Toys_and_Their_Apps_Media_Quotes.pdf) |
+| Zigma companion application | [Read PDF](studies/ai-companion-toys/reports/Zigma_App_Privacy_Report.pdf) |
+| Tuya Smart companion application | [Read PDF](studies/ai-companion-toys/reports/Tuya_Smart_App_Privacy_Report.pdf) |
+| Smile World companion application | [Read PDF](studies/ai-companion-toys/reports/Smile_World_App_Privacy_Report.pdf) |
+
+The AI-toy study is **separate from the ChatGPT and DeepSeek Android measurements**. Its [study-specific licensing note](studies/ai-companion-toys/LICENSE.md) distinguishes original CC0 reports from AGPL supporting material and retained third-party rights. It does not establish that either model provider processed any particular toy conversation. Research documentation distinguishes the author's companion-app analysis, reporting by NBC News, vendor statements and areas requiring further verification. [Study scope and limitations](studies/ai-companion-toys/README.md) · [NBC News source record](sources/journalism/nbc-news-ai-toys-2026-11-17.md)
+
+
 
 ## Headline findings
 
@@ -90,6 +107,7 @@ Choose the source that matches your question:
 | Inspect external scans | [`scanner_records/`](scanner_records/) | Exodus Privacy and VirusTotal records, labeled as external evidence |
 | Read historic observations | [`data/network/deepseek_2025-01-27/`](data/network/deepseek_2025-01-27/) | Dated January 2025 DeepSeek report, not a new capture |
 | Cross-check later extraction tables | [`data/secondary_inventories/`](data/secondary_inventories/) | Parallel November 30 derived inventories, not substituted for original data |
+| Explore the separate AI-toy investigation | [`studies/ai-companion-toys/`](studies/ai-companion-toys/README.md) | Six original PDFs, companion-app analysis, methodological limitations and source registers |
 | Follow the technical method | [`scripts/README.md`](scripts/README.md) and [`tools/README.md`](tools/README.md) | Offline analysis, audit commands and requirements |
 
 ### Folder map
@@ -117,8 +135,9 @@ chatgpt-deepseek/
 ├── capture_protocol/        Original controlled-capture procedure
 ├── sources/                 Supplemental policy and legal source registers
 ├── bibliography/            Structured reference list
+├── studies/                 AI-companion-toys: six PDF reports, data and source materials
 ├── ted-rall/                Separate hosted ChatGPT case study (not an Android test)
-├── assets/                  Local Ivy Cyber logos and research banner
+├── assets/                  Authentic Ivy Cyber logos and clean, chart-free banner
 └── LICENSES/, REUSE.toml    AGPL, CC0 and third-party rights mapping
 ```
 
@@ -149,7 +168,7 @@ The visual reports include locally bundled logos, fonts selected from the host s
 | Third-party policies, terms, regulatory records, scanner reports, screenshots and original third-party translations | **Underlying rights retained**; not AGPL or CC0 by inclusion |
 | Ivy Cyber logos and trademarks | **Trademark and logo rights retained** |
 
-See [LICENSING.md](LICENSING.md), [NOTICE.md](NOTICE.md), [REUSE.toml](REUSE.toml) and the [third-party rights statement](sources/THIRD_PARTY_RIGHTS.md). The inclusion of full-text historical policy exhibits for documentary comparison does not assert that their publishers have relicensed them.
+See [LICENSING.md](LICENSING.md), [NOTICE.md](NOTICE.md), [REUSE.toml](REUSE.toml), the [AI-toy study license note](studies/ai-companion-toys/LICENSE.md), and the [third-party rights statement](sources/THIRD_PARTY_RIGHTS.md). The README banner uses the **unaltered official** [white](assets/ivy-cyber-logo-white.svg) Ivy Cyber logo; the official [dark variant](assets/ivy-cyber-logo-dark.svg) is also retained. No generated or substituted logo artwork is used. The inclusion of full-text historical policy exhibits for documentary comparison does not assert that their publishers have relicensed them.
 
 **Recommended citation:** Sean O'Brien, *ChatGPT vs. DeepSeek: A Comparative Study of AI Privacy*, Ivy Cyber LLC (30 November 2026), <https://github.com/profdiggity/chatgpt-deepseek>. See [`CITATION.cff`](CITATION.cff).
 
