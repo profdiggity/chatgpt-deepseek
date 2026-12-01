@@ -1,0 +1,13 @@
+Library,Size (bytes)
+libandroidx.graphics.path.so,10096
+libcapture.so,1710104
+libdatastore_shared_counter.so,10376
+libimage_processing_util_jni.so,32528
+liblkjingle_peerconnection_so.so,6005568
+libopenai_xplat_export.so,8599736
+liborbit_characters_jni.so,3252096
+libpl_droidsonroids_gif.so,42416
+librenderscript-toolkit.so,394112
+libsentry-android.so,19928
+libsentry.so,884416
+libsurface_util_jni.so,4896

@@ -1,0 +1,7 @@
+tag,package,children
+intent,,"[{""name"": ""android.support.customtabs.action.CustomTabsService""}]"
+intent,,"[{""name"": ""com.android.vending.billing.InAppBillingService.BIND""}]"
+intent,,"[{""name"": ""com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND""}]"
+intent,,"[{""name"": ""android.intent.action.VIEW""}, {""name"": ""android.intent.category.BROWSABLE""}, {""scheme"": ""https""}]"
+package,com.android.chrome,[]
+package,com.google.android.apps.maps,[]

@@ -1,0 +1,27 @@
+Host,Operator,Inferred role
+ab.chatgpt.com,OpenAI,experimentation or API control
+android.chat.openai.com,OpenAI,Android ChatGPT backend
+api-diagnostics.revenuecat.com,RevenueCat,purchase diagnostic endpoint
+api-paywalls.revenuecat.com,RevenueCat,paywall configuration
+api.mapbox.com,Mapbox,maps/tiles
+api.openai.com,OpenAI,API endpoint
+api.revenuecat.com,RevenueCat,purchase/entitlements
+api.stripe.com,Stripe,payment API
+auth.openai.com,OpenAI,authentication
+b.stripecdn.com,Stripe,payment frontend static assets
+cdn.openai.com,OpenAI,static content delivery
+chatgpt.com,OpenAI,main service
+cloudflare-dns.com,Cloudflare,DNS-over-HTTPS
+errors.stripe.com,Stripe,error reporting
+firebaseinstallations.googleapis.com,Google Firebase,installation ID token service
+hooks.stripe.com,Stripe,payment authentication callback
+inquiry-fallback.withpersona.com,Persona,identity check fallback
+js.stripe.com,Stripe,JavaScript payment library
+m.stripe.com,Stripe,measurement/payment infrastructure
+maps.googleapis.com,Google,maps API
+o33249.ingest.sentry.io,Sentry,errors and crash ingestion
+persistent.oaistatic.com,OpenAI,static app assets
+q.stripe.com,Stripe,payments instrumentation
+r.stripe.com,Stripe,payments instrumentation
+realtime.chatgpt.com,OpenAI,real-time voice or conversation
+webrtc-consumer.withpersona.com,Persona,camera/video verification

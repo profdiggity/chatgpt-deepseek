@@ -1,0 +1,46 @@
+host,organisation,country,role
+ab.chatgpt.com,OpenAI,US,First party
+accounts.google.com,Google,US,Third party
+android.chat.openai.com,OpenAI,US,First party
+api-diagnostics.revenuecat.com,RevenueCat,US,Third party
+api-paywalls.revenuecat.com,RevenueCat,US,Third party
+api.mapbox.com,Mapbox,US,Third party
+api.openai.com,OpenAI,US,First party
+api.revenuecat.com,RevenueCat,US,Third party
+api.whatsapp.com,Meta,US,Third party
+auth.openai.com,OpenAI,US,First party
+auth0.com,Auth0 (Okta),US,Third party
+chatgpt.com,OpenAI,US,First party
+cloudflare-dns.com,Cloudflare,US,Third party
+code.google.com,Google,US,Third party
+console.statsig.com,Statsig,US,Third party
+developer.apple.com,Apple,US,Third party
+developers.google.com,Google,US,Third party
+docs.google.com,Google,US,Third party
+docs.revenuecat.com,RevenueCat,US,Third party
+docs.withpersona.com,Persona,US,Third party
+drive.google.com,Google,US,Third party
+errors.rev.cat,RevenueCat,US,Third party
+fastly.4sqi.net,Foursquare,US,Third party
+featureassets.org,Statsig,US,Third party
+firebase.google.com,Google,US,Third party
+firebaseinstallations.googleapis.com,Google,US,Third party
+foursquare.com,Foursquare,US,Third party
+g.co,Google,US,Third party
+github.com,GitHub (Microsoft),US,Third party
+help.openai.com,OpenAI,US,First party
+inquiry-fallback.withpersona.com,Persona,US,Third party
+issuetracker.google.com,Google,US,Third party
+manage.auth0.com,Auth0 (Okta),US,Third party
+openai.com,OpenAI,US,First party
+pagead2.googlesyndication.com,Google (advertising),US,Third party
+platform.openai.com,OpenAI,US,First party
+play.google.com,Google,US,Third party
+prodregistryv2.org,Statsig,US,Third party
+raw.githubusercontent.com,GitHub (Microsoft),US,Third party
+rev.cat,RevenueCat,US,Third party
+webrtc-consumer.withpersona.com,Persona,US,Third party
+withpersona.com,Persona,US,Third party
+www.google.com,Google,US,Third party
+www.googleapis.com,Google,US,Third party
+www.youtube.com,Google,US,Third party

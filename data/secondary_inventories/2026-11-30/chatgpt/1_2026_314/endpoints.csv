@@ -1,0 +1,34 @@
+Host,Operator,Inferred role
+ab.chatgpt.com,OpenAI,experimentation or API control
+analytics.plaid.com,Plaid,analytics/error collection
+android.chat.openai.com,OpenAI,Android ChatGPT backend
+api-diagnostics.revenuecat.com,RevenueCat,purchase diagnostic endpoint
+api-paywalls.revenuecat.com,RevenueCat,paywall configuration
+api.mapbox.com,Mapbox,maps/tiles
+api.openai.com,OpenAI,API endpoint
+api.revenuecat.com,RevenueCat,purchase/entitlements
+api.stripe.com,Stripe,payment API
+auth.api.openai.org,OpenAI,authentication candidate
+auth.openai.com,OpenAI,authentication
+aw.api.openai.com,OpenAI,rum/instrumentation API
+b.stripecdn.com,Stripe,payment frontend static assets
+bzr.openai.com,OpenAI,events endpoint
+cdn.openai.com,OpenAI,static content delivery
+chatgpt.com,OpenAI,main service
+cloudflare-dns.com,Cloudflare,DNS-over-HTTPS
+codex-cloud-backend.chatgpt.com,OpenAI,WebSocket service
+codex-cloud-environments.chatgpt.com,OpenAI,Codex environments
+errors.stripe.com,Stripe,error reporting
+firebaseinstallations.googleapis.com,Google Firebase,installation ID token service
+hooks.stripe.com,Stripe,payment authentication callback
+inquiry-fallback.withpersona.com,Persona,identity check fallback
+m.stripe.com,Stripe,measurement/payment infrastructure
+mfe.prod.us-exp-api.experiancs.com,"Experiancs service, ownership not independently established",financial/identity integration
+o33249.ingest.sentry.io,Sentry,errors and crash ingestion
+ogimg.chatgpt.com,OpenAI,image previews
+persistent.oaistatic.com,OpenAI,static app assets
+production.plaid.com,Plaid,financial connections
+q.stripe.com,Stripe,payments instrumentation
+r.stripe.com,Stripe,payments instrumentation
+tg.withpersona.com,Persona,identity integration
+webrtc-consumer.withpersona.com,Persona,camera/video verification

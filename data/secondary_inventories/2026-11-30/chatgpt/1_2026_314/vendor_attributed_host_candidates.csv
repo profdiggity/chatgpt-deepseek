@@ -1,0 +1,130 @@
+host,organisation,country,role
+a.revenue.cat,RevenueCat,US,Third party
+ab.chatgpt.com,OpenAI,US,First party
+accounts.google.com,Google,US,Third party
+analytics.plaid.com,Plaid,US,Third party
+android.chat.openai.com,OpenAI,US,First party
+api-diagnostics.revenuecat.com,RevenueCat,US,Third party
+api-paywalls.revenuecat.com,RevenueCat,US,Third party
+api-production.8-lives-cat.io,RevenueCat,US,Third party
+api.census.gov,US Census Bureau,US,Third party
+api.mapbox.com,Mapbox,US,Third party
+api.openai-staging.com,OpenAI,US,First party
+api.openai.com,OpenAI,US,First party
+api.rc-backup.com,RevenueCat,US,Third party
+api.revenuecat.com,RevenueCat,US,Third party
+api.stripe.com,Stripe,US,Third party
+app.box.com,Box,US,Third party
+auth.api.openai.org,OpenAI,US,First party
+auth.openai.com,OpenAI,US,First party
+auth0.com,Auth0 (Okta),US,Third party
+aw.api.openai.com,OpenAI,US,First party
+b.stripecdn.com,Stripe,US,Third party
+bzr.openai.com,OpenAI,US,First party
+calendar.google.com,Google,US,Third party
+cdn.openai.com,OpenAI,US,First party
+cdn.platform.openai.com,OpenAI,US,First party
+chat.com,OpenAI,US,First party
+chat.openai.com,OpenAI,US,First party
+chatgpt-staging.com,OpenAI,US,First party
+chatgpt.com,OpenAI,US,First party
+checkout.link.com,Stripe,US,Third party
+childhelphotline.org,Child-safety / crisis helpline,INT,Third party
+childhelplineinternational.org,Child-safety / crisis helpline,INT,Third party
+clients3.google.com,Google,US,Third party
+cloudflare-dns.com,Cloudflare,US,Third party
+codex-cloud-backend.chatgpt.com,OpenAI,US,First party
+codex-cloud-environments.chatgpt.com,OpenAI,US,First party
+cybertip.ca,Child-safety / crisis helpline,INT,Third party
+developer.apple.com,Apple,US,Third party
+developers.google.com,Google,US,Third party
+device.payfone.com,Prove (Payfone),US,Third party
+docs.github.com,GitHub (Microsoft),US,Third party
+docs.google.com,Google,US,Third party
+docs.revenuecat.com,RevenueCat,US,Third party
+docs.sentry.io,Sentry,US,Third party
+docs.stripe.com,Stripe,US,Third party
+docs.withpersona.com,Persona,US,Third party
+drive.google.com,Google,US,Third party
+ecpat.se,Child-safety / crisis helpline,INT,Third party
+en.wikipedia.org,Wikimedia,US,Third party
+encrypted-tbn0.gstatic.com,Google,US,Third party
+encrypted-tbn1.gstatic.com,Google,US,Third party
+encrypted-tbn2.gstatic.com,Google,US,Third party
+encrypted-tbn3.gstatic.com,Google,US,Third party
+errors.rev.cat,RevenueCat,US,Third party
+errors.stripe.com,Stripe,US,Third party
+fastly.4sqi.net,Foursquare,US,Third party
+featureassets.org,Statsig,US,Third party
+fileserviceuploadsperm.blob.core.windows.net,Microsoft Azure,US,Third party
+findahelpline.com,Child-safety / crisis helpline,INT,Third party
+firebase.google.com,Google,US,Third party
+firebaseinstallations.googleapis.com,Google,US,Third party
+fonts.googleapis.com,Google,US,Third party
+fonts.gstatic.com,Google,US,Third party
+form.esafety.gov.au,Child-safety / crisis helpline,INT,Third party
+g.co,Google,US,Third party
+github.com,GitHub (Microsoft),US,Third party
+github.githubassets.com,GitHub (Microsoft),US,Third party
+help.openai.com,OpenAI,US,First party
+hooks.stripe.com,Stripe,US,Third party
+hotline.friendlyrunet.ru,Child-safety / crisis helpline,INT,Third party
+hotline.ie,Child-safety / crisis helpline,INT,Third party
+img.stripecdn.com,Stripe,US,Third party
+inquiry-fallback.withpersona.com,Persona,US,Third party
+issuetracker.google.com,Google,US,Third party
+js.hcaptcha.com,hCaptcha (Intuition Machines),US,Third party
+kidshelpline.com.au,Child-safety / crisis helpline,INT,Third party
+kidshelpphone.ca,Child-safety / crisis helpline,INT,Third party
+link.com,Stripe,US,Third party
+m.stripe.com,Stripe,US,Third party
+mail.google.com,Google,US,Third party
+mfe.integration.us-exp-api.experiancs.com,Experian,US,Third party
+mfe.prod.us-exp-api.experiancs.com,Experian,US,Third party
+mfe.uat.us-exp-api.experiancs.com,Experian,US,Third party
+napac.org.uk,Child-safety / crisis helpline,INT,Third party
+netsafe.org.nz,Child-safety / crisis helpline,INT,Third party
+ogimg.chatgpt.com,OpenAI,US,First party
+onelink.com,AppsFlyer,US/IL,Third party
+openai.com,OpenAI,US,First party
+pagead2.googlesyndication.com,Google (advertising),US,Third party
+peachpalace.chatgpt.site,OpenAI,US,First party
+persistent.oaistatic.com,OpenAI,US,First party
+plaid.com,Plaid,US,Third party
+platform.openai.com,OpenAI,US,First party
+play.google.com,Google,US,Third party
+policies.google.com,Google,US,Third party
+ppm.stripe.com,Stripe,US,Third party
+privacy.openai.com,OpenAI,US,First party
+prodregistryv2.org,Statsig,US,Third party
+production.plaid.com,Plaid,US,Third party
+q.stripe.com,Stripe,US,Third party
+r.stripe.com,Stripe,US,Third party
+report.cybertip.org,Child-safety / crisis helpline,INT,Third party
+resy.com,Resy (American Express),US,Third party
+rev.cat,RevenueCat,US,Third party
+sandbox.plaid.com,Plaid,US,Third party
+skybridge.oaistatic.com,OpenAI,US,First party
+start.1password.com,1Password,CA,Third party
+static.afterpay.com,Afterpay (Block),US,Third party
+status.stripe.com,Stripe,US,Third party
+stripe.com,Stripe,US,Third party
+support.stripe.com,Stripe,US,Third party
+t2.gstatic.com,Google,US,Third party
+tg.withpersona.com,Persona,US,Third party
+vgs-collect-keeper.apps.verygood.systems,Very Good Security,US,Third party
+webrtc-consumer.withpersona.com,Persona,US,Third party
+withpersona.com,Persona,US,Third party
+www.adorama.com,Adorama,US,Third party
+www.apple.com,Apple,US,Third party
+www.bestbuy.com,Best Buy,US,Third party
+www.bhphotovideo.com,B&H Photo,US,Third party
+www.chatgpt.com,OpenAI,US,First party
+www.childline.ie,Child-safety / crisis helpline,INT,Third party
+www.childline.org.uk,Child-safety / crisis helpline,INT,Third party
+www.google.com,Google,US,Third party
+www.googleapis.com,Google,US,Third party
+www.mapbox.com,Mapbox,US,Third party
+www.reddit.com,Reddit,US,Third party
+www.walmart.com,Walmart,US,Third party
+www.youtube.com,Google,US,Third party

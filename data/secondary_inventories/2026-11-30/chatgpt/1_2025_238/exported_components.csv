@@ -1,0 +1,20 @@
+Component,Type,Protection
+com.openai.chatgpt.MainActivity,activity,application checks or none declared
+com.openai.chatgpt.TextProcessorActivity,activity-alias,application checks or none declared
+com.auth0.android.provider.RedirectActivity,activity,application checks or none declared
+com.openai.feature.assistant.impl.AssistantProxyActivity,activity,application checks or none declared
+com.openai.feature.assistant.impl.AssistantVoiceInteractionService,service,android.permission.BIND_VOICE_INTERACTION
+com.openai.feature.voice.impl.quicktile.QuickTileService,service,android.permission.BIND_QUICK_SETTINGS_TILE
+com.openai.voice.assistant.AssistantActivity,activity,application checks or none declared
+com.openai.feature.widget.WidgetReceiver,receiver,application checks or none declared
+com.openai.feature.widget.DefaultVoiceWidgetReceiver,receiver,application checks or none declared
+com.openai.feature.widget.WidgetInstallBroadcastReceiver,receiver,application checks or none declared
+com.stripe.android.link.LinkRedirectHandlerActivity,activity,application checks or none declared
+com.stripe.android.payments.StripeBrowserProxyReturnActivity,activity,application checks or none declared
+com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteRedirectActivity,activity,application checks or none declared
+com.google.firebase.iid.FirebaseInstanceIdReceiver,receiver,com.google.android.c2dm.permission.SEND
+androidx.glance.appwidget.GlanceRemoteViewsService,service,android.permission.BIND_REMOTEVIEWS
+com.google.android.gms.auth.api.signin.RevocationBoundService,service,com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+androidx.work.impl.background.systemjob.SystemJobService,service,android.permission.BIND_JOB_SERVICE
+androidx.work.impl.diagnostics.DiagnosticsReceiver,receiver,android.permission.DUMP
+androidx.profileinstaller.ProfileInstallReceiver,receiver,android.permission.DUMP

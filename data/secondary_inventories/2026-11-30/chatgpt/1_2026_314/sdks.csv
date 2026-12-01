@@ -1,0 +1,24 @@
+Detected family,Compiled class IDs,Likely software role
+Segment Analytics,63,analytics/profiling
+Sentry,815,crash/error reporting
+RevenueCat,11,subscriptions and purchase analytics
+Statsig,3,experiment and configuration
+Datadog,46,application observability
+Bitdrift,53,telemetry and device logging
+Persona identity verification,1496,identity document and biometric workflows
+Stripe,165,payment processing
+Plaid,1087,financial connections
+LiveKit WebRTC,176,real-time media and connection stack
+Google Firebase,25,Google mobile SDK infrastructure
+Google Play Services,91,Google services and identity
+Snap Valdi,180,native rendering UI framework
+Snapchat modules,61,UI and runtime support libraries
+Health Connect,54,health-data Android integration
+Chromium WebView,223,web browser and WebView layer
+Android CameraX,118,camera capture APIs
+Ktor,37,network transport
+OkHttp,4,HTTP stack
+Retrofit,1,HTTP API client
+AndroidX Media3,57,media playback and recording
+Netty,30,network runtime
+Kotlin Coroutines,11,async runtime

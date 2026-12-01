@@ -1,0 +1,12 @@
+libandroidx.graphics.path.so
+libcapture.so
+libdatastore_shared_counter.so
+libimage_processing_util_jni.so
+liblkjingle_peerconnection_so.so
+libopenai_xplat_export.so
+liborbit_characters_jni.so
+libpl_droidsonroids_gif.so
+librenderscript-toolkit.so
+libsentry-android.so
+libsentry.so
+libsurface_util_jni.so

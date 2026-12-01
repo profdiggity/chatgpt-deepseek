@@ -1,0 +1,11 @@
+<!-- SPDX-FileCopyrightText: 2026 Ivy Cyber LLC -->
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<network-security-config>
+  <base-config cleartextTrafficPermitted="false"/>
+  <domain-config>
+    <domain includeSubdomains="true">verygoodproxy.com</domain>
+    <domain includeSubdomains="true">10.0.2.2</domain>
+    <domain includeSubdomains="true">10.0.1.1</domain>
+    <domain includeSubdomains="true">localhost</domain>
+  </domain-config>
+</network-security-config>

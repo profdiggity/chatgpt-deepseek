@@ -1,0 +1,30 @@
+sdk,vendor,country,category,classes,namespace
+Segment Analytics,Twilio Segment,US,Analytics,33,com.segment.analytics
+Statsig,Statsig (acquired by OpenAI 2025),US,Experimentation / event logging,236,com.statsig
+Firebase Cloud Messaging,Google,US,Push messaging,6,com.google.firebase.messaging
+Firebase Installations,Google,US,Device installation ID,3,com.google.firebase.installations
+Play Automatic Integrity Protection (pairip),Google,US,Licence check / anti-tamper,28,com.pairip
+Google Play Billing,Google,US,In-app purchases,4,com.android.billingclient
+Google Sign-In / Identity,Google,US,Authentication,6,com.google.android.gms.auth.api
+Android Credential Manager (passkeys),Google,US,Authentication,109,androidx.credentials
+Fused Location Provider,Google,US,Location,1,com.google.android.gms.location
+ML Kit,Google,US,On-device ML,7,com.google.mlkit
+FIDO2 / passkeys,Google,US,Authentication,1,com.google.android.gms.fido
+Sentry Session Replay,Sentry (Functional Software),US,Session replay,50,io.sentry.android.replay
+Sentry,Sentry (Functional Software),US,"Crash/error reporting, performance",489,io.sentry
+Datadog RUM,Datadog,US,Real-user monitoring,1,com.datadog.android.rum
+Datadog (core),Datadog,US,Monitoring,2,com.datadog
+RevenueCat,RevenueCat,US,Subscriptions,836,com.revenuecat
+Persona,Persona Identities,US,"Identity verification (ID, selfie)",1562,com.withpersona
+LiveKit (WebRTC fork),LiveKit,US,Real-time voice/video,672,livekit
+LiveKit,LiveKit,US,Real-time voice/video,18,io.livekit
+Auth0,Okta,US,Authentication,24,com.auth0
+Lottie,Airbnb (open source),US,Animation,1,com.airbnb.lottie
+OkHttp,Square/Block (open source),US,Networking,1,okhttp3
+Ktor,JetBrains (open source),CZ,Networking,45,io.ktor
+Apollo GraphQL,Apollo,US,Networking,1,com.apollographql
+Coil,open source,-,Image loading,5,coil
+CameraX,Google,US,Camera,63,androidx.camera
+WorkManager,Google,US,Background work,22,androidx.work
+Room,Google,US,Local database,1,androidx.room
+Protocol Buffers,Google,US,Serialisation,167,com.google.protobuf

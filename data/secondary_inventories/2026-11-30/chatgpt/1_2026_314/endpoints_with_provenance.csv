@@ -1,0 +1,55 @@
+Hostname,Operator / family,Evidence class,URL literals
+ab.chatgpt.com,OpenAI,candidate service,1
+analytics.plaid.com,Plaid,SDK service candidate,1
+android.chat.openai.com,OpenAI,candidate service,6
+api.bitdrift.io,Bitdrift,SDK service candidate,0
+api.openai-staging.com,OpenAI,test or staging,1
+api.openai.com,OpenAI,candidate service,7
+api.revenuecat.com,RevenueCat,SDK service candidate,1
+api.segment.io,Segment,SDK service candidate,0
+api.stripe.com,Stripe,SDK service candidate,29
+app.chatgpt.com,OpenAI,possible endpoint or link,0
+auth.openai.com,OpenAI,candidate service,4
+aw.api.openai.com,OpenAI,candidate service,2
+bzr.openai.com,OpenAI,candidate service,1
+cdn.openai.com,OpenAI,content delivery candidate,33
+cdn.platform.openai.com,OpenAI,content delivery candidate,1
+chat.openai.com,Unclassified / infer manually,unclassified candidate,0
+chatgpt-staging.com,OpenAI,test or staging,2
+chatgpt.com,Unclassified / infer manually,unclassified candidate,31
+click.openai.com,Unclassified / infer manually,unclassified candidate,0
+cloudflare-dns.com,Cloudflare,candidate infrastructure,1
+codex-cloud-backend.chatgpt.com,OpenAI,candidate service,1
+codex-cloud-environments.chatgpt.com,OpenAI,candidate service,1
+datadoghq.com,Unclassified / infer manually,unclassified candidate,0
+docs.sentry.io,Sentry,documentation,2
+docs.stripe.com,Stripe,documentation,2
+errors.stripe.com,Stripe,SDK service candidate,1
+help.openai.com,OpenAI,policy/UX link,43
+hooks.stripe.com,Stripe,SDK service candidate,4
+link.openai.com,Unclassified / infer manually,unclassified candidate,0
+m.stripe.com,Unclassified / infer manually,unclassified candidate,1
+multiplayer-u0.api.openai.com,Unclassified / infer manually,unclassified candidate,0
+o33249.ingest.sentry.io,Sentry,SDK service candidate,1
+ogimg.chatgpt.com,Unclassified / infer manually,unclassified candidate,1
+openai.buf.dev,OpenAI / Buf,documentation,0
+openai.com,Unclassified / infer manually,unclassified candidate,15
+plaid.com,Plaid,documentation or marketing,2
+platform.openai.com,OpenAI,documentation,2
+ppm.stripe.com,Unclassified / infer manually,unclassified candidate,1
+privacy.openai.com,OpenAI,policy/UX link,1
+production.plaid.com,Plaid,SDK service candidate,1
+q.stripe.com,Unclassified / infer manually,unclassified candidate,1
+r.openai.com,Unclassified / infer manually,unclassified candidate,0
+r.stripe.com,Unclassified / infer manually,unclassified candidate,1
+realtime.chatgpt.com,OpenAI,candidate service,0
+s.openai.com,Unclassified / infer manually,unclassified candidate,0
+sandbox.plaid.com,Plaid,test or sandbox,1
+segment.io,Unclassified / infer manually,unclassified candidate,0
+status.stripe.com,Stripe,documentation or marketing,1
+stripe.com,Unclassified / infer manually,unclassified candidate,5
+support.stripe.com,Stripe,documentation or marketing,1
+tt.chatgpt.com,Unclassified / infer manually,unclassified candidate,0
+u.email.openai.com,Unclassified / infer manually,unclassified candidate,0
+verygoodproxy.com,Very Good Security,configuration-only,0
+www.chatgpt.com,Unclassified / infer manually,unclassified candidate,0

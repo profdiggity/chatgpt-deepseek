@@ -1,0 +1,32 @@
+Component,Type,Protection
+androidx.browser.customtabs.PostMessageService,service,application checks or none declared
+com.openai.chatgpt.MainActivity,activity,application checks or none declared
+com.openai.chatgpt.ImageEditActivity,activity-alias,application checks or none declared
+com.openai.chatgpt.TextProcessorActivity,activity-alias,application checks or none declared
+com.openai.chatgpt.ChatGptDeeplinkActivity,activity,application checks or none declared
+com.openai.chatgpt.FilePreviewActivity,activity-alias,application checks or none declared
+com.openai.feature.assistant.impl.AssistantProxyActivity,activity,application checks or none declared
+com.openai.feature.assistant.impl.AssistantVoiceInteractionService,service,android.permission.BIND_VOICE_INTERACTION
+com.openai.feature.voice.impl.quicktile.QuickTileService,service,android.permission.BIND_QUICK_SETTINGS_TILE
+androidx.health.platform.client.impl.sdkservice.HealthDataSdkService,service,application checks or none declared
+com.openai.feature.health.impl.HealthConnectRationaleActivity,activity,application checks or none declared
+com.openai.feature.health.impl.HealthConnectPermissionUsageActivity,activity-alias,android.permission.START_VIEW_PERMISSION_USAGE
+com.openai.feature.imagedetail.impl.whatsapp.WhatsAppStickerContentProvider,provider,application checks or none declared
+com.openai.feature.onboarding.impl.otp.OtpDeepLinkActivity,activity,application checks or none declared
+com.openai.feature.onboarding.impl.next.deeplink.ContinueRegistrationActivity,activity,application checks or none declared
+com.openai.feature.auth.impl.web.WebRedirectActivity,activity,application checks or none declared
+com.openai.feature.widget.WidgetReceiver,receiver,application checks or none declared
+com.openai.feature.widget.WidgetInstallBroadcastReceiver,receiver,application checks or none declared
+com.stripe.android.link.LinkRedirectHandlerActivity,activity,application checks or none declared
+com.stripe.android.payments.StripeBrowserProxyReturnActivity,activity,application checks or none declared
+com.stripe.android.googlepaylauncher.callback.StripeGooglePayPaymentDataCallbacksService,service,com.google.android.gms.permission.BIND_PAYMENTS_CALLBACK_SERVICE
+com.plaid.internal.redirect.LinkRedirectActivity,activity,application checks or none declared
+com.google.android.gms.auth.api.signin.RevocationBoundService,service,com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+com.google.firebase.iid.FirebaseInstanceIdReceiver,receiver,com.google.android.c2dm.permission.SEND
+com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteRedirectActivity,activity,application checks or none declared
+androidx.core.telecom.internal.MuteStateReceiver,receiver,application checks or none declared
+androidx.core.telecom.internal.JetpackConnectionService,service,android.permission.BIND_TELECOM_CONNECTION_SERVICE
+androidx.glance.appwidget.GlanceRemoteViewsService,service,android.permission.BIND_REMOTEVIEWS
+androidx.work.impl.background.systemjob.SystemJobService,service,android.permission.BIND_JOB_SERVICE
+androidx.work.impl.diagnostics.DiagnosticsReceiver,receiver,android.permission.DUMP
+androidx.profileinstaller.ProfileInstallReceiver,receiver,android.permission.DUMP

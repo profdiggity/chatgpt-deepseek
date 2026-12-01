@@ -1,0 +1,44 @@
+sdk,vendor,country,category,classes,namespace
+Segment Analytics,Twilio Segment,US,Analytics,63,com.segment.analytics
+Statsig,Statsig (acquired by OpenAI 2025),US,Experimentation / event logging,3,com.statsig
+Firebase Cloud Messaging,Google,US,Push messaging,6,com.google.firebase.messaging
+Firebase Installations,Google,US,Device installation ID,4,com.google.firebase.installations
+Play Integrity API,Google,US,App/device integrity attestation,2,com.google.android.play.core.integrity
+Google Play Billing,Google,US,In-app purchases,3,com.android.billingclient
+Google Sign-In / Identity,Google,US,Authentication,6,com.google.android.gms.auth.api
+Google ID (Credential Manager),Google,US,Authentication,1,com.google.android.libraries.identity.googleid
+Android Credential Manager (passkeys),Google,US,Authentication,28,androidx.credentials
+Fused Location Provider,Google,US,Location,3,com.google.android.gms.location
+Google Maps SDK,Google,US,Maps,1,com.google.android.gms.maps
+ML Kit,Google,US,On-device ML,8,com.google.mlkit
+FIDO2 / passkeys,Google,US,Authentication,11,com.google.android.gms.fido
+Play services tasks,Google,US,Infrastructure,3,com.google.android.gms.tasks
+Health Connect client,Google (Android),US,Health data,54,androidx.health
+Sentry Session Replay,Sentry (Functional Software),US,Session replay,109,io.sentry.android.replay
+Sentry,Sentry (Functional Software),US,"Crash/error reporting, performance",815,io.sentry
+Datadog RUM,Datadog,US,Real-user monitoring,41,com.datadog.android.rum
+Datadog Tracing,Datadog,US,Tracing,1,com.datadog.android.trace
+Datadog (core),Datadog,US,Monitoring,46,com.datadog
+Bitdrift Capture,Bitdrift,US,Observability / session replay,53,io.bitdrift
+RevenueCat,RevenueCat,US,Subscriptions,11,com.revenuecat
+Persona,Persona Identities,US,"Identity verification (ID, selfie)",1496,com.withpersona
+Plaid Link,Plaid,US,Bank-account linking,1087,com.plaid
+Stripe Financial Connections,Stripe,US,Bank-account linking,16,com.stripe.android.financialconnections
+Stripe Link,Stripe,US,Payments,14,com.stripe.android.link
+Stripe 3DS2,Stripe,US,Payment authentication,13,com.stripe.android.stripe3ds2
+Stripe (core),Stripe,US,Payments,165,com.stripe
+VGS Collect,Very Good Security,US,Card-data tokenisation,2,com.verygoodsecurity
+LiveKit (WebRTC fork),LiveKit,US,Real-time voice/video,177,livekit
+Model Context Protocol SDK,Open standard,-,Tool connectivity,2,io.modelcontextprotocol
+Valdi UI framework,Snap Inc. (open source),US,UI framework,169,com.snap.valdi
+Lottie,Airbnb (open source),US,Animation,6,com.airbnb.lottie
+OkHttp,Square/Block (open source),US,Networking,4,okhttp3
+Cronet,Google (open source),US,Networking,154,org.chromium.net
+Ktor,JetBrains (open source),CZ,Networking,37,io.ktor
+Media3 / ExoPlayer,Google,US,Media playback,57,androidx.media3
+CameraX,Google,US,Camera,118,androidx.camera
+WorkManager,Google,US,Background work,17,androidx.work
+Room,Google,US,Local database,1,androidx.room
+Nimbus JOSE+JWT,Connect2id,BG,Tokens,9,com.nimbusds
+Kronos (NTP time),Lyft (open source),US,Time sync,3,com.lyft.kronos
+Protocol Buffers,Google,US,Serialisation,15,com.google.protobuf

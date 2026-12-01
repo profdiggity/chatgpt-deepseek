@@ -1,0 +1,11 @@
+Library,Size (bytes)
+libandroidx.graphics.path.so,10096
+libimage_processing_util_jni.so,29008
+libkrisp-audio-sdk.so,1624064
+libkrisp_noise_cancellation.so,38968
+liblkjingle_peerconnection_so.so,12011856
+libpairipcore.so,476272
+librenderscript-toolkit.so,408896
+libsentry-android.so,16832
+libsentry.so,772336
+libsurface_util_jni.so,4832

@@ -1,0 +1,41 @@
+tag,package,children
+intent,,"[{""name"": ""android.support.customtabs.action.CustomTabsService""}]"
+package,com.openai.sora,[]
+intent,,"[{""name"": ""android.intent.action.SENDTO""}, {""scheme"": ""mailto""}]"
+package,com.google.android.apps.messaging,[]
+package,com.samsung.android.messaging,[]
+package,com.android.mms,[]
+package,com.instagram.android,[]
+package,com.instagram.lite,[]
+package,com.facebook.orca,[]
+package,com.facebook.mlite,[]
+package,com.facebook.katana,[]
+package,com.whatsapp,[]
+package,com.whatsapp.w4b,[]
+package,org.telegram.messenger,[]
+package,org.thunderdog.challegram,[]
+package,org.thoughtcrime.securesms,[]
+package,com.kakao.talk,[]
+package,jp.naver.line.android,[]
+package,com.snapchat.android,[]
+package,com.google.android.gm,[]
+package,com.google.android.gm.lite,[]
+package,com.microsoft.office.outlook,[]
+package,com.samsung.android.email.provider,[]
+package,com.yahoo.mobile.client.android.mail,[]
+package,com.zhiliaoapp.musically,[]
+package,com.ss.android.ugc.trill,[]
+package,com.twitter.android,[]
+intent,,"[{""name"": ""android.intent.action.SEND""}, {""mimeType"": ""image/*""}]"
+intent,,"[{""name"": ""android.intent.action.SEND""}, {""mimeType"": ""text/plain""}]"
+intent,,"[{""name"": ""android.intent.action.DIAL""}, {""scheme"": ""tel""}]"
+intent,,"[{""name"": ""android.intent.action.SENDTO""}, {""scheme"": ""smsto""}]"
+intent,,"[{""name"": ""android.intent.action.VIEW""}, {""name"": ""android.intent.category.BROWSABLE""}]"
+intent,,"[{""name"": ""android.intent.action.VIEW""}]"
+package,com.android.vending,[]
+intent,,"[{""name"": ""android.intent.action.VIEW""}, {""scheme"": ""https""}]"
+package,com.android.chrome,[]
+intent,,"[{""name"": ""android.intent.action.VIEW""}, {""name"": ""android.intent.category.BROWSABLE""}, {""scheme"": ""https""}]"
+intent,,"[{""name"": ""com.android.vending.billing.InAppBillingService.BIND""}]"
+intent,,"[{""name"": ""com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND""}]"
+package,com.google.android.apps.maps,[]

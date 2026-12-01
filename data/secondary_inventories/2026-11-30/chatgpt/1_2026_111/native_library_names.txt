@@ -1,0 +1,10 @@
+libandroidx.graphics.path.so
+libdatastore_shared_counter.so
+libimage_processing_util_jni.so
+liblkjingle_peerconnection_so.so
+libpairipcore.so
+librenderscript-toolkit.so
+libsentry-android.so
+libsentry.so
+libsmpl_afe.so
+libsurface_util_jni.so

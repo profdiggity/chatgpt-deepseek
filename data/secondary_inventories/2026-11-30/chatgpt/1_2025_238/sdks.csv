@@ -1,0 +1,18 @@
+Detected family,Compiled class IDs,Likely software role
+Segment Analytics,32,analytics/profiling
+Sentry,559,crash/error reporting
+RevenueCat,1720,subscriptions and purchase analytics
+Statsig,284,experiment and configuration
+Datadog,51,application observability
+Persona identity verification,1647,identity document and biometric workflows
+Stripe,650,payment processing
+LiveKit,28,real-time audio/video infrastructure
+LiveKit WebRTC,448,real-time media and connection stack
+Google Firebase,18,Google mobile SDK infrastructure
+Google Play Services,185,Google services and identity
+Auth0,25,identity and OAuth
+Chromium WebView,54,web browser and WebView layer
+Android CameraX,86,camera capture APIs
+Ktor,83,network transport
+OkHttp,1,HTTP stack
+AndroidX Media3,6,media playback and recording

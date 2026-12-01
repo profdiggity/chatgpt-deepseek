@@ -1,0 +1,14 @@
+Field,Verified value
+Package,com.openai.chatgpt
+Version,1.2026.314
+Version code,2631431
+Minimum Android API,32
+Target Android API,37
+Base APK SHA-256,42291c2010897f940e1691f357bfffcb8d35ba7c329104240d4b26412d3eae15
+Manifest declarations,85
+Registered components,135
+Explicitly exported components,31
+Unique DEX class descriptors,94723
+Methods in DEX headers,531791
+Native libraries across APK splits,12
+Exodus tracker matches,Segment; Sentry

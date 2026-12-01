@@ -1,0 +1,30 @@
+Hostname,Operator / family,Evidence class,URL literals
+ab.chatgpt.com,OpenAI,candidate service,1
+android.chat.openai.com,OpenAI,candidate service,5
+api.openai.com,OpenAI,candidate service,4
+api.revenuecat.com,RevenueCat,SDK service candidate,1
+api.segment.io,Segment,SDK service candidate,0
+api.stripe.com,Stripe,SDK service candidate,4
+auth.openai.com,OpenAI,candidate service,4
+cdn.openai.com,OpenAI,content delivery candidate,10
+chat.openai.com,Unclassified / infer manually,unclassified candidate,0
+chatgpt.com,Unclassified / infer manually,unclassified candidate,3
+cloudflare-dns.com,Cloudflare,candidate infrastructure,1
+console.statsig.com,Unclassified / infer manually,unclassified candidate,1
+datadoghq.com,Unclassified / infer manually,unclassified candidate,0
+docs.sentry.io,Sentry,documentation,2
+docs.stripe.com,Stripe,documentation,2
+errors.stripe.com,Stripe,SDK service candidate,1
+help.openai.com,OpenAI,policy/UX link,7
+hooks.stripe.com,Stripe,SDK service candidate,4
+m.stripe.com,Unclassified / infer manually,unclassified candidate,1
+o33249.ingest.sentry.io,Sentry,SDK service candidate,1
+openai.com,Unclassified / infer manually,unclassified candidate,2
+pay.stripe.com,Unclassified / infer manually,unclassified candidate,0
+platform.openai.com,OpenAI,documentation,1
+q.stripe.com,Unclassified / infer manually,unclassified candidate,1
+r.stripe.com,Unclassified / infer manually,unclassified candidate,1
+realtime.chatgpt.com,OpenAI,candidate service,2
+segment.io,Unclassified / infer manually,unclassified candidate,0
+stripe.com,Unclassified / infer manually,unclassified candidate,5
+support.stripe.com,Stripe,documentation or marketing,1

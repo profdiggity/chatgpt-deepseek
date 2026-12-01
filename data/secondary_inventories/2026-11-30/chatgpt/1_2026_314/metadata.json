@@ -1,0 +1,44 @@
+{
+  "package": "com.openai.chatgpt",
+  "version_name": "1.2026.314",
+  "version_code": "2631431",
+  "min_sdk": "32",
+  "target_sdk": "37",
+  "signing_cert_sha256": [
+    "b24f4bfbb3cf293f938703b9d87027c1102cc36dc4fa206910e08927db40473c"
+  ],
+  "file_sha256": {
+    "com.openai.chatgpt.apk": "42291c2010897f940e1691f357bfffcb8d35ba7c329104240d4b26412d3eae15",
+    "config.mdpi.apk": "22167f2daa2617f4500ad3e0e2d45847922bd325b8d016327570d0ea13776b08",
+    "config.en.apk": "49fd9b8af9b0d7e74808c8dbb5283ae0518687741df1fe9a48fcae2443cdcd70",
+    "config.arm64_v8a.apk": "11667948b9812951582b391822f818bbf41a305b58211a82841c503a69cd1afd"
+  },
+  "class_count": 94723,
+  "res_strings_count": 8987,
+  "uses_features": [
+    "android.hardware.camera.any",
+    "android.hardware.camera",
+    "android.hardware.camera.autofocus",
+    "android.hardware.camera.flash",
+    "android.hardware.telephony",
+    "android.hardware.microphone",
+    null
+  ],
+  "app_attrs": {
+    "theme": "@7F1402FC",
+    "label": "@7F1300F8",
+    "icon": "@7F100000",
+    "name": "com.openai.chatgpt.app.MainApplication",
+    "allowBackup": "false",
+    "largeHeap": "@7F050009",
+    "supportsRtl": "true",
+    "extractNativeLibs": "false",
+    "fullBackupContent": "@7F160003",
+    "resizeableActivity": "true",
+    "networkSecurityConfig": "@7F16000F",
+    "appComponentFactory": "papa.PerfAppComponentFactory",
+    "dataExtractionRules": "@7F160007",
+    "localeConfig": "@7F160000",
+    "enableOnBackInvokedCallback": "true"
+  }
+}
