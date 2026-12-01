@@ -1,0 +1,53 @@
+version = 1
+SPDX-PackageName = "ChatGPT vs. DeepSeek: A Comparative Study of AI Privacy"
+SPDX-PackageSupplier = "Ivy Cyber LLC <https://ivycyber.com>"
+SPDX-PackageDownloadLocation = "https://github.com/profdiggity/chatgpt-deepseek"
+
+# Original project-authored source, data and commentary unless overridden.
+[[annotations]]
+path = ["*.md", "*.cff", "*.toml", "*.bib", ".gitignore", ".gitattributes", ".github/**", "bibliography/**", "capture_protocol/**", "data/**", "docs/**", "methodology/**", "scripts/**", "tools/**", "ted-rall/**", "sources/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Ivy Cyber LLC (original contributions only)"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+# Reports are intentionally CC0, including printable HTML and PDF editions.
+[[annotations]]
+path = ["reports/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Ivy Cyber LLC (original authored contributions only)"
+SPDX-License-Identifier = "CC0-1.0"
+
+# External privacy policies, terms and translations are not relicensed.
+[[annotations]]
+path = ["policies/**", "scanner_records/**", "ted-rall/evidence/original/**", "ted-rall/evidence/**/*.{pdf,png,jpg,jpeg,mp4}"]
+precedence = "override"
+SPDX-FileCopyrightText = "Respective source rightsholders; Ivy Cyber claims no license to external materials"
+SPDX-License-Identifier = "LicenseRef-ThirdParty-Policy"
+
+# Source-application screenshots and verbatim compiled resources are not Ivy Cyber originals.
+[[annotations]]
+path = ["data/**/*.{png,jpg,jpeg,mp4,pdf}", "data/**/*.xml", "data/**/screenshots/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Respective application and source rightsholders; project annotations remain separate"
+SPDX-License-Identifier = "LicenseRef-ThirdParty-Policy"
+
+# Original source data crosswalk tables and policy index prose are project-authored.
+[[annotations]]
+path = ["policies/README.md", "policies/**/comparison/*.csv", "policies/**/comparison/**/*.csv"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Ivy Cyber LLC (original compilations and annotations; quoted policy text excluded)"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+# Research identities and logos remain subject to trademark law.
+[[annotations]]
+path = ["assets/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Ivy Cyber LLC (logo and trademark design)"
+SPDX-License-Identifier = "LicenseRef-IvyCyber-Trademark"
+
+# These are standard third-party license texts, reproduced as permitted by their authors.
+[[annotations]]
+path = ["LICENSE", "LICENSES/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Respective license authors"
+SPDX-License-Identifier = "LicenseRef-License-Texts"

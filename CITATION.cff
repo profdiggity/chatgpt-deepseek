@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite Sean O'Brien and the dated study."
+title: "ChatGPT vs. DeepSeek: A Comparative Study of AI Privacy"
+type: dataset
+authors:
+  - family-names: "O'Brien"
+    given-names: "Sean"
+    affiliation: "Ivy Cyber LLC"
+date-released: 2026-11-30
+url: "https://github.com/profdiggity/chatgpt-deepseek"
+repository-code: "https://github.com/profdiggity/chatgpt-deepseek"
+keywords:
+  - Android
+  - privacy
+  - ChatGPT
+  - DeepSeek
+  - static analysis
+  - comparative research
+abstract: "Versioned, source-linked investigation of ChatGPT and DeepSeek Android software, historical policies and regulatory evidence. Original research reports: CC0 1.0; original supporting tools, notes and compilations: AGPL-3.0-or-later; third-party material retains source rights."
