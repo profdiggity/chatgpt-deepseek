@@ -1,0 +1,4 @@
+sdk (as named by DeepSeek),third party,personal information disclosed by DeepSeek,purpose
+WeChat OpenSDK,"Shenzhen Tencent Computer Systems Co., Ltd.","Authorisation parameters (AppID, code, access_token)",WeChat login
+smsdk,"Beijing Shumei Shidai Technology Co., Ltd.","Device basic information (brand, manufacturer, model, name, OS, settings, environment); device identifiers (Android ID, OAID, IDFV); network information (access form, operator, connection status); application information (package names and versions, process information)","Risk control and anti-fraud, account and transaction security"
+Growing marketing kit SDK,"Beijing Volcano Engine Technology Co., Ltd.","Device identifiers (IDFV); application information; device parameters and system information (brand, model, OS, API version, resolution, disk, memory, CPU, time zone, language); operator information; MCC, MNC; IP address",Data analysis

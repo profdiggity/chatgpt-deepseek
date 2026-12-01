@@ -1,0 +1,14 @@
+measure,1.0.7 (27 Jan 2025),1.4.1 (Sep 2025),1.7.5 (Feb 2026),2.0.1 (Apr 2026),2.8.0 (Nov 2026)
+version code,36,110,172,206,298
+min / target SDK,21 / 35,21 / 36,23 / 36,23 / 36,32 / 36
+declared permissions,7,10,11,12,23
+runtime (dangerous) permissions,1,2,3,4,8
+components (exported; unprotected),17 (4; 2),22 (5; 3),27 (5; 3),27 (5; 3),39 (10; 4)
+DEX classes,8704,11680,12669,12710,15744
+third-party SDK families,4: ByteDance APM; ByteDance AppLog; Shumei SmAntiFraud; Tencent WeChat OpenSDK,6: ByteDance APM; ByteDance AppLog; MobTech FlyVerify; Shumei SmAntiFraud; Tencent WeChat OpenSDK; hCaptcha,6: ByteDance APM; ByteDance AppLog; MobTech FlyVerify; Shumei SmAntiFraud; Tencent WeChat OpenSDK; hCaptcha,6: ByteDance APM; ByteDance AppLog; MobTech FlyVerify; Shumei SmAntiFraud; Tencent WeChat OpenSDK; hCaptcha,7: ByteDance APM; ByteDance AppLog; MobTech FlyVerify; Shumei SmAntiFraud; Tencent TRTC; Tencent WeChat OpenSDK; hCaptcha
+third-party organisations named in code,4: ByteDance; Google; Shumei; Tencent,10: ByteDance; China Mobile; China Telecom; China Unicom; GitHub (Microsoft); Google; Shumei; Tencent; Wikimedia; hCaptcha (Intuition Machines),10: ByteDance; China Mobile; China Telecom; China Unicom; GitHub (Microsoft); Google; Shumei; Tencent; Wikimedia; hCaptcha (Intuition Machines),10: ByteDance; China Mobile; China Telecom; China Unicom; GitHub (Microsoft); Google; Shumei; Tencent; Wikimedia; hCaptcha (Intuition Machines),10: ByteDance; China Mobile; China Telecom; China Unicom; GitHub (Microsoft); Google; Shumei; Tencent; Wikimedia; hCaptcha (Intuition Machines)
+native libraries,10,10,13,11,16
+Exodus trackers / permissions,Exodus page of Jan 2025 (author screenshot): 8 permissions; tracker list not captured,"1 (""Pangle"" label = com.bytedance code) / 10",1 / 11,1 / 12,1 / 23
+VirusTotal,no vendor flags,no vendor flags,no vendor flags,no vendor flags,no vendor flags
+signing certificate,"c6893c5368f7b512 (DeepSeek developer key, RSA 2048)","1eecc46fdc217343 (Google Play app-signing key, RSA 4096)","1eecc46fdc217343 (Google Play app-signing key, RSA 4096)","1eecc46fdc217343 (Google Play app-signing key, RSA 4096)","1eecc46fdc217343 (Google Play app-signing key, RSA 4096)"
+APK signature schemes,v1+v2,v1+v2+v3,v1+v2+v3,v1+v2+v3,v2+v3

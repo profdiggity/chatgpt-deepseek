@@ -1,0 +1,23 @@
+sdk,vendor,country,category,1.0.7 classes,1.4.1 classes,1.7.5 classes,2.0.1 classes,2.8.0 classes
+Google Sign-In / Identity,Google,US,Authentication,6,6,6,6,6
+Android Credential Manager (passkeys),Google,US,Authentication,4,4,4,4,4
+FIDO2 / passkeys,Google,US,Authentication,1,1,1,1,1
+OkHttp,Square/Block (open source),US,Networking,1,1,1,1,1
+Ktor,JetBrains (open source),CZ,Networking,39,57,80,82,1
+ByteDance AppLog (DataFinder / Volcano Engine),ByteDance (Volcano Engine),CN,Analytics,15,15,21,21,21
+ByteDance APM (APMPlus),ByteDance (Volcano Engine),CN,Performance and crash monitoring,28,28,28,28,28
+ByteDance APMInsight crash,ByteDance (Volcano Engine),CN,Crash reporting,53,53,54,54,50
+ByteDance monitor,ByteDance,CN,Monitoring,6,6,6,6,6
+ByteDance APM services,ByteDance,CN,Monitoring,10,10,10,10,10
+Shumei SmAntiFraud,Shumei Technology,CN,Device fingerprinting / anti-fraud,188,188,197,198,193
+WeChat OpenSDK,Tencent,CN,Login and sharing,217,217,217,217,217
+MMKV,Tencent (open source),CN,Local storage,2,2,2,2,2
+WCDB,Tencent (open source),CN,Local database,73,73,73,73,73
+Play Automatic Integrity Protection (pairip),Google,US,Licence check / anti-tamper,,18,29,29,37
+hCaptcha,Intuition Machines,US,Bot detection,,4,5,5,5
+MobTech FlyVerify,MobTech,CN,Carrier one-tap login,,506,505,505,505
+Google Play Billing,Google,US,In-app purchases,,,3,3,3
+CameraX,Google,US,Camera,,,,,70
+Tencent LiteAV / TRTC,Tencent,CN,Real-time voice/video,,,,,458
+Tencent TRTC,Tencent,CN,Real-time voice/video,,,,,143
+Tencent RTMP,Tencent,CN,Real-time voice/video,,,,,51

@@ -1,0 +1,28 @@
+capability or device-data API,1.0.7 (27 Jan 2025),1.4.1 (Sep 2025),1.7.5 (Feb 2026),2.0.1 (Apr 2026),2.8.0 (Nov 2026)
+Microphone (RECORD_AUDIO),,,yes,yes,yes
+Camera,yes,yes,yes,yes,yes
+Bluetooth connect,,,,,yes
+Photos (READ_MEDIA_IMAGES),,,,,yes
+Notifications (POST_NOTIFICATIONS),,,,,yes
+OAID device identifier (MSA permission),yes,yes,yes,yes,yes
+Location permission,,,,,
+Contacts / SMS / calls / health,,,,,
+"Quick settings tiles (open chat, camera ask, picture ask)",,,,,yes
+OPPO capability service permission,,,,,yes
+API referenced: TelephonyManager.getDeviceId,1,1,0,0,0
+API referenced: Build.getSerial,1,1,1,1,1
+API referenced: AdvertisingIdClient.getAdvertisingIdInfo,1,1,1,1,1
+API referenced: Settings.Secure.getString (e.g. ANDROID_ID),1,1,1,1,1
+API referenced: TelephonyManager.getSimOperator,0,1,1,1,1
+API referenced: TelephonyManager.getNetworkOperatorName,1,1,1,1,1
+API referenced: WifiManager.getConnectionInfo,0,1,1,1,1
+API referenced: ClipboardManager.getPrimaryClip,1,1,1,1,1
+API referenced: LocationManager.getLastKnownLocation,1,1,1,1,1
+API referenced: AudioRecord.startRecording,0,0,1,1,1
+API referenced: MediaProjection.createVirtualDisplay,0,0,0,0,1
+API referenced: Runtime.exec,2,3,3,3,4
+Network security configuration,cleartext permitted,cleartext permitted,cleartext permitted; debug-only user CAs,cleartext permitted; debug-only user CAs,cleartext permitted; debug-only user CAs
+Plain-HTTP Shumei fingerprint tracker URL,yes,yes,yes,yes,yes
+allowBackup,true,false,false,false,false
+"FileProvider exposes device root (root-path ""/"")",yes,,,,
+"Hard-coded SDK AppKey/AppSecret in manifest (custom-AppKey, custom-AppSecret)",,yes,yes,yes,yes

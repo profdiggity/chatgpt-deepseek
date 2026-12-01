@@ -1,0 +1,24 @@
+permission,protection_level,1.0.7 (27 Jan 2025),1.4.1 (Sep 2025),1.7.5 (Feb 2026),2.0.1 (Apr 2026),2.8.0 (Nov 2026)
+android.permission.ACCESS_NETWORK_STATE,normal|instant,yes,yes,yes,yes,yes
+android.permission.ACCESS_WIFI_STATE,normal,yes,yes,yes,yes,yes
+android.permission.BLUETOOTH,normal,,,,,yes
+android.permission.BLUETOOTH_CONNECT,dangerous,,,,,yes
+android.permission.CAMERA,dangerous|instant,yes,yes,yes,yes,yes
+android.permission.CHANGE_NETWORK_STATE,normal,,yes,yes,yes,yes
+android.permission.CHANGE_WIFI_STATE,normal,,yes,yes,yes,yes
+android.permission.FOREGROUND_SERVICE,normal|instant,yes,,,,yes
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,normal|instant,,,,,yes
+android.permission.FOREGROUND_SERVICE_MICROPHONE,normal|instant,,,,,yes
+android.permission.INTERNET,normal|instant,yes,yes,yes,yes,yes
+android.permission.MODIFY_AUDIO_SETTINGS,normal,,,,,yes
+android.permission.POST_NOTIFICATIONS,dangerous|instant,,,,,yes
+android.permission.POST_PROMOTED_NOTIFICATIONS,?,,,,,yes
+android.permission.READ_EXTERNAL_STORAGE,dangerous,,,,yes,yes
+android.permission.READ_MEDIA_IMAGES,dangerous,,,,,yes
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED,dangerous,,,,,yes
+android.permission.RECORD_AUDIO,dangerous|instant,,,yes,yes,yes
+android.permission.WRITE_EXTERNAL_STORAGE,dangerous,,yes,yes,yes,yes
+com.android.vending.CHECK_LICENSE,?,,yes,yes,yes,yes
+com.asus.msa.SupplementaryDID.ACCESS,?,yes,yes,yes,yes,yes
+com.deepseek.chat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,signature,yes,yes,yes,yes,yes
+com.oplus.ocs.permission.third,?,,,,,yes

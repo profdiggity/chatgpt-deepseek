@@ -1,0 +1,8 @@
+https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html
+https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html
+https://cdn.deepseek.com/policies/zh-CN/app-permissions.html
+https://cdn.deepseek.com/policies/zh-CN/collected-personal-information.html
+https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html
+https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html
+https://cdn.deepseek.com/policies/zh-CN/third-party-info-sharing-list.html
+https://tldrlegal.com/license/mit-license

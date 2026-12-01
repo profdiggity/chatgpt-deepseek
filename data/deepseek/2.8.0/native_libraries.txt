@@ -1,0 +1,16 @@
+libEncryptorP.so
+libWCDB.so
+libandroidx.graphics.path.so
+libapminsighta.so
+libapminsightb.so
+libc++_shared.so
+libflipped.so
+libimage_processing_util_jni.so
+libliteavsdk.so
+libmmkv.so
+librscrypto.so
+libsmsdk.so
+libsurface_util_jni.so
+libtxffmpeg.so
+libtxsoundtouch.so
+libvolc_log.so

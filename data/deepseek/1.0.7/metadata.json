@@ -1,0 +1,36 @@
+{
+ "package": "com.deepseek.chat",
+ "version_name": "1.0.7",
+ "version_code": "36",
+ "min_sdk": "21",
+ "target_sdk": "35",
+ "signing_cert_sha256": [
+  "c6893c5368f7b5122fecdafc6c4ecf49e0b3dc4e42bd166cdb646907788c7ffa"
+ ],
+ "signing_subject": [
+  "Common Name: DeepSeek, Organizational Unit: DeepSeek, Organization: DeepSeek, Locality: hangzhou, State/Province: zhejiang, Country: cn"
+ ],
+ "file_sha256": {
+  "com.deepseek.chat.apk": "673fcda77a54f48f14cced7fc48f98542bdf141cfec8d8056df6fcda5e1d594a"
+ },
+ "class_count": 8704,
+ "res_strings_count": 378,
+ "uses_features": [
+  "android.hardware.camera"
+ ],
+ "app_attrs": {
+  "theme": "@7F0F010F",
+  "label": "@7F0E0026",
+  "icon": "@7F0C0000",
+  "name": "com.deepseek.chat.App",
+  "allowBackup": "true",
+  "supportsRtl": "true",
+  "extractNativeLibs": "true",
+  "fullBackupContent": "@7F110001",
+  "networkSecurityConfig": "@7F110003",
+  "roundIcon": "@7F0C0001",
+  "appComponentFactory": "androidx.core.app.CoreComponentFactory",
+  "dataExtractionRules": "@7F110002",
+  "localeConfig": "@7F110000"
+ }
+}

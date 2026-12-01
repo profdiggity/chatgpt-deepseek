@@ -1,0 +1,12 @@
+application,android_package,version_name,version_code,study_period,requested_permissions,manifest_components,exported_components,dex_class_identifiers,health_connect_permissions,notes
+ChatGPT,com.openai.chatgpt,1.2025.007,2500706,2025-01,23,58,11,28814,0,Supporting historical build
+ChatGPT,com.openai.chatgpt,1.2025.035,2503514,2025-02,23,57,11,29877,0,Supporting historical build
+ChatGPT,com.openai.chatgpt,1.2025.238,2523809,2025-08-31,31,102,19,41833,0,Principal August/September window
+ChatGPT,com.openai.chatgpt,1.2026.111,2611126,2026-04,31,107,23,45409,0,Principal April window
+ChatGPT,com.openai.chatgpt,1.2026.314,2631431,2026-11,85,138,31,94723,43,Principal November window; one app-defined permission in addition to 85 requests; counts conflict: 135 first-pass component entries versus 138 comprehensive report; see data/DATA_ISSUES.md
+DeepSeek,com.deepseek.chat,1.0.7,36,2025-01,7,17,4,8704,0,Principal January window
+DeepSeek,com.deepseek.chat,1.4.1,107,2025-09,9,19,5,,0,Supplementary standalone APK; distinct from code 110
+DeepSeek,com.deepseek.chat,1.4.1,110,2025-09,10,22,5,11680,0,Principal August/September window; Exodus matches this build
+DeepSeek,com.deepseek.chat,1.7.5,172,2026-02,11,27,5,12669,0,Intermediate release; first microphone permission
+DeepSeek,com.deepseek.chat,2.0.1,206,2026-04,12,27,5,12710,0,Principal April window
+DeepSeek,com.deepseek.chat,2.8.0,298,2026-11,23,39,10,15744,0,Principal November window; expanded media capabilities

@@ -1,0 +1,7 @@
+tag,package,children
+package,com.tencent.mm,[]
+package,com.google.android.gms,[]
+intent,,"[{""name"": ""android.support.customtabs.action.CustomTabsService""}]"
+intent,,"[{""name"": ""android.intent.action.SENDTO""}, {""scheme"": ""mailto""}]"
+intent,,"[{""name"": ""com.android.vending.billing.InAppBillingService.BIND""}]"
+intent,,"[{""name"": ""com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND""}]"

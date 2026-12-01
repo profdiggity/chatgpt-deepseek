@@ -1,0 +1,8 @@
+permission,protection_level,runtime_dangerous
+android.permission.ACCESS_NETWORK_STATE,normal|instant,
+android.permission.ACCESS_WIFI_STATE,normal,
+android.permission.CAMERA,dangerous|instant,yes
+android.permission.FOREGROUND_SERVICE,normal|instant,
+android.permission.INTERNET,normal|instant,
+com.asus.msa.SupplementaryDID.ACCESS,?,
+com.deepseek.chat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,signature,

@@ -1,0 +1,5 @@
+component,scheme,host,path
+com.deepseek.chat.MainActivity,com.deepseek.chat,authorized_android,
+com.deepseek.chat.MainActivity,dpsk,,
+com.deepseek.chat.MainActivity,,chat,
+com.deepseek.chat.ShareProxyActivity,content,,

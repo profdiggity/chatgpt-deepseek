@@ -1,0 +1,45 @@
+{
+ "package": "com.deepseek.chat",
+ "version_name": "2.8.0",
+ "version_code": "298",
+ "min_sdk": "32",
+ "target_sdk": "36",
+ "signing_cert_sha256": [
+  "1eecc46fdc2173437d70140f163aaa97941d41b04d91da3eb689aec4f339abeb",
+  "c6893c5368f7b5122fecdafc6c4ecf49e0b3dc4e42bd166cdb646907788c7ffa"
+ ],
+ "signing_subject": [
+  "Common Name: Android, Organizational Unit: Android, Organization: Google Inc., Locality: Mountain View, State/Province: California, Country: US",
+  "Common Name: DeepSeek, Organizational Unit: DeepSeek, Organization: DeepSeek, Locality: hangzhou, State/Province: zhejiang, Country: cn"
+ ],
+ "file_sha256": {
+  "com.deepseek.chat.apk": "1507b76e847ceb2ebba81c8d5cc673b6903e4cf93a98778185c358175e02a024",
+  "config.mdpi.apk": "96ff0e7766048d6ecf8ba460d7e20a2777fac1c0f5cce0150d2618d7c6443b6b",
+  "config.armeabi_v7a.apk": "59324eca3f4a1259f72b995ad345020df8acb9a797c2ca24e4c87e4f4a2c9698"
+ },
+ "class_count": 15744,
+ "res_strings_count": 771,
+ "uses_features": [
+  "android.hardware.bluetooth",
+  "android.hardware.camera",
+  "android.hardware.microphone"
+ ],
+ "app_attrs": {
+  "theme": "@7F100110",
+  "label": "@7F0F003E",
+  "icon": "@7F0C0000",
+  "name": "com.pairip.application.Application",
+  "allowBackup": "false",
+  "largeHeap": "true",
+  "supportsRtl": "true",
+  "extractNativeLibs": "true",
+  "fullBackupContent": "@7F120001",
+  "usesCleartextTraffic": "false",
+  "networkSecurityConfig": "@7F120005",
+  "roundIcon": "@7F0C0001",
+  "appComponentFactory": "androidx.core.app.CoreComponentFactory",
+  "dataExtractionRules": "@7F120003",
+  "localeConfig": "@7F120000",
+  "enableOnBackInvokedCallback": "true"
+ }
+}

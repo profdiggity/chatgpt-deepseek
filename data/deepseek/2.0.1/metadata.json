@@ -1,0 +1,44 @@
+{
+ "package": "com.deepseek.chat",
+ "version_name": "2.0.1",
+ "version_code": "206",
+ "min_sdk": "23",
+ "target_sdk": "36",
+ "signing_cert_sha256": [
+  "1eecc46fdc2173437d70140f163aaa97941d41b04d91da3eb689aec4f339abeb",
+  "c6893c5368f7b5122fecdafc6c4ecf49e0b3dc4e42bd166cdb646907788c7ffa"
+ ],
+ "signing_subject": [
+  "Common Name: Android, Organizational Unit: Android, Organization: Google Inc., Locality: Mountain View, State/Province: California, Country: US",
+  "Common Name: DeepSeek, Organizational Unit: DeepSeek, Organization: DeepSeek, Locality: hangzhou, State/Province: zhejiang, Country: cn"
+ ],
+ "file_sha256": {
+  "com.deepseek.chat.apk": "8290fcc9a0044709bef10e0b27a0991432d31af1fed9d6747a1076764108ee36",
+  "config.mdpi.apk": "f3e222d6269b18ca6acb3262a900268a9247b0876f2772643a4f8367c0275544",
+  "config.arm64_v8a.apk": "eaa68c73daa9771a2c27066a2d70bf87fe3c8ce9769b18acf191c312e1ab6e4f"
+ },
+ "class_count": 12710,
+ "res_strings_count": 535,
+ "uses_features": [
+  "android.hardware.camera",
+  "android.hardware.microphone"
+ ],
+ "app_attrs": {
+  "theme": "@7F100110",
+  "label": "@7F0F0037",
+  "icon": "@7F0C0000",
+  "name": "com.deepseek.chat.App",
+  "allowBackup": "false",
+  "largeHeap": "true",
+  "supportsRtl": "true",
+  "extractNativeLibs": "true",
+  "fullBackupContent": "@7F130001",
+  "usesCleartextTraffic": "false",
+  "networkSecurityConfig": "@7F130005",
+  "roundIcon": "@7F0C0001",
+  "appComponentFactory": "androidx.core.app.CoreComponentFactory",
+  "dataExtractionRules": "@7F130003",
+  "localeConfig": "@7F130000",
+  "enableOnBackInvokedCallback": "true"
+ }
+}

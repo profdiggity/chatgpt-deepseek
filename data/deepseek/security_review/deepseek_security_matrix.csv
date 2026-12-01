@@ -1,0 +1,81 @@
+check,1.0.7,1.4.1,1.7.5,2.0.1,2.8.0
+APK signature schemes,v1+v2,v1+v2+v3,v1+v2+v3,v1+v2+v3,v2+v3
+signing certificate (SHA-256 prefix; key; subject),"c6893c5368f7b512; RSA 2048; Common Name: DeepSeek, Organizational Un","1eecc46fdc217343; RSA 4096; Common Name: Android, Organizational Uni","1eecc46fdc217343; RSA 4096; Common Name: Android, Organizational Uni","1eecc46fdc217343; RSA 4096; Common Name: Android, Organizational Uni","1eecc46fdc217343; RSA 4096; Common Name: Android, Organizational Uni"
+manifest debuggable,(not set),(not set),(not set),(not set),(not set)
+manifest allowBackup,true,false,false,false,false
+manifest fullBackupContent_xml,<full-backup-content/> ,<full-backup-content/> ,<full-backup-content/> ,<full-backup-content/> ,<full-backup-content/> 
+manifest dataExtractionRules_xml,<data-extraction-rules> <cloud-backup/> </data-extraction-rules> ,<data-extraction-rules> <cloud-backup/> </data-extraction-rules> ,<data-extraction-rules> <cloud-backup/> </data-extraction-rules> ,<data-extraction-rules> <cloud-backup/> </data-extraction-rules> ,<data-extraction-rules> <cloud-backup/> </data-extraction-rules> 
+manifest usesCleartextTraffic,(not set),false,false,false,false
+manifest extractNativeLibs,true,false,true,true,true
+exported components (unprotected),4 (2),5 (3),5 (3),5 (3),10 (4)
+FileProvider paths,"<paths> <external-files-path name=""Pictures"" path=""/""/> <root-path name=""root"" path=""/""/> </paths> ","<paths> <cache-path name=""tmp_images"" path=""images/""/> </paths> ","<paths> <cache-path name=""tmp_images"" path=""images/""/> <cache-path name=""tmp_captured_images"" path=""captured/""/> </paths> ","<paths> <cache-path name=""tmp_images"" path=""images/""/> <cache-path name=""tmp_captured_images"" path=""captured/""/> <cache-path name=""ktorx_logs"" path=""ktorx_logs/","<paths> <cache-path name=""tmp_images"" path=""images/""/> <cache-path name=""tmp_captured_images"" path=""captured/""/> <cache-path name=""ktorx_logs"" path=""ktorx_logs/"
+API referenced: WebView.addJavascriptInterface,1,1,1,1,1
+API referenced: WebSettings.setJavaScriptEnabled,1,1,1,1,1
+API referenced: WebView.setWebContentsDebuggingEnabled,0,0,0,0,0
+API referenced: WebSettings.setAllowFileAccess,1,1,1,1,1
+API referenced: WebSettings.setAllowUniversalAccessFromFileURLs,0,0,0,0,0
+API referenced: WebSettings.setAllowFileAccessFromFileURLs,0,0,0,0,0
+API referenced: SslErrorHandler.proceed,0,0,0,0,0
+API referenced: OkHttp CertificatePinner (Builder.add),0,0,0,0,0
+API referenced: Settings.Secure.getString (e.g. ANDROID_ID),1,1,1,1,1
+API referenced: TelephonyManager.getDeviceId,1,1,0,0,0
+API referenced: TelephonyManager.getImei,0,0,0,0,0
+API referenced: TelephonyManager.getLine1Number,0,0,0,0,0
+API referenced: TelephonyManager.getSubscriberId,0,0,0,0,0
+API referenced: TelephonyManager.getSimOperator,0,1,1,1,1
+API referenced: TelephonyManager.getNetworkOperatorName,1,1,1,1,1
+API referenced: Build.getSerial,1,1,1,1,1
+API referenced: AdvertisingIdClient.getAdvertisingIdInfo,1,1,1,1,1
+API referenced: ClipboardManager.getPrimaryClip,1,1,1,1,1
+API referenced: LocationManager.getLastKnownLocation,1,1,1,1,1
+API referenced: LocationManager.requestLocationUpdates,0,0,0,0,0
+API referenced: FusedLocationProviderClient.getCurrentLocation,0,0,0,0,0
+API referenced: SmsManager.sendTextMessage,0,0,0,0,0
+API referenced: SmsManager.sendMultipartTextMessage,0,0,0,0,0
+API referenced: TelecomManager.placeCall,0,0,0,0,0
+API referenced: AccessibilityService.getRootInActiveWindow,0,0,0,0,0
+API referenced: NotificationListenerService.getActiveNotifications,0,0,0,0,0
+API referenced: MediaProjection.createVirtualDisplay,0,0,0,0,1
+API referenced: AudioRecord.startRecording,0,0,1,1,1
+API referenced: MediaRecorder.start,0,0,0,0,0
+API referenced: Runtime.exec,2,3,3,3,4
+API referenced: DexClassLoader.<init> (dynamic code),0,0,0,0,0
+API referenced: InMemoryDexClassLoader.<init>,0,0,0,0,0
+API referenced: PackageManager.getInstalledPackages,0,0,0,0,0
+API referenced: PackageManager.getInstalledApplications,0,0,0,0,0
+API referenced: Window.setFlags (FLAG_SECURE candidate),1,1,1,1,1
+API referenced: Window.addFlags,1,1,1,1,1
+API referenced: Activity.setRecentsScreenshotEnabled,0,0,0,0,0
+API referenced: View.setFilterTouchesWhenObscured (tapjacking),0,0,0,0,0
+API referenced: KeyGenParameterSpec.Builder (Android Keystore),0,0,1,1,1
+API referenced: BiometricPrompt.authenticate,0,0,0,0,0
+API referenced: IntegrityManager.requestIntegrityToken,0,0,0,0,0
+API referenced: StandardIntegrityManager.prepareIntegrityToken,0,0,0,0,0
+API referenced: InstallReferrerClient.getInstallReferrer,0,0,0,0,0
+API referenced: ContentResolver.query,1,1,1,2,3
+API referenced: HealthConnectClient.readRecords,0,0,0,0,0
+API referenced: WifiManager.getConnectionInfo,0,1,1,1,1
+API referenced: BluetoothAdapter.getBondedDevices,0,0,0,0,0
+API referenced: NfcAdapter.enableReaderMode,0,0,0,0,0
+API referenced: Log.d,2,2,2,2,3
+strings: android_id string,1,1,1,1,1
+strings: ECB cipher mode string,1,1,1,1,1
+strings: DES/RC4 cipher strings,0,0,0,0,1
+strings: MD5 digest string,1,1,1,1,1
+strings: SHA-1 digest string,1,2,2,2,2
+strings: pin-sha256 / sha256/ pin strings,0,0,0,0,0
+strings: root-detection strings,2,3,3,3,3
+strings: emulator-detection strings,0,0,0,0,1
+strings: Frida/hook detection strings,4,4,4,4,4
+strings: sendDefaultPii (Sentry),0,0,0,0,0
+strings: Sentry screenshot/view-hierarchy attachment,0,0,0,0,0
+strings: Session replay masking options,0,0,0,0,0
+strings: Datadog site US1,0,0,0,0,0
+strings: Datadog site EU,0,0,0,0,0
+strings: Segment API host,0,0,0,0,0
+strings: Statsig API host,0,0,0,0,0
+strings: Bitdrift API host,0,0,0,0,0
+strings: chatgpt-staging / dev endpoints,2,2,2,2,2
+strings: http:// third-party URLs,2,3,3,3,4
+custom X509TrustManager / HostnameVerifier implementations,1,1,1,1,1
+WebView onReceivedSslError overrides that call proceed(),0,0,0,0,0

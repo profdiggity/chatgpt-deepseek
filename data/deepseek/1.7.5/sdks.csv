@@ -1,0 +1,19 @@
+sdk,vendor,country,category,classes,namespace
+Play Automatic Integrity Protection (pairip),Google,US,Licence check / anti-tamper,29,com.pairip
+Google Play Billing,Google,US,In-app purchases,3,com.android.billingclient
+Google Sign-In / Identity,Google,US,Authentication,6,com.google.android.gms.auth.api
+Android Credential Manager (passkeys),Google,US,Authentication,4,androidx.credentials
+FIDO2 / passkeys,Google,US,Authentication,1,com.google.android.gms.fido
+hCaptcha,Intuition Machines,US,Bot detection,5,com.hcaptcha
+OkHttp,Square/Block (open source),US,Networking,1,okhttp3
+Ktor,JetBrains (open source),CZ,Networking,80,io.ktor
+ByteDance AppLog (DataFinder / Volcano Engine),ByteDance (Volcano Engine),CN,Analytics,21,com.bytedance.applog
+ByteDance APM (APMPlus),ByteDance (Volcano Engine),CN,Performance and crash monitoring,28,com.bytedance.apm
+ByteDance APMInsight crash,ByteDance (Volcano Engine),CN,Crash reporting,54,com.apm.insight
+ByteDance monitor,ByteDance,CN,Monitoring,6,com.bytedance.android.monitor
+ByteDance APM services,ByteDance,CN,Monitoring,10,com.bytedance.services.apm
+Shumei SmAntiFraud,Shumei Technology,CN,Device fingerprinting / anti-fraud,197,com.ishumei
+WeChat OpenSDK,Tencent,CN,Login and sharing,217,com.tencent.mm.opensdk
+MMKV,Tencent (open source),CN,Local storage,2,com.tencent.mmkv
+WCDB,Tencent (open source),CN,Local database,73,com.tencent.wcdb
+MobTech FlyVerify,MobTech,CN,Carrier one-tap login,505,cn.fly

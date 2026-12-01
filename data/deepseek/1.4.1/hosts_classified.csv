@@ -1,0 +1,51 @@
+host,organisation,country,role
+abtest.volceapplog.com,ByteDance (Volcano Engine),CN,Third party
+accounts.google.com,Google,US,Third party
+apm.volccdn.com,ByteDance (Volcano Engine),CN,Third party
+apmplus.volces.com,ByteDance (Volcano Engine),CN,Third party
+auth.wosms.cn,China Unicom (Wo),CN,Third party
+captcha.fengkongcloud.cn,Shumei,CN,Third party
+castatic-dev.fengkongcloud.com,Shumei,CN,Third party
+castatic.fengkongcloud.com,Shumei,CN,Third party
+cdn.deepseek.com,DeepSeek,CN,First party
+chat.deepseek.com,DeepSeek,CN,First party
+chevrotain.io,,,
+config2.cmpassport.com,China Mobile,CN,Third party
+crbt.i139.cn,China Mobile,CN,Third party
+databyterangers.com.cn,ByteDance (Volcano Engine),CN,Third party
+download.deepseek.com,DeepSeek,CN,First party
+e.189.cn,China Telecom,CN,Third party
+en.wikipedia.org,Wikimedia,US,Third party
+engelschall.com,,,
+fp-it-tracker.fengkongcloud.com,Shumei,CN,Third party
+gator.volces.com,ByteDance (Volcano Engine),CN,Third party
+github.com,GitHub (Microsoft),US,Third party
+jmathtex.sourceforge.net,,,
+jquery.org,,,
+js.hcaptcha.com,hCaptcha (Intuition Machines),US,Third party
+klink.volceapplog.com,ByteDance (Volcano Engine),CN,Third party
+ktor.io,,,
+langium.org,,,
+lodash.com,,,
+log2.cmpassport.com,China Mobile,CN,Third party
+long.open.weixin.qq.com,Tencent,CN,Third party
+mon.snssdk.com,ByteDance,CN,Third party
+mp.weixin.qq.com,Tencent,CN,Third party
+ms.zzx9.cn,China Unicom (Wo),CN,Third party
+msv6.wosms.cn,China Unicom (Wo),CN,Third party
+open.weixin.qq.com,Tencent,CN,Third party
+openjsf.org,,,
+opensource.org,,,
+rcs.cmpassport.com,China Mobile,CN,Third party
+scripts.sil.org,,,
+tab.volces.com,ByteDance (Volcano Engine),CN,Third party
+tldrlegal.com,,,
+tobapplog.volceapplog.com,ByteDance (Volcano Engine),CN,Third party
+toblog.volceapplog.com,ByteDance (Volcano Engine),CN,Third party
+underscorejs.org,,,
+wap.cmpassport.com,China Mobile,CN,Third party
+www.ams.org,,,
+www.gnu.org,,,
+www.googleapis.com,Google,US,Third party
+www.slf4j.org,,,
+youtrack.jetbrains.com,,,

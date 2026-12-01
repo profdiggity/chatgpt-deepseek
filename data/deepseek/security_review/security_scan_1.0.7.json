@@ -1,0 +1,301 @@
+{
+ "version": "1.0.7",
+ "manifest_flags": {
+  "debuggable": null,
+  "allowBackup": "true",
+  "fullBackupContent": "@7F110001",
+  "dataExtractionRules": "@7F110002",
+  "usesCleartextTraffic": null,
+  "networkSecurityConfig": "@7F110003",
+  "requestLegacyExternalStorage": null,
+  "extractNativeLibs": "true",
+  "testOnly": null,
+  "hasFragileUserData": null,
+  "largeHeap": null,
+  "allowNativeHeapPointerTagging": null,
+  "enableOnBackInvokedCallback": null,
+  "localeConfig": "@7F110000",
+  "memtagMode": null,
+  "fullBackupContent_xml": "<full-backup-content/>\n",
+  "dataExtractionRules_xml": "<data-extraction-rules>\n  <cloud-backup/>\n</data-extraction-rules>\n"
+ },
+ "signing": {
+  "v1": true,
+  "v2": true,
+  "v3": false
+ },
+ "cert": {
+  "sha256": "c6893c5368f7b5122fecdafc6c4ecf49e0b3dc4e42bd166cdb646907788c7ffa",
+  "subject": "Common Name: DeepSeek, Organizational Unit: DeepSeek, Organization: DeepSeek, Locality: hangzhou, State/Province: zhejiang, Country: cn",
+  "issuer": "Common Name: DeepSeek, Organizational Unit: DeepSeek, Organization: DeepSeek, Locality: hangzhou, State/Province: zhejiang, Country: cn",
+  "not_before": "2024-11-04 02:29:09+00:00",
+  "not_after": "2052-03-22 02:29:09+00:00",
+  "key_algo": "rsa",
+  "key_bits": 2048,
+  "sig_algo": "rsassa_pkcs1v15",
+  "hash_algo": "sha256"
+ },
+ "exported": [
+  {
+   "type": "activity",
+   "name": "com.deepseek.chat.MainActivity",
+   "permission": null,
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "activity",
+   "name": "com.deepseek.chat.wxapi.WXEntryActivity",
+   "permission": null,
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": true
+  },
+  {
+   "type": "service",
+   "name": "com.google.android.gms.auth.api.signin.RevocationBoundService",
+   "permission": "com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION",
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": false
+  },
+  {
+   "type": "receiver",
+   "name": "androidx.profileinstaller.ProfileInstallReceiver",
+   "permission": "android.permission.DUMP",
+   "browsable": false,
+   "autoVerify": false,
+   "grantUriPermissions": null,
+   "authorities": null,
+   "unprotected": false
+  }
+ ],
+ "file_provider_paths": {
+  "androidx.core.content.FileProvider (com.deepseek.chat.provider)": "<paths>\n  <external-files-path name=\"Pictures\" path=\"/\"/>\n  <root-path name=\"root\" path=\"/\"/>\n</paths>\n"
+ },
+ "api_refs": {
+  "WebView.addJavascriptInterface": 1,
+  "WebSettings.setJavaScriptEnabled": 1,
+  "WebView.setWebContentsDebuggingEnabled": 0,
+  "WebSettings.setAllowFileAccess": 1,
+  "WebSettings.setAllowUniversalAccessFromFileURLs": 0,
+  "WebSettings.setAllowFileAccessFromFileURLs": 0,
+  "SslErrorHandler.proceed": 0,
+  "OkHttp CertificatePinner (Builder.add)": 0,
+  "Settings.Secure.getString (e.g. ANDROID_ID)": 1,
+  "TelephonyManager.getDeviceId": 1,
+  "TelephonyManager.getImei": 0,
+  "TelephonyManager.getLine1Number": 0,
+  "TelephonyManager.getSubscriberId": 0,
+  "TelephonyManager.getSimOperator": 0,
+  "TelephonyManager.getNetworkOperatorName": 1,
+  "Build.getSerial": 1,
+  "AdvertisingIdClient.getAdvertisingIdInfo": 1,
+  "ClipboardManager.getPrimaryClip": 1,
+  "LocationManager.getLastKnownLocation": 1,
+  "LocationManager.requestLocationUpdates": 0,
+  "FusedLocationProviderClient.getCurrentLocation": 0,
+  "SmsManager.sendTextMessage": 0,
+  "SmsManager.sendMultipartTextMessage": 0,
+  "TelecomManager.placeCall": 0,
+  "AccessibilityService.getRootInActiveWindow": 0,
+  "NotificationListenerService.getActiveNotifications": 0,
+  "MediaProjection.createVirtualDisplay": 0,
+  "AudioRecord.startRecording": 0,
+  "MediaRecorder.start": 0,
+  "Runtime.exec": 2,
+  "DexClassLoader.<init> (dynamic code)": 0,
+  "InMemoryDexClassLoader.<init>": 0,
+  "PackageManager.getInstalledPackages": 0,
+  "PackageManager.getInstalledApplications": 0,
+  "Window.setFlags (FLAG_SECURE candidate)": 1,
+  "Window.addFlags": 1,
+  "Activity.setRecentsScreenshotEnabled": 0,
+  "View.setFilterTouchesWhenObscured (tapjacking)": 0,
+  "KeyGenParameterSpec.Builder (Android Keystore)": 0,
+  "BiometricPrompt.authenticate": 0,
+  "IntegrityManager.requestIntegrityToken": 0,
+  "StandardIntegrityManager.prepareIntegrityToken": 0,
+  "InstallReferrerClient.getInstallReferrer": 0,
+  "ContentResolver.query": 1,
+  "HealthConnectClient.readRecords": 0,
+  "WifiManager.getConnectionInfo": 0,
+  "BluetoothAdapter.getBondedDevices": 0,
+  "NfcAdapter.enableReaderMode": 0,
+  "Log.d": 2
+ },
+ "string_checks": {
+  "android_id string": {
+   "count": 1,
+   "samples": [
+    "android_id"
+   ]
+  },
+  "ECB cipher mode string": {
+   "count": 1,
+   "samples": [
+    "/ECB/"
+   ]
+  },
+  "DES/RC4 cipher strings": {
+   "count": 0,
+   "samples": []
+  },
+  "MD5 digest string": {
+   "count": 1,
+   "samples": [
+    "MD5"
+   ]
+  },
+  "SHA-1 digest string": {
+   "count": 1,
+   "samples": [
+    "SHA1"
+   ]
+  },
+  "pin-sha256 / sha256/ pin strings": {
+   "count": 0,
+   "samples": []
+  },
+  "root-detection strings": {
+   "count": 2,
+   "samples": [
+    "/system/xbin/su",
+    "Test-keys"
+   ]
+  },
+  "emulator-detection strings": {
+   "count": 0,
+   "samples": []
+  },
+  "Frida/hook detection strings": {
+   "count": 4,
+   "samples": [
+    "FRIDA",
+    "Frida",
+    "Xposed",
+    "xposed"
+   ]
+  },
+  "sendDefaultPii (Sentry)": {
+   "count": 0,
+   "samples": []
+  },
+  "Sentry screenshot/view-hierarchy attachment": {
+   "count": 0,
+   "samples": []
+  },
+  "Session replay masking options": {
+   "count": 0,
+   "samples": []
+  },
+  "Datadog site US1": {
+   "count": 0,
+   "samples": []
+  },
+  "Datadog site EU": {
+   "count": 0,
+   "samples": []
+  },
+  "Segment API host": {
+   "count": 0,
+   "samples": []
+  },
+  "Statsig API host": {
+   "count": 0,
+   "samples": []
+  },
+  "Bitdrift API host": {
+   "count": 0,
+   "samples": []
+  },
+  "chatgpt-staging / dev endpoints": {
+   "count": 2,
+   "samples": [
+    "localhost",
+    "staging"
+   ]
+  },
+  "http:// third-party URLs": {
+   "count": 2,
+   "samples": [
+    "http://castatic.fengkongcloud.com",
+    "http://fp-it-tracker.fengkongcloud.com"
+   ]
+  }
+ },
+ "trust_impl": {
+  "Ljavax/net/ssl/HostnameVerifier;": [
+   {
+    "class": "LFb/c;",
+    "method": "verify",
+    "code_units": 21,
+    "instructions": [
+     "invoke-static",
+     "move-result",
+     "const/4",
+     "if-nez",
+     "goto",
+     "invoke-interface",
+     "move-result-object",
+     "aget-object",
+     "check-cast",
+     "invoke-static",
+     "move-result",
+     "return"
+    ]
+   }
+  ],
+  "onReceivedSslError": [
+   {
+    "class": "Lcom/ishumei/sdk/captcha/SmCaptchaWebView$O0000O000000oO;",
+    "calls_proceed": false,
+    "instructions": [
+     "invoke-super v1, v2, v3, v4, Landroid/webkit/WebViewClient;->onReceivedSslError(Landroid/webkit/WebView; Landroid/webkit/SslErrorHandler; Landroid/net/http/SslError;)V",
+     "invoke-virtual v4, Landroid/net/http/SslError;->getUrl()Ljava/lang/String;",
+     "move-result-object v2",
+     "iget-object v3, v1, Lcom/ishumei/sdk/captcha/SmCaptchaWebView$O0000O000000oO;->O000O00000o0O Lcom/ishumei/sdk/captcha/SmCaptchaWebView$SmOption;",
+     "invoke-virtual v3, Lcom/ishumei/sdk/captcha/SmCaptchaWebView$SmOption;->getCaptchaHtml()Ljava/lang/String;",
+     "move-result-object v3",
+     "invoke-virtual v3, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z",
+     "move-result v2",
+     "if-eqz v2, +005h",
+     "invoke-virtual v1, Lcom/ishumei/sdk/captcha/SmCaptchaWebView$O0000O000000oO;->O0000O000000oO()V",
+     "iget-object v2, v1, Lcom/ishumei/sdk/captcha/SmCaptchaWebView$O0000O000000oO;->O000O00000oO Lcom/ishumei/sdk/captcha/SmCaptchaWebView;",
+     "new-instance v3, Ljava/lang/StringBuilder;",
+     "const-string v0, \"onReceivedError: \"",
+     "invoke-direct v3, v0, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V",
+     "invoke-virtual v3, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;"
+    ]
+   },
+   {
+    "class": "Lx8/k;",
+    "calls_proceed": false,
+    "instructions": [
+     "invoke-super v0, v1, v2, v3, Landroid/webkit/WebViewClient;->onReceivedSslError(Landroid/webkit/WebView; Landroid/webkit/SslErrorHandler; Landroid/net/http/SslError;)V",
+     "new-instance v1, Ljava/lang/StringBuilder;",
+     "const-string v2, \"webview ssl error: \"",
+     "invoke-direct v1, v2, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V",
+     "invoke-virtual v1, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;",
+     "invoke-virtual v1, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;",
+     "move-result-object v1",
+     "sget-boolean v2, LJ8/b;->d Z",
+     "if-eqz v2, +009h",
+     "sget-object v2, LJ8/b;->a LO3/k;",
+     "const/4 v3, 6",
+     "invoke-virtual v2, v3, v1, LO3/k;->y(I Ljava/lang/String;)V",
+     "return-void ",
+     "new-instance v1, Ljava/lang/IllegalStateException;",
+     "const-string v2, \"Do you forget to initialize XLog?\""
+    ]
+   }
+  ]
+ }
+}

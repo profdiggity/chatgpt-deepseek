@@ -1,0 +1,10 @@
+libEncryptorP.so
+libWCDB.so
+libandroidx.graphics.path.so
+libapminsighta.so
+libapminsightb.so
+libc++_shared.so
+libmmkv.so
+librscrypto.so
+libsmsdk.so
+libvolc_log.so

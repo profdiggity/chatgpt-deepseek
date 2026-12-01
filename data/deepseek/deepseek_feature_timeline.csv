@@ -1,0 +1,10 @@
+feature (from app strings),1.0.7 (27 Jan 2025),1.4.1 (Sep 2025),1.7.5 (Feb 2026),2.0.1 (Apr 2026),2.8.0 (Nov 2026)
+"Training opt-out (""Improve the model for everyone"")",0,1,1,1,1
+Collected Personal Information page,0,1,1,1,1
+Minor Mode with guardian phone number,0,0,0,0,6
+Mainland China phone-number requirement text,0,0,0,0,1
+"Voice call (""Call DeepSeek"")",0,0,0,0,1
+Photo-to-Ask / camera tiles,0,0,0,0,2
+Export data,0,0,0,0,1
+Login devices management,0,0,0,0,1
+Read aloud (TTS),0,0,0,0,3

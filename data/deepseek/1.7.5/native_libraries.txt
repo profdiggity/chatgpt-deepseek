@@ -1,0 +1,13 @@
+libEncryptorP.so
+libWCDB.so
+libandroidx.graphics.path.so
+libapminsighta.so
+libapminsightb.so
+libc++_shared.so
+libflipped.so
+libft_native_dump_mgr.so
+libft_native_exp_lib.so
+libmmkv.so
+librscrypto.so
+libsmsdk.so
+libvolc_log.so

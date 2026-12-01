@@ -1,0 +1,59 @@
+{
+ "package": "com.deepseek.chat",
+ "version_name": "1.7.5",
+ "version_code": "172",
+ "min_sdk": "23",
+ "target_sdk": "36",
+ "signing_cert_sha256": [
+  "1eecc46fdc2173437d70140f163aaa97941d41b04d91da3eb689aec4f339abeb",
+  "c6893c5368f7b5122fecdafc6c4ecf49e0b3dc4e42bd166cdb646907788c7ffa"
+ ],
+ "signing_subject": [
+  "Common Name: Android, Organizational Unit: Android, Organization: Google Inc., Locality: Mountain View, State/Province: California, Country: US",
+  "Common Name: DeepSeek, Organizational Unit: DeepSeek, Organization: DeepSeek, Locality: hangzhou, State/Province: zhejiang, Country: cn"
+ ],
+ "file_sha256": {
+  "com.deepseek.chat.apk": "9c43f21bea029652041d7763dbc2698f2f3a437e1733132ed001486e4093ac30",
+  "config.vi.apk": "ed1652bfd103b9dfc30b4fb553f26fee4326e8fe17b8ae79fe36d2815bb79ea4",
+  "config.ko.apk": "8f64797e8eb9fc04c8058f25c839aa60cf3038327cf400d107326b2fb91816ab",
+  "config.armeabi_v7a.apk": "369fc4d5d2a217d61f7d5d540df6b53fc66e7e7c854fa566f8899e4e328957de",
+  "config.de.apk": "f2a13fca186dd580f0e2522865fa45a057f0dd4f3c4025597afb4bbcd5af7c7f",
+  "config.pt.apk": "e58bf92c68ae4ede7fa8588169b81f9d42629f4bd3d0d08b7f2a6ddf7fae6895",
+  "config.in.apk": "699d0ba02f93580666c06d68ae641686fe8d344785ba28660452324991889bbb",
+  "config.tr.apk": "6e15be282b70e2affd40a9a702dd4583755f3f92f6b62f02cbf5438c1cc43152",
+  "config.th.apk": "c14f7f10a9270869ea42856b7dea1a53693425229b520aa72432f47986f35fb9",
+  "config.ja.apk": "79b23e1fe34ff2abc344976f06f2e6eab3fc4eb0bdde886be15fc3d287a1a242",
+  "config.fr.apk": "d7aa0bc7020d6f10bf001c31f4cb9a7529e8f7ea0575472bf85d444da90f1447",
+  "config.hi.apk": "9af66c0f3ffe82cc5da65217f08cde48dc1eeb32c071ca8c8ec140e5292c5ec8",
+  "config.hdpi.apk": "6748d04e5f3da41d6502ab16816988d96213e9c54f9479b40d22972f6d17abbe",
+  "config.it.apk": "5503312e60840631711434f59cf8728af51dc22dbaca9cd5aab7fbc379018f65",
+  "config.ru.apk": "840c01fbd0b65bfad9fb23425fc274e5a82bf6afb2a40e6cc1ddaee6a0e42020",
+  "config.my.apk": "91b71217247b88585bd5b0b97d919db62f087be25bcf482a52171d81ed470ebf",
+  "config.ar.apk": "0b6027f7070495379c1543554ea0a17f99f41579e04eca1cca12241e3ca396ef",
+  "config.es.apk": "529dfed7ff1053293b41409155dbd74e773a2bd8007d6ee59f297af9b2ccf4ab",
+  "config.zh.apk": "638165457fd828d4705bdac24d9e13190d7e88036db84b1e84a70788bf70bd8a"
+ },
+ "class_count": 12669,
+ "res_strings_count": 626,
+ "uses_features": [
+  "android.hardware.camera",
+  "android.hardware.microphone"
+ ],
+ "app_attrs": {
+  "theme": "@7F0F0110",
+  "label": "@7F0E002E",
+  "icon": "@7F0C0000",
+  "name": "com.deepseek.chat.App",
+  "allowBackup": "false",
+  "supportsRtl": "true",
+  "extractNativeLibs": "true",
+  "fullBackupContent": "@7F120001",
+  "usesCleartextTraffic": "false",
+  "networkSecurityConfig": "@7F120005",
+  "roundIcon": "@7F0C0001",
+  "appComponentFactory": "androidx.core.app.CoreComponentFactory",
+  "dataExtractionRules": "@7F120003",
+  "localeConfig": "@7F120000",
+  "enableOnBackInvokedCallback": "true"
+ }
+}

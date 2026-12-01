@@ -1,0 +1,11 @@
+application,period,processing_topic,relevant_policy,technical_or_external_evidence,legal_question,evidence_type
+ChatGPT,2025-08,User submissions and content retention,Rest-of-world privacy 2025-06-27,Source policy and device/SDK inventories,POPIA purpose and participation,"provider declaration, app code"
+ChatGPT,2026-04 to 2026-11,Advertising and marketing,US/EU privacy revisions,"Advertising ID declaration, app personalization features",Openness and processing purpose,"provider declaration, manifest"
+ChatGPT,2026-11,Health Connect permissions and record reads,Health Privacy Notice and Health Connect help,43 health permissions; compiled health features,Sensitive data safeguards and user choice,"feature notice, static capability"
+ChatGPT,2026-11,Payment and account-linking data,Wallet Privacy Notice and Wallet Terms,"Plaid/Stripe, VGS configuration","Supplier roles, purpose, retention","feature notice, static capability"
+ChatGPT,2026-11,"Crash, session and event telemetry","Consumer privacy policy, provider categories","Segment, Sentry, Datadog, Bitdrift",Data minimization and openness,static SDK vs categorical disclosure
+DeepSeek,2025-01,Historical prompt and identifier transfers,December 2024 privacy policy,PIPC dated 2025 findings on Volcano,Cross-border and transparency,regulator finding; historical policy
+DeepSeek,2025-09 to 2026-11,Shumei device and process information,Chinese third-party SDK list,Shumei classes and libsmsdk,"Purpose, necessity, third-party processor",company-specific SDK disclosure; static
+DeepSeek,2025-09 to 2026-11,Carrier one-click authentication,Chinese SDK list and carrier privacy terms,"MobTech, China Mobile/Unicom/Telecom routes",Notice and processing limits,company-specific disclosure; static
+DeepSeek,2026-11,Voice and real-time communication,English/Chinese 2026 privacy documents,Microphone declaration and Tencent LiteAV,"Information notice, media processing",company policy; static capability
+DeepSeek,2025-2026,Application analytics and performance monitoring,Volcengine entries in Chinese SDK list,ByteDance AppLog/APM class and native code,Security purpose versus analytics,company disclosure; static

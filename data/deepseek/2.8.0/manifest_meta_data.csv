@@ -1,0 +1,23 @@
+name,value_or_resource
+android.support.FILE_PROVIDER_PATHS,@7F120006
+asset_statements,@7F0F0049
+custom-AppKey,3b19…6468 (redacted)
+custom-AppSecret,98c6…7ea4 (redacted)
+custom-Https,yes
+android.app.shortcuts,@7F120007
+autoStoreLocales,true
+com.google.android.play.billingclient.version,8.0.0
+androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER,androidx.camera.camera2.Camera2Config$DefaultProvider
+androidx.credentials.CREDENTIAL_PROVIDER_KEY,androidx.credentials.playservices.CredentialProviderPlayServicesImpl
+com.google.android.gms.version,@7F090004
+androidx.emoji2.text.EmojiCompatInitializer,androidx.startup
+androidx.compose.runtime.tracing.ComposeTracingInitializer,androidx.startup
+androidx.lifecycle.ProcessLifecycleInitializer,androidx.startup
+androidx.tracing.perfetto.StartupTracingInitializer,androidx.startup
+androidx.profileinstaller.ProfileInstallerInitializer,androidx.startup
+backend:com.google.android.datatransport.cct.CctBackendFactory,cct
+com.android.vending.splits.required,true
+com.android.stamp.source,https://play.google.com/store
+com.android.stamp.type,STAMP_TYPE_DISTRIBUTION_APK
+com.android.vending.splits,@7F120008
+com.android.vending.derived.apk.id,4
