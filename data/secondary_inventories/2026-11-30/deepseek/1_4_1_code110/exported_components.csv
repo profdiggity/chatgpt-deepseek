@@ -1,0 +1,6 @@
+Type,Component,Required permission,Intent-filter excerpt
+receiver,ShareResultReceiver,(none),
+activity,MainActivity,(none),actions=android.intent.action.MAIN;data= | actions=android.intent.action.VIEW;data=scheme=com.deepseek.chat;host=authorized_androi
+activity,WXEntryActivity,(none),
+service,RevocationBoundService,com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION,
+receiver,ProfileInstallReceiver,android.permission.DUMP,actions=androidx.profileinstaller.action.INSTALL_PROFILE;data= | actions=androidx.profileinstaller.action.SKIP_FILE;data= | action

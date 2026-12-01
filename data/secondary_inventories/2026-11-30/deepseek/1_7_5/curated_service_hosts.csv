@@ -1,0 +1,57 @@
+hostname,operator_or_service,service_role,literal_url_examples,evidence_source,distinct_files,distinct_indices,evidence_status
+205977709770-d5tq15okhed1frem9bm162csm4ro5rl8.apps.googleusercontent.com,Google,Google sign-in and/or service libraries,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+abtest.volceapplog.com,Volcengine / ByteDance,"Analytics, telemetry or performance monitoring",https://abtest.volceapplog.com/service/2/abtest_config/,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+accounts.google.com,Google,Google sign-in and/or service libraries,https://accounts.google.com/o/oauth2/revoke,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+api-auth.zztfly.com,MobTech / FlyVerify,Phone verification / carrier authentication,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+api-fp-retry-bj.fengkongcloud.com,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+api-fp-retry-na.fengkongcloud.com,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+api-fp-retry-sa.fengkongcloud.com,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+apm.volccdn.com,Volcengine / ByteDance,"Analytics, telemetry or performance monitoring",https://apm.volccdn.com/mars-web/apmplus/web/browser.cn.js,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+apmplus.volces.com,Volcengine / ByteDance,"Analytics, telemetry or performance monitoring",https://apmplus.volces.com/apm/device_register | https://apmplus.volces.com/monitor/collect/c/cloudcontrol/file | https://apmplus.volces.com/monitor/collect/c/core_dump_collect | https://apmplus.volces.com/monitor/collect/c/crash | https://apmplus.volces.com/monitor/collect/c/crash_portrait,com.deepseek.chat.apk/classes.dex,1,13,static candidate only
+auth.wosms.cn,China Unicom,Carrier authentication,https://auth.wosms.cn/dro/netm/v1.0/qc,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+captcha-xjp.fengkongcloud.com,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+captcha.fengkongcloud.cn,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",https://captcha.fengkongcloud.cn/ca/v1/log,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+captcha.fengkongcloud.com,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+castatic-xjp.fengkongcloud.com,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+castatic.fengkongcloud.com,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",http://castatic.fengkongcloud.com/pr/v1.0.4/assets/GT-Walsheim-Pro-Bold.ttf | https://castatic.fengkongcloud.com/pr/v1.0.4/index.html,com.deepseek.chat.apk/classes.dex,1,3,static candidate only
+cdn-api-auth.zztfly.com,MobTech / FlyVerify,Phone verification / carrier authentication,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+cdn.deepseek.com,DeepSeek,"First-party service, authentication, content/API/CDN",https://cdn.deepseek.com/client-resource/mobile_report_inject.js | https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html | https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html | https://cdn.deepseek.com/policies/zh-CN/app-permissions.html | https://cdn.deepseek.com/policies/zh-CN/collected-personal-information.html,com.deepseek.chat.apk/classes.dex,1,8,static candidate only
+cfgc.zztfly.com,MobTech / FlyVerify,Phone verification / carrier authentication,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+chat.deepseek.com,DeepSeek,"First-party service, authentication, content/API/CDN",,com.deepseek.chat.apk/classes.dex,1,2,static candidate only
+conf-auth.zztfly.com,MobTech / FlyVerify,Phone verification / carrier authentication,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+config2.cmpassport.com,China Mobile,Carrier login and one-click authentication,https://config2.cmpassport.com/client/uniConfig,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+crbt.i139.cn,China Mobile,Carrier login and one-click authentication,http://crbt.i139.cn/may/pretoken/V2,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+crbt.i139.cn:8181,China Mobile,Carrier login and one-click authentication,http://crbt.i139.cn/may/pretoken/V2,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+databyterangers.com.cn,Volcengine / ByteDance,"Analytics, telemetry or performance monitoring",https://databyterangers.com.cn | https://databyterangers.com.cn/simulator/mobile/log,com.deepseek.chat.apk/classes.dex,1,2,static candidate only
+devc.zztfly.com,MobTech / FlyVerify,Phone verification / carrier authentication,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+download.deepseek.com,DeepSeek,"First-party service, authentication, content/API/CDN",https://download.deepseek.com/app,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+e.189.cn,China Telecom,Carrier authentication,https://e.189.cn/sdk/agreement/detail.do,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+errc.zztfly.com,MobTech / FlyVerify,Phone verification / carrier authentication,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+fdl.zztfly.com,MobTech / FlyVerify,Phone verification / carrier authentication,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+fp-it-tracker.fengkongcloud.com,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",http://fp-it-tracker.fengkongcloud.com/v3/tracker | https://fp-it-tracker.fengkongcloud.com/v3/tracker,com.deepseek.chat.apk/classes.dex,1,2,static candidate only
+fp-it.fengkongcloud.com,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+fp-na-it-acc.fengkongcloud.com,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+fp-sa-it.fengkongcloud.com,Shumei anti-fraud,"Device fingerprinting, risk-control and captcha",,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+gator.volces.com,Volcengine / ByteDance,"Analytics, telemetry or performance monitoring",https://gator.volces.com | https://gator.volces.com/service/2/app_alert_check/ | https://gator.volces.com/service/2/device_register/ | https://gator.volces.com/service/2/device_update | https://gator.volces.com/service/2/log_settings/,com.deepseek.chat.apk/classes.dex,1,6,static candidate only
+gd.zztfly.com,MobTech / FlyVerify,Phone verification / carrier authentication,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+hif-dliq.deepseek.com,DeepSeek,"First-party service, authentication, content/API/CDN",https://hif-dliq.deepseek.com/query,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+hif-leim.deepseek.com,DeepSeek,"First-party service, authentication, content/API/CDN",https://hif-leim.deepseek.com/query,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+js.hcaptcha.com,hCaptcha,Human-verification service,https://js.hcaptcha.com/1/api.js,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+klink.volceapplog.com,Volcengine / ByteDance,"Analytics, telemetry or performance monitoring",https://klink.volceapplog.com/service/2/app_alert_check/ | https://klink.volceapplog.com/service/2/device_register/ | https://klink.volceapplog.com/service/2/device_update,com.deepseek.chat.apk/classes.dex,1,3,static candidate only
+log-auth.zztfly.com,MobTech / FlyVerify,Phone verification / carrier authentication,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+log2.cmpassport.com,China Mobile,Carrier login and one-click authentication,https://log2.cmpassport.com/log/logReport,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+log2.cmpassport.com:9443,China Mobile,Carrier login and one-click authentication,https://log2.cmpassport.com/log/logReport,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+long.open.weixin.qq.com,Tencent,"WeChat, real-time media, and cloud support",https://long.open.weixin.qq.com/connect/l/qrconnect,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+mp.weixin.qq.com,Tencent,"WeChat, real-time media, and cloud support",https://mp.weixin.qq.com/publicpoc/opensdkconf,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+msv6.wosms.cn,China Unicom,Carrier authentication,https://msv6.wosms.cn/dro/netm/v1.0/qc | https://msv6.wosms.cn/html/oauth/protocol2.html,com.deepseek.chat.apk/classes.dex,1,2,static candidate only
+open.weixin.qq.com,Tencent,"WeChat, real-time media, and cloud support",https://long.open.weixin.qq.com/connect/l/qrconnect | https://open.weixin.qq.com/connect/sdk/qrconnect,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+openway.deepseeksvc.com,DeepSeek,"First-party service, authentication, content/API/CDN",https://openway.deepseeksvc.com,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+rcs.cmpassport.com,China Mobile,Carrier login and one-click authentication,https://rcs.cmpassport.com/unisdk/rs/scripAndTokenForHttps,com.deepseek.chat.apk/classes.dex,1,2,static candidate only
+static.deepseek.com,DeepSeek,"First-party service, authentication, content/API/CDN",https://static.deepseek.com/faq/index.html,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+tab.volces.com,Volcengine / ByteDance,"Analytics, telemetry or performance monitoring",https://tab.volces.com/service/2/abtest_config/,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+tgc.zztfly.com,MobTech / FlyVerify,Phone verification / carrier authentication,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+tobapplog.volceapplog.com,Volcengine / ByteDance,"Analytics, telemetry or performance monitoring",https://tobapplog.volceapplog.com/service/2/app_log/,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+toblog.volceapplog.com,Volcengine / ByteDance,"Analytics, telemetry or performance monitoring",https://toblog.volceapplog.com/service/2/app_log/ | https://toblog.volceapplog.com/service/2/log_settings/ | https://toblog.volceapplog.com/service/2/profile/,com.deepseek.chat.apk/classes.dex,1,3,static candidate only
+upc.zztfly.com,MobTech / FlyVerify,Phone verification / carrier authentication,,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+wap.cmpassport.com,China Mobile,Carrier login and one-click authentication,https://wap.cmpassport.com/resources/html/contract.html,com.deepseek.chat.apk/classes.dex,1,1,static candidate only
+www.googleapis.com,Google,Google sign-in and/or service libraries,https://www.googleapis.com/auth/games | https://www.googleapis.com/auth/games_lite,com.deepseek.chat.apk/classes.dex,1,2,static candidate only

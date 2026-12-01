@@ -1,0 +1,3 @@
+container,dex,size_bytes,sha256,strings,class_definitions
+com.deepseek.chat.apk,classes.dex,11579236,45cbdb795b20555f4b1779720a3ea148647a510b91bcfa868843dd45f2affb07,65041,12091
+com.deepseek.chat.apk,classes2.dex,586080,e5b158ec188b5fb3f9dd2e1bdd6a4dbb52a86031a4b9a79378d686bb63d6e920,3118,578

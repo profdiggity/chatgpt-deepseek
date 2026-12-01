@@ -1,0 +1,6 @@
+Build,Min,Target,Perm.,Comp.,Export,No gate,Backup
+1.0.7 (Jan 2025),21,35,7,17,4,2,true
+1.4.1 (Sep 2025),21,36,10,22,5,3,false
+1.7.5 (Feb 2026),23,36,11,27,5,3,false
+2.0.1 (Apr 2026),23,36,12,27,5,3,false
+2.8.0 (Nov 2026),32,36,23,39,10,4,false

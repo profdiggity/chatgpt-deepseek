@@ -1,0 +1,28 @@
+type,name,exported,permission,read_permission,write_permission,authorities,enabled,intent_filters
+activity,com.deepseek.chat.wxapi.WXEntryActivity,true,,,,,,
+provider,com.deepseek.chat.system.AppFileProvider,false,,,,com.deepseek.chat.provider,,
+receiver,com.deepseek.chat.system.ShareResultReceiver,true,,,,,true,
+activity,com.deepseek.chat.MainActivity,true,,,,,,"actions=android.intent.action.MAIN;data= | actions=android.intent.action.VIEW;data=scheme=com.deepseek.chat;host=authorized_android | actions=android.intent.action.VIEW;data=scheme=dpsk,host=chat,pathPrefix=/new,pathPrefix=/share"
+service,androidx.appcompat.app.AppLocalesMetadataHolderService,false,,,,,false,
+provider,cn.fly.FlyProvider,false,,,,com.deepseek.chat.cn.fly.FlyProvider,,
+activity,cn.fly.id.NFlyIDSYActivity,false,,,,,,actions=cn.fly.id.app_lk;data=
+activity,com.android.billingclient.api.ProxyBillingActivity,false,,,,,,
+activity,com.android.billingclient.api.ProxyBillingActivityV2,false,,,,,,
+service,androidx.credentials.playservices.CredentialProviderMetadataHolder,false,,,,,true,
+activity,androidx.credentials.playservices.HiddenActivity,false,,,,,true,
+activity,com.google.android.gms.auth.api.signin.internal.SignInHubActivity,false,,,,,,
+service,com.google.android.gms.auth.api.signin.RevocationBoundService,true,com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION,,,,,
+activity,com.google.android.gms.common.api.GoogleApiActivity,false,,,,,,
+provider,androidx.startup.InitializationProvider,false,,,,com.deepseek.chat.androidx-startup,,
+provider,ru.noties.jlatexmath.JLatexMathInitProvider,false,,,,com.deepseek.chat.jlatexmathinitprovider,,
+service,com.google.android.datatransport.runtime.backends.TransportBackendDiscovery,false,,,,,,
+service,com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService,false,android.permission.BIND_JOB_SERVICE,,,,,
+receiver,com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver,false,,,,,,
+receiver,androidx.profileinstaller.ProfileInstallReceiver,true,android.permission.DUMP,,,,true,actions=androidx.profileinstaller.action.INSTALL_PROFILE;data= | actions=androidx.profileinstaller.action.SKIP_FILE;data= | actions=androidx.profileinstaller.action.SAVE_PROFILE;data= | actions=androidx.profileinstaller.action.BENCHMARK_OPERATION;data=
+activity,com.bytedance.applog.migrate.MigrateDetectorActivity,false,,,,,,
+receiver,com.bytedance.applog.collector.Collector,false,,,,,true,
+provider,com.bytedance.frameworks.core.apm.contentprovider.MonitorContentProvider,false,,,,com.deepseek.chat.apm,,
+service,com.bytedance.apm6.traffic.TrafficTransportService,false,,,,,true,
+activity,com.google.android.play.core.common.PlayCoreDialogWrapperActivity,false,,,,,,
+activity,com.pairip.licensecheck.LicenseActivity,false,,,,,,
+provider,com.pairip.licensecheck.LicenseContentProvider,false,,,,com.deepseek.chat.com.pairip.licensecheck.LicenseContentProvider,,

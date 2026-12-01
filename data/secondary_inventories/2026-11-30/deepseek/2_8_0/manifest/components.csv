@@ -1,0 +1,40 @@
+type,name,exported,permission,read_permission,write_permission,authorities,enabled,intent_filters
+activity,com.deepseek.chat.wxapi.WXEntryActivity,true,,,,,,
+provider,com.deepseek.chat.system.AppFileProvider,false,,,,com.deepseek.chat.provider,,
+receiver,com.deepseek.chat.system.ShareResultReceiver,true,,,,,true,
+activity,com.deepseek.chat.MainActivity,true,,,,,,"actions=android.intent.action.MAIN;data= | actions=android.intent.action.VIEW;data=scheme=com.deepseek.chat;host=authorized_android | actions=android.intent.action.VIEW;data=scheme=dpsk,host=chat,pathPrefix=/new,pathPrefix=/share"
+activity,com.deepseek.chat.ShareProxyActivity,true,,,,,,"actions=android.intent.action.SEND,android.intent.action.SEND_MULTIPLE;data=mimeType=image/*,mimeType=text/*,mimeType=application/cu-seeme,mimeType=application/ecmascript,mimeType=application/epub+zip,mimeType=application/javascript,mimeType=application/json,mimeType=application/ld+json,mimeType=application/mathematica,mimeType=application/msword,mimeType=application/octet-stream,mimeType=application/pdf,mimeType=application/pgp-signature,mimeType=application/postscript,mimeType=application/rdf+xml,mimeType=application/rss+xml,mimeType=application/ttml+xml,mimeType=application/vnd.google-earth.kml+xml,mimeType=application/vnd.mozilla.xul+xml,mimeType=application/vnd.ms-excel,mimeType=application/vnd.ms-powerpoint,mimeType=application/vnd.openxmlformats-officedocument.presentationml.presentation,mimeType=application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,mimeType=application/vnd.openxmlformats-officedocument.wordprocessingml.document,mimeType=application/vnd.visio,mimeType=application/x-cdf,mimeType=application/x-freemind,mimeType=application/x-hdf,mimeType=application/x-internet-signup,mimeType=application/x-maker,mimeType=application/x-mobipocket-ebook,mimeType=application/x-msdos-program,mimeType=application/x-netcdf,mimeType=application/x-ns-proxy-autoconfig,mimeType=application/x-ruby,mimeType=application/x-scilab,mimeType=application/x-sql,mimeType=application/x-tex-gf,mimeType=application/x-troff,mimeType=application/x-troff-man,mimeType=application/x-troff-me,mimeType=application/x-troff-ms,mimeType=application/xhtml+xml,mimeType=application/xml,mimeType=application/xslt+xml,mimeType=audio/x-scpls,mimeType=chemical/x-mdl-rdfile,mimeType=chemical/x-molconn-z,mimeType=chemical/x-mopac-out,mimeType=model/x3d+xml,mimeType=video/fli,mimeType=video/mp2t,mimeType=video/mp2ts,mimeType=video/mpeg | actions=android.intent.action.VIEW;data=scheme=content,mimeType=image/*,mimeType=text/*,mimeType=application/cu-seeme,mimeType=application/ecmascript,mimeType=application/epub+zip,mimeType=application/javascript,mimeType=application/json,mimeType=application/ld+json,mimeType=application/mathematica,mimeType=application/msword,mimeType=application/octet-stream,mimeType=application/pdf,mimeType=application/pgp-signature,mimeType=application/postscript,mimeType=application/rdf+xml,mimeType=application/rss+xml,mimeType=application/ttml+xml,mimeType=application/vnd.google-earth.kml+xml,mimeType=application/vnd.mozilla.xul+xml,mimeType=application/vnd.ms-excel,mimeType=application/vnd.ms-powerpoint,mimeType=application/vnd.openxmlformats-officedocument.presentationml.presentation,mimeType=application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,mimeType=application/vnd.openxmlformats-officedocument.wordprocessingml.document,mimeType=application/vnd.visio,mimeType=application/x-cdf,mimeType=application/x-freemind,mimeType=application/x-hdf,mimeType=application/x-internet-signup,mimeType=application/x-maker,mimeType=application/x-mobipocket-ebook,mimeType=application/x-msdos-program,mimeType=application/x-netcdf,mimeType=application/x-ns-proxy-autoconfig,mimeType=application/x-ruby,mimeType=application/x-scilab,mimeType=application/x-sql,mimeType=application/x-tex-gf,mimeType=application/x-troff,mimeType=application/x-troff-man,mimeType=application/x-troff-me,mimeType=application/x-troff-ms,mimeType=application/xhtml+xml,mimeType=application/xml,mimeType=application/xslt+xml | actions=android.intent.action.PROCESS_TEXT;data=mimeType=text/plain | actions=com.deepseek.chat.action.NEW_CHAT,com.deepseek.chat.action.OPEN_CHAT,com.deepseek.chat.action.CAMERA_ASK,com.deepseek.chat.action.PICTURE_ASK;data="
+activity,com.deepseek.chat.ui.pages.table.TablePreviewActivity,,,,,,,
+service,com.deepseek.chat.services.tile.OpenChatTileService,true,android.permission.BIND_QUICK_SETTINGS_TILE,,,,,actions=android.service.quicksettings.action.QS_TILE;data=
+service,com.deepseek.chat.services.tile.CameraAskTileService,true,android.permission.BIND_QUICK_SETTINGS_TILE,,,,,actions=android.service.quicksettings.action.QS_TILE;data=
+service,com.deepseek.chat.services.tile.PictureAskTileService,true,android.permission.BIND_QUICK_SETTINGS_TILE,,,,,actions=android.service.quicksettings.action.QS_TILE;data=
+service,androidx.appcompat.app.AppLocalesMetadataHolderService,false,,,,,false,
+service,com.deepseek.chat.services.foreground.media.MediaPlaybackForegroundService,false,,,,,,
+provider,cn.fly.FlyProvider,false,,,,com.deepseek.chat.cn.fly.FlyProvider,,
+activity,cn.fly.id.NFlyIDSYActivity,false,,,,,,actions=cn.fly.id.app_lk;data=
+service,com.deepseek.feature.call.foreground.CallForegroundService,false,,,,,,
+activity,com.android.billingclient.api.ProxyBillingActivity,false,,,,,,
+activity,com.android.billingclient.api.ProxyBillingActivityV2,false,,,,,,
+service,androidx.camera.core.impl.MetadataHolderService,false,,,,,false,
+service,androidx.credentials.playservices.CredentialProviderMetadataHolder,false,,,,,true,
+activity,androidx.credentials.playservices.HiddenActivity,false,,,,,true,
+activity,com.google.android.gms.auth.api.signin.internal.SignInHubActivity,false,,,,,,
+service,com.google.android.gms.auth.api.signin.RevocationBoundService,true,com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION,,,,,
+activity,com.google.android.gms.common.api.GoogleApiActivity,false,,,,,,
+provider,androidx.startup.InitializationProvider,false,,,,com.deepseek.chat.androidx-startup,,
+provider,ru.noties.jlatexmath.JLatexMathInitProvider,false,,,,com.deepseek.chat.jlatexmathinitprovider,,
+receiver,androidx.tracing.perfetto.TracingReceiver,true,android.permission.DUMP,,,,true,"actions=androidx.tracing.perfetto.action.ENABLE_TRACING,androidx.tracing.perfetto.action.ENABLE_TRACING_COLD_START,androidx.tracing.perfetto.action.DISABLE_TRACING_COLD_START;data="
+receiver,androidx.tracing.perfetto.StartupTracingConfigStoreIsEnabledGate,false,,,,,false,
+receiver,androidx.profileinstaller.ProfileInstallReceiver,true,android.permission.DUMP,,,,true,actions=androidx.profileinstaller.action.INSTALL_PROFILE;data= | actions=androidx.profileinstaller.action.SKIP_FILE;data= | actions=androidx.profileinstaller.action.SAVE_PROFILE;data= | actions=androidx.profileinstaller.action.BENCHMARK_OPERATION;data=
+service,com.google.android.datatransport.runtime.backends.TransportBackendDiscovery,false,,,,,,
+service,com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService,false,android.permission.BIND_JOB_SERVICE,,,,,
+receiver,com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver,false,,,,,,
+activity,com.bytedance.applog.migrate.MigrateDetectorActivity,false,,,,,,
+receiver,com.bytedance.applog.collector.Collector,false,,,,,true,
+provider,com.bytedance.frameworks.core.apm.contentprovider.MonitorContentProvider,false,,,,com.deepseek.chat.apm,,
+service,com.bytedance.apm6.traffic.TrafficTransportService,false,,,,,true,
+activity,com.google.android.play.core.common.PlayCoreDialogWrapperActivity,false,,,,,,
+activity,com.tencent.liteav.audio2.permission.PermissionActivity,,,,,,,
+activity,com.tencent.rtmp.video.TXScreenCapture$TXScreenCaptureAssistantActivity,,,,,,,
+service,com.tencent.rtmp.video.ScreenCaptureService,false,,,,,,
+activity,com.pairip.licensecheck.LicenseActivity,false,,,,,,

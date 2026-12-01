@@ -1,0 +1,13 @@
+type,name,xml
+package,com.tencent.mm,"<package xmlns:android=""http://schemas.android.com/apk/res/android"" android:name=""com.tencent.mm"" />"
+package,com.google.android.gms,"<package xmlns:android=""http://schemas.android.com/apk/res/android"" android:name=""com.google.android.gms"" />"
+intent,,"<intent xmlns:android=""http://schemas.android.com/apk/res/android""><action android:name=""android.support.customtabs.action.CustomTabsService"" /></intent>"
+intent,,"<intent xmlns:android=""http://schemas.android.com/apk/res/android""><action android:name=""android.intent.action.SENDTO"" /><data android:scheme=""mailto"" /></intent>"
+intent,,"<intent xmlns:android=""http://schemas.android.com/apk/res/android""><action android:name=""com.android.vending.billing.InAppBillingService.BIND"" /></intent>"
+intent,,"<intent xmlns:android=""http://schemas.android.com/apk/res/android""><action android:name=""com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"" /></intent>"
+package,com.huawei.multimedia.audioengine,"<package xmlns:android=""http://schemas.android.com/apk/res/android"" android:name=""com.huawei.multimedia.audioengine"" />"
+package,com.hihonor.android.magicx.media.audioengine,"<package xmlns:android=""http://schemas.android.com/apk/res/android"" android:name=""com.hihonor.android.magicx.media.audioengine"" />"
+package,com.oplus.karaoke,"<package xmlns:android=""http://schemas.android.com/apk/res/android"" android:name=""com.oplus.karaoke"" />"
+package,com.coloros.karaoke,"<package xmlns:android=""http://schemas.android.com/apk/res/android"" android:name=""com.coloros.karaoke"" />"
+package,com.coloros.ocs.opencapabilityservice,"<package xmlns:android=""http://schemas.android.com/apk/res/android"" android:name=""com.coloros.ocs.opencapabilityservice"" />"
+package,com.oplus.ocs,"<package xmlns:android=""http://schemas.android.com/apk/res/android"" android:name=""com.oplus.ocs"" />"

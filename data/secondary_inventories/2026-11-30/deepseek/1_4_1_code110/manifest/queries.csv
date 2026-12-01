@@ -1,0 +1,4 @@
+type,name,xml
+package,com.tencent.mm,"<package xmlns:android=""http://schemas.android.com/apk/res/android"" android:name=""com.tencent.mm"" />"
+package,com.google.android.gms,"<package xmlns:android=""http://schemas.android.com/apk/res/android"" android:name=""com.google.android.gms"" />"
+intent,,"<intent xmlns:android=""http://schemas.android.com/apk/res/android""><action android:name=""android.support.customtabs.action.CustomTabsService"" /></intent>"

@@ -1,0 +1,26 @@
+sdk_family,matched_class_count,source_dexes,samples
+ByteDance AppLog,15,com.deepseek.chat.apk/classes.dex,Lcom/bytedance/applog/store/kv/IKVStore;; Lcom/bytedance/applog/DynamicValueCallback;; Lcom/bytedance/applog/alink/util/LinkUtils;; Lcom/bytedance/applog/collector/Collector;
+ByteDance APM,30,com.deepseek.chat.apk/classes.dex,Lcom/bytedance/apm/insight/IDynamicParams;; Lcom/bytedance/apm/agent/instrumentation/HttpInstrumentation;; Lcom/bytedance/apm/agent/instrumentation/OkHttp3Instrumentation;; Lcom/bytedance/apm/agent/v2/InstructOperationSwitch;
+Volcengine telemetry,0,,
+MobTech / FlyVerify,506,com.deepseek.chat.apk/classes.dex,Lcn/fly/verify/common/callback/OperationCallback;; Lcn/fly/FlyProvider;; Lcn/fly/a;; Lcn/fly/b;
+Tencent SDK,292,com.deepseek.chat.apk/classes.dex,Lcom/tencent/mm/opensdk/openapi/IWXAPIEventHandler;; Lcom/tencent/wcdb/core/Transaction;; Lcom/tencent/mm/opensdk/R;; Lcom/tencent/mm/opensdk/channel/MMessageActV2$1;
+Tencent LiteAV/TRTC,0,,
+WeChat OpenSDK,217,com.deepseek.chat.apk/classes.dex,Lcom/tencent/mm/opensdk/openapi/IWXAPIEventHandler;; Lcom/tencent/mm/opensdk/R;; Lcom/tencent/mm/opensdk/channel/MMessageActV2$1;; Lcom/tencent/mm/opensdk/channel/MMessageActV2$Args;
+Alibaba / Aliyun,0,,
+Google Firebase,0,,
+Google Play services,21,com.deepseek.chat.apk/classes.dex,Lcom/google/android/gms/common/internal/a;; Lcom/google/android/gms/common/api/internal/BasePendingResult;; Lcom/google/android/gms/common/api/internal/LifecycleCallback;; Lcom/google/android/gms/common/internal/ReflectedParcelable;
+Google billing,0,,
+OkHttp,1,com.deepseek.chat.apk/classes.dex,Lokhttp3/internal/publicsuffix/PublicSuffixDatabase;
+Retrofit,0,,
+WebRTC,0,,
+Sentry,0,,
+Pangle ads,0,,
+Shumei anti-fraud,188,com.deepseek.chat.apk/classes.dex,Lcom/ishumei/sdk/captcha/SmCaptchaWebView$ResultListener;; Lcom/ishumei/sdk/captcha/SimpleResultListener;; Lcom/ishumei/smantifraud/SmAntiFraud$IServerSmidCallback;; Lcom/ishumei/sdk/captcha/O0000O000000oO;
+hCaptcha,4,com.deepseek.chat.apk/classes.dex,Lcom/hcaptcha/sdk/HCaptchaConfig;; Lcom/hcaptcha/sdk/HCaptchaOrientation;; Lcom/hcaptcha/sdk/HCaptchaSize;; Lcom/hcaptcha/sdk/HCaptchaTheme;
+Huawei device id,0,,
+Facebook,0,,
+AppsFlyer,0,,
+Adjust,0,,
+GMS advertising,0,,
+AndroidX,231,com.deepseek.chat.apk/classes.dex,Landroidx/compose/ui/input/pointer/PointerInputEventHandler;; Landroidx/lifecycle/u;; Landroidx/lifecycle/t;; Landroidx/lifecycle/a0;
+Kotlin,1,com.deepseek.chat.apk/classes.dex,Lkotlin/Metadata;

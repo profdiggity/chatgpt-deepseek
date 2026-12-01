@@ -1,0 +1,12 @@
+file,size_bytes,sha256
+config.arm64_v8a.apk/lib/arm64-v8a/libEncryptorP.so,83928,45fd9913dc05cf9baf36aa83611fe59e4f0167a2eeea79e23e7935fd797209de
+config.arm64_v8a.apk/lib/arm64-v8a/libWCDB.so,4327640,2ace2afd179b2b06136ccfb67edc836ad453e4306690d6fbb64ae6faf8300a6b
+config.arm64_v8a.apk/lib/arm64-v8a/libandroidx.graphics.path.so,10096,41e9a793c43a0f4fddb19e33f346bace464f30f888ba7b9eaf96294ea115bfb6
+config.arm64_v8a.apk/lib/arm64-v8a/libapminsighta.so,117136,43b6240e73969b75d190059a6361679f2873a3fe03a601b9c6e1f46e5e5b9b55
+config.arm64_v8a.apk/lib/arm64-v8a/libapminsightb.so,133800,9f92ea4f0403949e683ad2a7650cd4574882b0b6309ddf0938d734003d011eb8
+config.arm64_v8a.apk/lib/arm64-v8a/libc++_shared.so,1253544,ad74bf43eb1fd576518168f664ad16a74e00eeda9595875c33dd87f6dd197869
+config.arm64_v8a.apk/lib/arm64-v8a/libflipped.so,7384,31494063717f1e594b6a30795255164a0dafb5abdb1cbafe4375988448c50b84
+config.arm64_v8a.apk/lib/arm64-v8a/libmmkv.so,298176,4ef0418b7c93d83145d00b6d970a6e385052b6afadb38a77b032661c4c3c916c
+config.arm64_v8a.apk/lib/arm64-v8a/librscrypto.so,336568,4571b9bcf08d5f070a47a495bdcd4c77f4a088feee560ed11701ca93c7b56053
+config.arm64_v8a.apk/lib/arm64-v8a/libsmsdk.so,842488,8147da63a1aa41b4cc13d8d084a6355cd1dda1c9e136a1e18dbb62da95c79821
+config.arm64_v8a.apk/lib/arm64-v8a/libvolc_log.so,133832,17bb7fbc27b6cb315cef86e1cbf4474a384d27ae14f6a1f08a5e164c34f2a19b

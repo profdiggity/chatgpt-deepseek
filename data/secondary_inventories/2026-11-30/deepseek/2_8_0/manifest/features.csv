@@ -1,0 +1,4 @@
+name,required
+android.hardware.bluetooth,false
+android.hardware.camera,false
+android.hardware.microphone,false

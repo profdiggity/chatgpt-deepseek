@@ -1,0 +1,11 @@
+Type,Component,Required permission,Intent-filter excerpt
+activity,WXEntryActivity,(none),
+receiver,ShareResultReceiver,(none),
+activity,MainActivity,(none),actions=android.intent.action.MAIN;data= | actions=android.intent.action.VIEW;data=scheme=com.deepseek.chat;host=authorized_androi
+activity,ShareProxyActivity,(none),"actions=android.intent.action.SEND,android.intent.action.SEND_MULTIPLE;data=mimeType=image/*,mimeType=text/*,mimeType=application/"
+service,OpenChatTileService,android.permission.BIND_QUICK_SETTINGS_TILE,actions=android.service.quicksettings.action.QS_TILE;data=
+service,CameraAskTileService,android.permission.BIND_QUICK_SETTINGS_TILE,actions=android.service.quicksettings.action.QS_TILE;data=
+service,PictureAskTileService,android.permission.BIND_QUICK_SETTINGS_TILE,actions=android.service.quicksettings.action.QS_TILE;data=
+service,RevocationBoundService,com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION,
+receiver,TracingReceiver,android.permission.DUMP,"actions=androidx.tracing.perfetto.action.ENABLE_TRACING,androidx.tracing.perfetto.action.ENABLE_TRACING_COLD_START,androidx.tracin"
+receiver,ProfileInstallReceiver,android.permission.DUMP,actions=androidx.profileinstaller.action.INSTALL_PROFILE;data= | actions=androidx.profileinstaller.action.SKIP_FILE;data= | action

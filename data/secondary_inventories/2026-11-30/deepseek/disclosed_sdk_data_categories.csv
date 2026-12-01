@@ -1,0 +1,10 @@
+SDK / operator,Personal information disclosed,Purpose
+WeChat Open SDK / Shenzhen Tencent Computer Systems,"Authorization parameters: AppID, code, access_token",WeChat login
+SM SDK / Beijing Shumei Shidai Technology,"Device settings/environment, Android ID/OAID/IDFV, network/IP, app packages/versions and running processes",Risk control / anti-fraud at registration and login
+Growth marketing kit SDK / Beijing Volcengine Technology,"Device identifiers, app info, device hardware/system, operator, MCC/MNC, IP",Data analytics
+Application performance monitoring SDK / Beijing Volcengine Technology,"Android ID, CPU/threads, battery, network traffic, user ID, IP and operator",Performance monitoring and device diagnostics
+Number authentication SDK / China Mobile,"Phone number, SIM state, network type, IP, hardware model",One-click carrier sign-in
+Unicom one-click login SDK / China Unicom,"Phone number, device version/model, chosen SIM and IP",One-click carrier sign-in
+Tianyi account authentication SDK / China Telecom,"Phone number, IP, network/device information",One-click carrier sign-in
+FlyVerify SDK / MobTech / Shanghai Zhangzhitao,"Phone number, OAID/UUID, model, memory, storage, Wi-Fi, network/operator info",One-click phone login
+Tencent HTTPDNS Android SDK / Tencent Cloud Computing (Beijing),"IP, network type, operator, model, system settings",Mobile domain-name resolution
