@@ -1,0 +1,27 @@
+source_id,document,official_url,scope_note
+D01,"DeepSeek privacy policy, English, 14 February 2025",https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy-2025-02-14.html,contemporary privacy disclosure for September 2025 build; earliest verified English historical page
+D02,"DeepSeek privacy policy, English, 10 February 2026",https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html,2026 policy for later builds
+D03,"DeepSeek privacy policy, Chinese, 10 February 2026",https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html,jurisdiction-specific wording and voice handling
+D04,"DeepSeek third-party information-sharing list, Chinese",https://cdn.deepseek.com/policies/zh-CN/third-party-info-sharing-list.html,"identified SDK operators, categories, scenarios and recipients; current listing may differ for historical builds"
+D05,"DeepSeek user agreement, Chinese, 5 September 2025",https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html,historical Chinese-language consumer agreement
+D06,"DeepSeek Terms of Use, English, 27 March 2026",https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html,English current agreement for late-2026 period
+D07,DeepSeek Google Play listing and developer Data safety,https://play.google.com/store/apps/details?id=com.deepseek.chat&hl=en-US,developer-supplied current disclosure
+R01,"South Korea PIPC status examination findings, April 2025",https://pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2819,independent regulator investigation documenting transferred information
+R02,"South Korea PIPC interim DeepSeek update, February 2025",https://pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2784,interim regulator findings and app-store suspension
+R03,"Associated Press: DeepSeek and China Mobile code review, 5 February 2025",https://www.ap.org/news-highlights/spotlights/2025/researchers-link-deepseeks-blockbuster-chatbot-to-chinese-telecom-banned-from-doing-business-in-us/,independent researcher verification of China Mobile sign-in linkage
+R04,"Yonhap, April 24 2025, PIPC findings",https://en.yna.co.kr/view/AEN20250424009100315,news corroboration of regulator findings
+R05,"WIRED, early 2025 DeepSeek privacy reporting",https://www.wired.com/story/deepseek-ai-china-privacy-data/,secondary journalism discussing contemporary third-party concerns
+X01,"Exodus 1.4.1, versionCode 110",https://reports.exodus-privacy.eu.org/en/reports/650833/,Pangle static signature; base APK hash matched
+X02,"Exodus 1.7.5, versionCode 172",https://reports.exodus-privacy.eu.org/en/reports/709424/,Pangle static signature; base APK hash matched
+X03,"Exodus 2.0.1, versionCode 206",https://reports.exodus-privacy.eu.org/en/reports/732624/,Pangle static signature; base APK hash matched
+X04,"Exodus 2.8.0, versionCode 298",https://reports.exodus-privacy.eu.org/en/reports/com.deepseek.chat/latest/,Pangle static signature; base APK hash matched in supplied capture
+EN-P01,English Privacy policy (2024-12-05),https://web.archive.org/web/20241212153808/https://chat.deepseek.com/downloads/DeepSeek%20Privacy%20Policy.html,Contemporaneous with 1.0.7; includes keystroke-pattern and advertising-partner disclosures.
+ZH-P01,Chinese Privacy policy (2024-12-05),https://web.archive.org/web/20250305030448/https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html,"Printed effective date Dec 2024. Describes Android ID/OAID, running processes, sensors and clipboard attribution."
+EN-T01,English Terms of Use (2025-01-20),https://web.archive.org/web/20250215163858/https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html,Early Terms of Use; archived after Jan 27 but document says updated Jan 20.
+ZH-T01,Chinese User agreement (2025-01-20),https://web.archive.org/web/20250305022217/https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html,Printed effective date Jan 20; earliest located CDN snapshot March 5.
+EN-T02,English Terms of Use (2025-04-28),https://web.archive.org/web/20250513181630/https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html,Contains Improve the model for everyone switch language.
+ZH-P02,Chinese Privacy policy (2025-05-29),https://web.archive.org/web/20250907052305/https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html,"Read printed May 29 date in September archival capture. Explains one-click login, clipboard, opt-out."
+EN-P04,English Privacy policy (2025-07-04),https://web.archive.org/web/20250818120331/https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html,"English version for the 1.4.1 period, with EU/UK representative and privacy changes."
+EN-C01,English Cookie policy (2026-07-16),https://cdn.deepseek.com/policies/en-US/cookies-policy.html,Web cookie table names ishumei smidV2 and .thumbcache_* with 400-day duration.
+ZH-D02,Chinese Personal-information collection inventory (2025-12-22),https://cdn.deepseek.com/policies/zh-CN/collected-personal-information.html,"Lists OAID, Android ID, process, CPU/network and user inputs including voice."
+ZH-D03,Chinese Android/iOS permission-use table (2026-04-27),https://cdn.deepseek.com/policies/zh-CN/app-permissions.html,"Separately describes permissions and feature reasons, not exhaustive runtime log."

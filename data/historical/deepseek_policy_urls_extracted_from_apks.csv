@@ -1,0 +1,19 @@
+version,url_in_apk,source,DEX_string_locator,evidence_class
+1.4.1,https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html,classes.dex,string#42581 offset 0x8a74ac,embedded literal; not an observed request
+1.4.1,https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html,classes.dex,string#42582 offset 0x8a74f2,embedded literal; not an observed request
+1.4.1,https://cdn.deepseek.com/policies/zh-CN/app-permissions.html,classes.dex,string#42583 offset 0x8a7536,embedded literal; not an observed request
+1.4.1,https://cdn.deepseek.com/policies/zh-CN/collected-personal-information.html,classes.dex,string#42584 offset 0x8a7574,embedded literal; not an observed request
+1.4.1,https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html,classes.dex,string#42585 offset 0x8a75c1,embedded literal; not an observed request
+1.4.1,https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html,classes.dex,string#42586 offset 0x8a7607,embedded literal; not an observed request
+1.4.1,https://cdn.deepseek.com/policies/zh-CN/third-party-info-sharing-list.html,classes.dex,string#42587 offset 0x8a764b,embedded literal; not an observed request
+2.8.0,https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html,classes.dex,string#52347 offset 0xb320c5,embedded literal; not an observed request
+2.8.0,https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html,classes.dex,string#52348 offset 0xb3210b,embedded literal; not an observed request
+2.8.0,https://cdn.deepseek.com/policies/zh-CN/app-permissions.html,classes.dex,string#52349 offset 0xb3214f,embedded literal; not an observed request
+2.8.0,https://cdn.deepseek.com/policies/zh-CN/collected-personal-information.html,classes.dex,string#52350 offset 0xb3218d,embedded literal; not an observed request
+2.8.0,https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html,classes.dex,string#52351 offset 0xb321da,embedded literal; not an observed request
+2.8.0,https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html,classes.dex,string#52352 offset 0xb32220,embedded literal; not an observed request
+2.8.0,https://cdn.deepseek.com/policies/zh-CN/third-party-info-sharing-list.html,classes.dex,string#52353 offset 0xb32264,embedded literal; not an observed request
+2.8.0,https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html,classes3.dex,string#16641 offset 0x2a166b,embedded literal; not an observed request
+2.8.0,https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html,classes3.dex,string#16642 offset 0x2a16b1,embedded literal; not an observed request
+2.8.0,https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html,classes3.dex,string#16643 offset 0x2a16f5,embedded literal; not an observed request
+2.8.0,https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html,classes3.dex,string#16644 offset 0x2a173b,embedded literal; not an observed request

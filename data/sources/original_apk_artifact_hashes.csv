@@ -1,0 +1,10 @@
+application,version_name,version_code,artifact_type,sha256,original_evidence
+ChatGPT,1.2025.238,2523809,base APK,ac93cb172e38ee2bf796aef8a606506d8ac76c38792ea54f7ff0d5aaef616624,ChatGPT_1.2025.238_App_Privacy_Report
+ChatGPT,1.2026.314,2631431,base APK,42291c2010897f940e1691f357bfffcb8d35ba7c329104240d4b26412d3eae15,ChatGPT_1.2026.314_App_Privacy_Report
+DeepSeek,1.4.1,107,standalone APK,a7d1dba55212e6b6659159ee738d28c891f51b3a529348f25ec2ab0e056dea66,DeepSeek_1.4.1_Build_107_and_110_Reconciliation
+DeepSeek,1.4.1,110,"XAPK base APK, Exodus match",658b960034ffe8d2b1a5512b7cbf8e8b1a2706cf427064983716474642a13fc4,DeepSeek 1.4.1 Exodus JSON PDF / reconciliation
+DeepSeek,1.4.1,110,outer XAPK,6394984dc5ee9cb8333dd7a7eae7f26b67123a3e7eccca0f1c20bf7952db57bf,DeepSeek 1.4.1 VirusTotal PDF / reconciliation
+DeepSeek,1.7.5,172,"XAPK base APK, Exodus match",9c43f21bea029652041d7763dbc2698f2f3a437e1733132ed001486e4093ac30,DeepSeek 1.7.5 Exodus JSON PDF
+DeepSeek,2.0.1,206,"XAPK base APK, Exodus match",8290fcc9a0044709bef10e0b27a0991432d31af1fed9d6747a1076764108ee36,DeepSeek 2.0.1 Exodus JSON PDF
+DeepSeek,2.8.0,298,"XAPK base APK, Exodus match",1507b76e847ceb2ebba81c8d5cc673b6903e4cf93a98778185c358175e02a024,DeepSeek 2.8.0 Exodus JSON PDF
+DeepSeek,2.8.0,298,outer XAPK,44efa8f38697bf1df1520b0c4ecb60478ec57e9877abbd58a5499c7fd54cc676,DeepSeek 2.8.0 VirusTotal PDF

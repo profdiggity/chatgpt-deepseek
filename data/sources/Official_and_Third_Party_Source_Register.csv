@@ -1,0 +1,30 @@
+source_id,document,language,stated_date,URL,source_class,scope_and_verification_note
+E01,DeepSeek general terms of use,en,2026-03-27,https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html,official current,"Consumer terms; dated March 27, 2026"
+E02,DeepSeek general privacy policy,en,2026-02-10,https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html,official current,Core disclosure for November 2026
+E03,DeepSeek model mechanism and training disclosure,en,not stated,https://cdn.deepseek.com/policies/en-US/model-algorithm-disclosure.html,official current,Vendor claims about model training; not SDK inventory
+E04,DeepSeek cookies policy,en,2026-07-16,https://cdn.deepseek.com/policies/en-US/cookies-policy.html,official current,Website/cookie scope distinguished from app
+E05,DeepSeek historical privacy policy,en,2025-02-14,https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy-2025-02-14.html,official historical,"Applicable historical reference, not January 27 exact"
+Z01,DeepSeek Chinese app permissions explanation,zh-CN,2026-04-27,https://cdn.deepseek.com/policies/zh-CN/app-permissions.html,official current,Six Android permission entries; user-facing summary
+Z02,DeepSeek Chinese model mechanism and training,zh-CN,not stated,https://cdn.deepseek.com/policies/zh-CN/model-algorithm-disclosure.html,official current,Lists filing numbers and links to CAC announcements
+Z03,DeepSeek Chinese personal information collection,zh-CN,2025-12-22,https://cdn.deepseek.com/policies/zh-CN/collected-personal-information.html,official current,"Includes sensors, process information, identifiers"
+Z04,DeepSeek Chinese third-party sharing list,zh-CN,not stated,https://cdn.deepseek.com/policies/zh-CN/third-party-info-sharing-list.html,official current,"Names Shumei, Volcengine, carriers, Tencent and MobTech"
+Z05,DeepSeek Chinese general privacy policy,zh-CN,see page,https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html,official current,General Chinese privacy policy
+Z06,DeepSeek Chinese general terms,zh-CN,see page,https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html,official current,General Chinese user agreement
+C01,China Unicom authentication agreement,zh-CN,undated page,https://msv6.wosms.cn/html/oauth/service-agreement.html,provider web page,Phone-number authentication terms; separately applicable
+C02,China Unicom combined protocol landing,zh-CN,undated page,https://ms.zzx9.cn/html/oauth/protocol2.html,provider landing,"Returns image-link selector, not machine-readable full contract"
+C03,China Unicom privacy policy,zh-CN,provider version may change,https://ms.zzx9.cn/html/oauth/privacy-policy.html,provider web page,"Collects phone/IP, network and optional expanded device data"
+C04,China Telecom/Tianyi agreement landing,zh-CN,undated page,https://e.189.cn/sdk/agreement/detail.do,provider landing,Lists service and privacy agreements; document behind dynamic links
+C05,Tianyi account privacy agreement,zh-CN,undated page,https://e.189.cn/sdk/agreement/show.do?order=2&type=main&appKey=&hidetop=&isShowPre=&returnUrl=,provider dynamically loaded,Linked page not independently parsed in research environment
+C06,Tianyi account service agreement,zh-CN,undated page,https://e.189.cn/sdk/agreement/show.do?order=1&type=main&appKey=&hidetop=&isShowPre=&returnUrl=,provider dynamically loaded,Linked page not independently parsed in research environment
+C07,China Mobile number authentication privacy,zh-CN,unknown,https://wap.cmpassport.com/resources/html/contract2.html,provider URL listed by DeepSeek,Number-authentication SDK policy
+C08,MobTech FlyVerify SDK privacy,zh-CN,unknown,https://policy.zztfly.com/sdk/verify/privacy,provider URL listed by DeepSeek,Carrier login SDK policy
+C09,Shumei privacy policy,zh-CN,unknown,https://www.ishumei.com/legal/cn/privacy.html,provider URL listed by DeepSeek,Risk/fraud SDK data handling
+C10,Volcengine growth-marketing SDK,zh-CN,unknown,https://www.volcengine.com/docs/6285/72216,provider URL listed by DeepSeek,Analytics SDK policy
+C11,Volcengine performance monitoring SDK,zh-CN,unknown,https://www.volcengine.com/docs/6431/69429,provider URL listed by DeepSeek,APM data handling
+C12,Tencent Cloud HTTPDNS SDK,zh-CN,unknown,https://cloud.tencent.com/document/product/379/72015,provider URL listed by DeepSeek,HTTPDNS data handling
+H01,Reposted DeepSeek Chinese consumer agreement,zh-CN,2025-09-05,https://www.elawcn.com/agreement/2025/1123/1662.html,third-party reproduction,"Nov 23 2025 repost of September 5, 2025 agreement"
+G01,CAC generative AI service filing announcement,zh-CN,2024-04-02,https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm,PRC regulator,Public filing announcement; annex is separately published
+G02,CAC fifth deep-synthesis filing announcement,zh-CN,2024-04-11,https://www.cac.gov.cn/2024-04/11/c_1714509267496697.htm,PRC regulator,Public filing announcement; annex is separately published
+G03,CAC sixth deep-synthesis filing announcement,zh-CN,2024-06-12,https://www.cac.gov.cn/2024-06/12/c_1719783421546747.htm,PRC regulator,Public filing announcement; annex is separately published
+G04,China CAC algorithm filing system,zh-CN,n/a,https://beian.cac.gov.cn,PRC regulator,Registry access; do not equate filing with compliance audit
+R01,Ivy Cyber research evidence repository,en,n/a,https://github.com/profdiggity/chatgpt-deepseek,Ivy Cyber,Canonical research repository
