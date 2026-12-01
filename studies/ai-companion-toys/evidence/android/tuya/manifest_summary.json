@@ -1,0 +1,48 @@
+{
+  "package": "com.tuya.smart",
+  "version": "7.12.6",
+  "version_code": "872",
+  "min_sdk": "24",
+  "target_sdk": "36",
+  "sha256": "33bcd53a64f524160e13225d1361f00b48a4181c1cfcc648c5a8c6b3b55ffbe8",
+  "permissions_declarations": 72,
+  "permissions_unique_verbatim": 71,
+  "permissions_unique_trimmed": 70,
+  "component_registrations": 773,
+  "components_by_type": {
+    "activity": 660,
+    "activity-alias": 7,
+    "receiver": 38,
+    "provider": 15,
+    "service": 53
+  },
+  "exported_effective": 38,
+  "exported_explicit_true": 38,
+  "network_security_config_resource": "res/xml/force_https_config_international.xml",
+  "network_security_config_text": "<network-security-config>\n  <base-config cleartextTrafficPermitted=\"false\">\n    <trust-anchors>\n      <certificates src=\"system\" />\n    </trust-anchors>\n  </base-config>\n</network-security-config>",
+  "allow_backup": "false",
+  "Tracker matches": [
+    "AppsFlyer",
+    "Google Firebase Analytics",
+    "Facebook Ads",
+    "Google AdMob",
+    "IAB Open Measurement",
+    "Pangle"
+  ],
+  "third_party_sdk_families": [
+    "Thingclips/Tuya IoT platform",
+    "AppsFlyer",
+    "Firebase Analytics and Installations",
+    "Google Mobile Ads",
+    "Meta Audience Network",
+    "Pangle/ByteDance",
+    "Stripe",
+    "Google Play Services",
+    "Amazon authentication",
+    "TensorFlow Lite",
+    "MediaPipe",
+    "React Native",
+    "Matter",
+    "Android Health Connect"
+  ]
+}

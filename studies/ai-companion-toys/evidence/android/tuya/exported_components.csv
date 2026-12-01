@@ -1,0 +1,39 @@
+type,class_name,exported_explicit,exported_effective,permission,readPermission,writePermission,enabled,process,authorities,foregroundServiceType,intent_filter_count,intent_actions,intent_categories,data_schemes,data_hosts,data_paths
+activity,com.smart.ThingSplashActivity,true,true,,,,(default),,,,4,android.intent.action.MAIN; android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT; android.intent.category.LAUNCHER,@0x7f1423ef; tuyaSmart,com.tuya.smart,/deeplink
+activity-alias,com.thingclips.smart.hometab.activity.FamilyHomeActivity.alias,true,true,,,,(default),,,,1,com.thingclips.smart.action.router,android.intent.category.DEFAULT,,,
+activity-alias,com.thingclips.smart.hometab.activity.speech,true,true,,,,(default),,,,0,,,,,
+activity-alias,com.thingclips.smart.hometab.activity.shortcut,true,true,,,,(default),,,,0,,,,,
+activity,com.thingclips.smart.appsflyer.deeplink.AppRouteAppLinkActivity,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,http; https,tuyaSmart.app.tuya.com,/deeplink
+activity,com.stripe.android.link.LinkRedirectHandlerActivity,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,link-popup,complete,/com.tuya.smart
+activity,com.stripe.android.payments.StripeBrowserProxyReturnActivity,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,stripesdk,payment_return_url,/com.tuya.smart
+activity,com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteRedirectActivity,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,stripe,financial-connections-lite,/com.tuya.smart/auth_redirect
+service,com.google.android.gms.auth.api.signin.RevocationBoundService,true,true,com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION,,,(default),,,,0,,,,,
+service,com.thingclips.smart.fcmpush.service.ThingFcmListenerService,true,true,,,,(default),:fcmpush,,,1,com.google.firebase.MESSAGING_EVENT,,,,
+receiver,com.google.firebase.iid.FirebaseInstanceIdReceiver,true,true,com.google.android.c2dm.permission.SEND,,,(default),:fcmpush,,,1,com.google.android.c2dm.intent.RECEIVE,,,,
+service,androidx.work.impl.background.systemjob.SystemJobService,true,true,android.permission.BIND_JOB_SERVICE,,,@0x7f050034,,,,0,,,,,
+receiver,androidx.work.impl.diagnostics.DiagnosticsReceiver,true,true,android.permission.DUMP,,,true,,,,1,androidx.work.diagnostics.REQUEST_DIAGNOSTICS,,,,
+service,androidx.health.platform.client.impl.sdkservice.HealthDataSdkService,true,true,,,,true,,,,1,androidx.health.platform.client.ACTION_BIND_SDK_SERVICE,,,,
+receiver,com.thingclips.smart.speech.shortcut.SpeechReceiver,true,true,,,,(default),,,,0,,,,,
+receiver,com.thingclips.smart.thingassisant.widget.ThingAssistantLargeWidgetProvider,true,true,,,,(default),,,,1,android.appwidget.action.APPWIDGET_UPDATE; com.thingclips.smart.thingassisant.widget.USER_LOGIN_STATUS_CHANGED,,,,
+receiver,com.thingclips.smart.thingassisant.widget.ThingAssistantSmallWidgetProvider,true,true,,,,(default),,,,1,android.appwidget.action.APPWIDGET_UPDATE; com.thingclips.smart.thingassisant.widget.USER_LOGIN_STATUS_CHANGED; com.tuya.smart.widget_start_voice_assistant,,,,
+receiver,com.thingclips.smart.thingassisant.widget.ThingAssistantTodoWidgetProvider,true,true,,,,(default),,,,1,android.appwidget.action.APPWIDGET_UPDATE; com.thingclips.smart.thingassisant.widget.USER_LOGIN_STATUS_CHANGED,,,,
+receiver,com.thingclips.smart.thingassisant.widget.ThingAssistantAiToolsWidgetProvider,true,true,,,,(default),,,,1,android.appwidget.action.APPWIDGET_UPDATE; com.thingclips.smart.thingassisant.widget.USER_LOGIN_STATUS_CHANGED,,,,
+activity,com.thingclips.smart.message.base.activity.line.LineNotifyActivity,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,tuyaSmart,com.tuya.smart,/path/lineNotify
+service,com.thingclips.smart.ai.audio.widget.receiver.RecordTileService,true,true,android.permission.BIND_QUICK_SETTINGS_TILE,,,(default),,,,1,android.service.quicksettings.action.QS_TILE,,,,
+receiver,com.thingclips.smart.ai.audio.widget.receiver.RecordWidget1x1Provider,true,true,,,,(default),,,,1,android.appwidget.action.APPWIDGET_UPDATE,,,,
+receiver,com.thingclips.smart.ai.audio.widget.receiver.RecordWidget2x2Provider,true,true,,,,(default),,,,1,android.appwidget.action.APPWIDGET_UPDATE,,,,
+activity-alias,com.thingclips.smart.earphone.enhance.receiver.AudioShareImportIngressNote,true,true,,,,true,,,,2,android.intent.action.SEND; android.intent.action.SEND_MULTIPLE,android.intent.category.DEFAULT,,,
+activity,com.thingclips.smart.activator.home.entrance.activity.NFCDispatcherActivity,true,true,android.permission.DISPATCH_NFC_MESSAGE,,,(default),,,,1,android.nfc.action.NDEF_DISCOVERED,android.intent.category.DEFAULT,https,,
+activity,com.thingclips.smart.activator.matter.ui.ui.MatterDeviceGuideActivity,true,true,,,,(default),,,,1,com.google.android.gms.home.matter.ACTION_COMMISSION_DEVICE,android.intent.category.DEFAULT,,,
+service,com.thingclips.smart.android.common.cdmbluetooth.CdmBleCompanionService,true,true,android.permission.BIND_COMPANION_DEVICE_SERVICE,,,(default),,,,1,android.companion.CompanionDeviceService,,,,
+activity,com.thingclips.smart.calendar.applink.CalendarAppLinkActivity,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,https,tuyaSmart.applink.smart321.com,/calendar
+service,com.thingclips.matter.support.MatterSupportCommissioningService,true,true,,,,(default),,,,0,,,,,
+receiver,androidx.profileinstaller.ProfileInstallReceiver,true,true,android.permission.DUMP,,,true,,,,4,androidx.profileinstaller.action.BENCHMARK_OPERATION; androidx.profileinstaller.action.INSTALL_PROFILE; androidx.profileinstaller.action.SAVE_PROFILE; androidx.profileinstaller.action.SKIP_FILE,,,,
+activity,com.thingclips.social.amazon.activity.TripleAlexaAccountLinkActivity,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,https,tuyaSmart.app.tuya.com; tuyaSmart.applink.smart321.com; tuyasmart.applink.smart321.com,/developerapp/triple/alexa; /triple/alexa
+activity,com.thingclips.smart.google_flip.view.GoogleFlipAuthActivity,true,true,,,,(default),,,,1,com.tuya.smart.google_flip_intent,android.intent.category.DEFAULT,,,
+service,com.thingclips.smart.scene.auto.car.SceneManualCarAppService,true,true,,,,(default),,,,1,androidx.car.app.CarAppService,androidx.car.app.category.IOT,,,
+receiver,com.thingclips.thingsmart.thinglock.gms.receiver.GeofenceBroadcastReceiver,true,true,,,,true,,,,0,,,,,
+activity,com.amazon.identity.auth.device.workflow.WorkflowActivity,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,amzn,com.tuya.smart,
+activity,com.thingclips.smart.health.connect.ui.PermissionsRationaleActivity,true,true,,,,(default),,,,1,androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE,,,,
+activity-alias,com.thingclips.smart.health.connect.ViewPermissionUsageActivity,true,true,android.permission.START_VIEW_PERMISSION_USAGE,,,(default),,,,1,android.intent.action.VIEW_PERMISSION_USAGE,android.intent.category.HEALTH_PERMISSIONS,,,
+receiver,com.thingclips.smart.rnplugin.trctlocalalarmmanager.alarm.receiver.LocalAlarmReceiver,true,true,,,,(default),:alarm,,,1,android.intent.action.NOTIFY,,,,

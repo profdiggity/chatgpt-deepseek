@@ -1,0 +1,56 @@
+=== Information
+- APK path: Smile_com.smile.ai.apk
+- APK sum: 444e8476f03c4b13f4a2effd665e6b6fe03d78de6733d49a0d237818c566626f
+- App version: 1.0.1
+- App version code: 2
+- App UID: 4AF38CF50E71C8031003F570B1DBF2C1384E42DA
+- App name: Smile
+- App package: com.smile.ai
+- App permissions: 36
+    - android.permission.CHANGE_WIFI_STATE
+    - android.permission.ACCESS_NETWORK_STATE
+    - android.permission.ACCESS_WIFI_STATE
+    - android.permission.USE_FINGERPRINT
+    - android.permission.USE_BIOMETRIC
+    - android.permission.RECORD_AUDIO
+    - android.permission.SET_WALLPAPER
+    - com.android.vending.CHECK_LICENSE
+    - android.permission.BLUETOOTH_ADMIN
+    - android.permission.ACCESS_COARSE_LOCATION
+    - android.permission.BLUETOOTH
+    - android.permission.BLUETOOTH_SCAN
+    - android.permission.VIBRATE
+    - android.permission.CAMERA
+    - android.permission.MODIFY_AUDIO_SETTINGS
+    - android.permission.POST_NOTIFICATIONS
+    - android.permission.USE_FULL_SCREEN_INTENT
+    - com.android.launcher.permission.INSTALL_SHORTCUT
+    - android.permission.CHANGE_NETWORK_STATE
+    - android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+    - com.smile.ai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    - android.permission.WRITE_EXTERNAL_STORAGE
+    - com.google.android.c2dm.permission.RECEIVE
+    - android.permission.READ_EXTERNAL_STORAGE
+    - android.permission.BLUETOOTH_CONNECT
+    - android.permission.HIGH_SAMPLING_RATE_SENSORS 
+    - android.permission.INTERNET
+    - android.permission.ACCESS_FINE_LOCATION
+    - android.permission.FLASHLIGHT
+    - android.permission.SCHEDULE_EXACT_ALARM
+    - android.permission.HIGH_SAMPLING_RATE_SENSORS
+    - android.permission.CHANGE_WIFI_MULTICAST_STATE
+    - android.permission.BLUETOOTH_ADVERTISE
+    - android.permission.FOREGROUND_SERVICE
+    - android.permission.REORDER_TASKS
+    - android.permission.WAKE_LOCK
+- App libraries:
+    - org.apache.http.legacy
+    - androidx.window.extensions
+    - androidx.window.sidecar
+- Certificates: 1
+    - Issuer: Common Name: www.tuya.com, Organizational Unit: www.tuya.com, Organization: tuya, Locality: Hangzhou, State/Province: ZheJiang, Country: CN 
+Subject: Common Name: www.tuya.com, Organizational Unit: www.tuya.com, Organization: tuya, Locality: Hangzhou, State/Province: ZheJiang, Country: CN 
+Fingerprint: 4496123e2c95772ee5620e2a7364316720f907dd 
+Serial: 429778459
+=== Found trackers: 1
+ - Pangle

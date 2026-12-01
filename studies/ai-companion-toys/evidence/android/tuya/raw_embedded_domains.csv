@@ -1,0 +1,356 @@
+hostname_or_string,evidence_members
+%s,classes5.dex
+%s%s,lib/armeabi-v7a/libThingCameraSDK.so
+%s.%s%s,lib/armeabi-v7a/libThingCameraSDK.so
+%s.c.smart321.com,classes3.dex
+%sadrevenue.%s,classes4.dex
+%sapp.%s,classes4.dex
+%sars.%s,classes4.dex
+%sattr.%s,classes4.dex
+%scdn-%ssettings.%s,classes4.dex
+%scdn-%stestsettings.%s,classes4.dex
+%sconversions.%s,classes4.dex
+%sdlsdk.%s,classes4.dex
+%sgcdsdk.%s,classes4.dex
+%simpression.%s,classes4.dex
+%sinapps.%s,classes4.dex
+%slaunches.%s,classes4.dex
+%smonitorsdk.%s,classes4.dex
+%sonelink.%s,classes4.dex
+%spia.%s,classes4.dex
+%sregister.%s,classes4.dex
+%ssdk-services.%s,classes4.dex
+%svalidate-and-log.%s,classes4.dex
+%svalidate.%s,classes4.dex
+%sviap.%s,classes4.dex
+127.0.0.1,classes3.dex
+877074700696-97gj6qpf97im2nqgufm0m1kef52sb1t4.apps.googleusercontent.com,classes8.dex
+accounts.google.com,classes5.dex
+activations.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+ad.doubleclick.net,classes6.dex
+add.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+admob-gmats.uc.r.appspot.com,classes6.dex
+analytics.tiktok.com,classes4.dex
+analytics.us.tiktok.com,classes3.dex
+android.googlesource.com,classes6.dex; lib/armeabi-v7a/libBleLib.so; lib/armeabi-v7a/libCHIPController.so; lib/armeabi-v7a/libIPCStitch.so; lib/armeabi-v7a/libThingAudioCodecSDK.so; lib/armeabi-v7a/libThingAudioEngineSDK.so; lib/armeabi-v7a/libThingAudioFileProcessSDK.so; lib/armeabi-v7a/libThingAudioFileRecorderSDK.so; lib/armeabi-v7a/libThingAudioProcessSDK.so; lib/armeabi-v7a/libThingAvLogSDK.so; lib/armeabi-v7a/libThingCameraSDK.so; lib/armeabi-v7a/libThingCloudStorageSignatureTools.so; lib/armeabi-v7a/libThingCvKit.so; lib/armeabi-v7a/libThingFFmpegWrapper.so; lib/armeabi-v7a/libThingInferenceSDK.so; lib/armeabi-v7a/libThingMP3CodecSDK.so; lib/armeabi-v7a/libThingMediaPipeKitJni.so; lib/armeabi-v7a/libThingMediaPipeSDK.so; lib/armeabi-v7a/libThingMediaPlayerSDK.so; lib/armeabi-v7a/libThingModelManagerSDK.so; lib/armeabi-v7a/libThingMotionDetectSDK.so; lib/armeabi-v7a/libThingOggPackerSDK.so; lib/armeabi-v7a/libThingOnAppAILogSDK.so; lib/armeabi-v7a/libThingP2PFileTransSDK.so; lib/armeabi-v7a/libThingP2PSDK.so; lib/armeabi-v7a/libThingSmartLink.so; lib/armeabi-v7a/libThingVideoCodecSDK.so; lib/armeabi-v7a/libandroidx.graphics.path.so; lib/armeabi-v7a/libapminsighta.so; lib/armeabi-v7a/libapminsightb.so; lib/armeabi-v7a/libaudio-processor-jni.so; lib/armeabi-v7a/libavcodec.so; lib/armeabi-v7a/libavfilter.so; lib/armeabi-v7a/libavformat.so; lib/armeabi-v7a/libavutil.so; lib/armeabi-v7a/libbuffer_pgl.so; lib/armeabi-v7a/libbytehook.so; lib/armeabi-v7a/libc++_shared.so; lib/armeabi-v7a/libcrypto.3.so; lib/armeabi-v7a/libdiagnosis.so; lib/armeabi-v7a/libfb.so; lib/armeabi-v7a/libfile_lock_pgl.so; lib/armeabi-v7a/libfolly_json.so; lib/armeabi-v7a/libgifimage.so; lib/armeabi-v7a/libglog.so; lib/armeabi-v7a/libglog_init.so; lib/armeabi-v7a/libgzlcore_android.so; lib/armeabi-v7a/libimage_processing_util_jni.so; lib/armeabi-v7a/libimagepipeline.so; lib/armeabi-v7a/libjsinspector.so; lib/armeabi-v7a/libkoom-fast-dump.so; lib/armeabi-v7a/libkoom-strip-dump.so; lib/armeabi-v7a/libkwai-android-base.so; lib/armeabi-v7a/liblynx.so; lib/armeabi-v7a/liblynx_gzl_bridge.so; lib/armeabi-v7a/liblynx_service_api.so; lib/armeabi-v7a/liblynx_v8_bridge.so; lib/armeabi-v7a/liblynxbase.so; lib/armeabi-v7a/liblynxtrace.so; lib/armeabi-v7a/liblz4-lib.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libnapi.so; lib/armeabi-v7a/libnapi_v8.so; lib/armeabi-v7a/libnative-filters.so; lib/armeabi-v7a/libnative-imagetranscoder.so; lib/armeabi-v7a/libncnn_api.so; lib/armeabi-v7a/libnetwork-android.so; lib/armeabi-v7a/libnms.so; lib/armeabi-v7a/libopus.so; lib/armeabi-v7a/libopusJni.so; lib/armeabi-v7a/libpglarmor.so; lib/armeabi-v7a/libquick.so; lib/armeabi-v7a/libreactnativejni.so; lib/armeabi-v7a/libsbcutilJni.so; lib/armeabi-v7a/libserval_svg.so; lib/armeabi-v7a/libshadowhook.so; lib/armeabi-v7a/libsqlcipher.so; lib/armeabi-v7a/libssl.3.so; lib/armeabi-v7a/libstatic-webp.so; lib/armeabi-v7a/libsurface_util_jni.so; lib/armeabi-v7a/libswresample.so; lib/armeabi-v7a/libswscale.so; lib/armeabi-v7a/libtensorflowlite_gpu_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so; lib/armeabi-v7a/libthing-outpoint.so; lib/armeabi-v7a/libthing_j2v8.so; lib/armeabi-v7a/libthing_security.so; lib/armeabi-v7a/libthing_security_algorithm.so; lib/armeabi-v7a/libthingcrypto.so; lib/armeabi-v7a/libthingmmkv.so; lib/armeabi-v7a/libthingnetsec.so; lib/armeabi-v7a/libthingsmart.so; lib/armeabi-v7a/libti_tflite_plugin.so; lib/armeabi-v7a/libtt_ugen_layout.so; lib/armeabi-v7a/libundistort_image_utilsJni.so; lib/armeabi-v7a/libv8android.so; lib/armeabi-v7a/libv8executor.so; lib/armeabi-v7a/libv8wrapper.so; lib/armeabi-v7a/libvr_fisheye.so; lib/armeabi-v7a/libwasm.so; lib/armeabi-v7a/libxcrash.so; lib/armeabi-v7a/libxcrash_dumper.so; lib/armeabi-v7a/libxdl.so; lib/armeabi-v7a/libxhook_lib.so; lib/armeabi-v7a/libyoga.so; lib/armeabi-v7a/libyuv-decoder.so; lib/armeabi-v7a/libyuv.so
+aomedia.org,classes.dex; classes5.dex
+apac.account.amazon.com,classes4.dex
+api-sandbox.amazon.co.jp,classes4.dex
+api.amazon.co.jp,classes4.dex
+api.amazon.co.uk,classes4.dex
+api.amazon.com,classes4.dex
+api.sandbox.amazon.co.uk,classes4.dex
+api.sandbox.amazon.com,classes4.dex
+api.stripe.com,classes8.dex
+api16-access-sg.pangle.io,classes5.dex
+api16-access-ttp-b.tiktokpangle-b.us,classes5.dex; classes8.dex
+api16-access-ttp-b.tiktokpangle.us,classes5.dex; classes8.dex
+api16-access-ttp.tiktokpangle-b.us,classes5.dex; classes8.dex
+api16-access-ttp.tiktokpangle.us,classes5.dex; classes8.dex
+aposition.xyz,lib/armeabi-v7a/libvr_fisheye.so
+app-measurement.com,classes6.dex
+appender.cc,lib/armeabi-v7a/libthing-outpoint.so
+apps.apple.com,classes8.dex
+appsflyersdk.com,classes4.dex
+arena.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+atan2.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+autobuffer.cc,lib/armeabi-v7a/libthing-outpoint.so
+b.stripecdn.com,classes8.dex
+bitcast.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+bitstate.cc,lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+bucketize.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+buildwithmatter.com,classes4.dex
+cast.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+ceil.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+checkout.link.com,classes8.dex
+chromium.googlesource.com,assets/open_source_description.html
+clock.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+cn.com,classes7.dex; classes8.dex
+code-assembler.cc,lib/armeabi-v7a/libv8android.so
+code.google.com,classes6.dex
+coder.cc,lib/armeabi-v7a/libbarhopper_v3.so
+commons.apache.org,assets/open_source_description.html
+comparisons.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+compile.cc,lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+computation.cc,lib/armeabi-v7a/liblynx.so
+concatenation.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+connect.facebook.net,classes4.dex
+console.firebase.google.com,classes6.dex
+console.info,assets/www/native.js
+context.cc,lib/armeabi-v7a/libgzlcore_android.so
+conv.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+conv3d.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+core-js.io,assets/kit_js/miniapp_AIKit.js; assets/kit_js/miniapp_AIStreamKit.js; assets/kit_js/miniapp_AVideoKit.js; assets/kit_js/miniapp_BaseKit.js; assets/kit_js/miniapp_BizKit.js; assets/kit_js/miniapp_DeviceKit.js; assets/kit_js/miniapp_HealthKit.js; assets/kit_js/miniapp_HomeKit.js; assets/kit_js/miniapp_IPCKit.js; assets/kit_js/miniapp_LightKit.js; assets/kit_js/miniapp_MapKit.js; assets/kit_js/miniapp_MediaKit.js; assets/kit_js/miniapp_MediaPlayerKit.js; assets/kit_js/miniapp_MiniKit.js; assets/kit_js/miniapp_P2PKit.js; assets/kit_js/miniapp_PlayNetKit.js; assets/kit_js/miniapp_ThirdAuthKit.js; assets/kit_js/miniapp_WearKit.js
+crbug.com,lib/armeabi-v7a/libv8android.so
+cs.android.com,classes6.dex
+csi.gstatic.com,classes5.dex; classes6.dex
+cumsum.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+curl.haxx.se,assets/open_source_description.html
+curl.se,lib/armeabi-v7a/libThingCameraSDK.so
+d.cc,lib/armeabi-v7a/libavfilter.so
+dashif.org,classes5.dex
+debug.firebase.analytics.app,classes6.dex
+delegate.cc,lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+densify.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+dequantize.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+descriptor.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+dev.to,classes6.dex
+developer.android.com,classes.dex; classes11.dex; classes6.dex
+developer.apple.com,classes.dex; classes5.dex
+developers.google.com,classes6.dex; classes8.dex
+dfa.cc,lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+dilate.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+dispatchers.io,classes4.dex
+div.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+docs.stripe.com,classes8.dex
+dolby.com,classes5.dex
+downcalls.cc,lib/armeabi-v7a/libbarhopper_v3.so
+e.top,assets/kit_js/miniapp_BaseKit.js; assets/miniapp_ide_dom.js
+elementwise.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+email.com,classes8.dex
+emv3ds,classes8.dex
+engine.cc,lib/armeabi-v7a/libgzlcore_android.so
+errors.stripe.com,classes8.dex
+eu.account.amazon.com,classes4.dex
+event.cc,lib/armeabi-v7a/liblynx.so
+exactfloat.cc,lib/armeabi-v7a/libbarhopper_v3.so
+example.com,classes7.dex; lib/armeabi-v7a/libThingCameraSDK.so
+exoplayer.dev,classes5.dex
+exp.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+feross.org,assets/miniapp_ide_dom.js
+ffmpeg.org,lib/armeabi-v7a/libavutil.so
+fill.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+firebase.google.com,classes6.dex
+firebaseinstallations.googleapis.com,classes6.dex
+firebaseremoteconfig.googleapis.com,classes6.dex
+flag.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+flags.cc,lib/armeabi-v7a/libbarhopper_v3.so
+floor.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+fonts.google.com,assets/open_source_description.html
+fragment.cc,lib/armeabi-v7a/liblynx.so
+fundingchoicesmessages.google.com,classes6.dex
+g.co,classes.dex
+gather.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+gcc.gnu.org,lib/armeabi-v7a/libeapilrender.so
+gecko16-normal-useast5.tiktokv.us,classes5.dex
+gist.github.com,classes6.dex
+git.byted.org,lib/armeabi-v7a/libnms.so; lib/armeabi-v7a/libpglarmor.so
+git.ffmpeg.org,assets/open_source_description.html
+github.com,assets/audience_network/classes2.dex; assets/kit_js/miniapp_AIKit.js; assets/kit_js/miniapp_AIStreamKit.js; assets/kit_js/miniapp_AVideoKit.js; assets/kit_js/miniapp_BaseKit.js; assets/kit_js/miniapp_BizKit.js; assets/kit_js/miniapp_CategoryCommonBizKit.js; assets/kit_js/miniapp_DeviceKit.js; assets/kit_js/miniapp_HealthKit.js; assets/kit_js/miniapp_HomeKit.js; assets/kit_js/miniapp_IPCKit.js; assets/kit_js/miniapp_LightKit.js; assets/kit_js/miniapp_MapKit.js; assets/kit_js/miniapp_MediaKit.js; assets/kit_js/miniapp_MediaPlayerKit.js; assets/kit_js/miniapp_MiniKit.js; assets/kit_js/miniapp_P2PKit.js; assets/kit_js/miniapp_PlayNetKit.js; assets/kit_js/miniapp_SweeperKit.js; assets/kit_js/miniapp_ThirdAuthKit.js; assets/kit_js/miniapp_ThirdPartyDeviceKit.js; assets/kit_js/miniapp_WearKit.js; assets/miniapp_ide_dom.js; assets/open_source_description.html; classes.dex; classes3.dex; classes6.dex; classes7.dex; classes8.dex; lib/armeabi-v7a/libv8android.so
+global.cc,lib/armeabi-v7a/liblynx.so
+go.onelink.me,classes4.dex
+goo.gl,classes6.dex
+goo.gle,classes.dex; classes5.dex; classes6.dex
+google-analytics.com,classes4.dex; classes6.dex
+google.com,classes6.dex
+google.github.io,classes5.dex
+google.golang.org,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+googleads.g.doubleclick.net,classes6.dex
+"googleads.g.doubleclick.net,https",classes6.dex
+graph.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+h5.example.com,assets/route_table.json
+hashtable.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+holder.homecameraview.co,classes11.dex
+hooks.stripe.com,classes8.dex
+http,lib/armeabi-v7a/libbarhopper_v3.so
+if.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+image.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+imasdk.googleapis.com,classes6.dex
+issuetracker.google.com,classes.dex; classes6.dex
+js-call-reducer.cc,lib/armeabi-v7a/libv8android.so
+js-context-specialization.cc,lib/armeabi-v7a/libv8android.so
+js-heap-broker.cc,lib/armeabi-v7a/libv8android.so
+js-inlining-heuristic.cc,lib/armeabi-v7a/libv8android.so
+js-native-context-specialization.cc,lib/armeabi-v7a/libv8android.so
+js-typed-lowering.cc,lib/armeabi-v7a/libv8android.so
+js.hcaptcha.com,classes11.dex; classes8.dex
+js.stripe.com,assets/www/index.html
+jsbi.cc,lib/armeabi-v7a/liblynx.so
+jsi.cc,lib/armeabi-v7a/libgzlcore_android.so; lib/armeabi-v7a/liblynx.so
+l.style.top,assets/miniapp_ide_dom.js
+l2norm.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+lame.sf.net,lib/armeabi-v7a/libThingMP3CodecSDK.so
+lavfi.idet.repeated.top,lib/armeabi-v7a/libavfilter.so
+lf-static.tiktokpangle-cdn-us.com,classes5.dex
+lineheightstyle.alignment.top,classes.dex
+link.com,classes8.dex
+locale.us,classes10.dex; classes6.dex
+location.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+log.byteoversea.com,classes5.dex
+logging.cc,lib/armeabi-v7a/libglog.so; lib/armeabi-v7a/libgzlcore_android.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+logical.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+lstm.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+lynx.cc,lib/armeabi-v7a/liblynx.so
+m.life.agreement.info,classes10.dex; classes2.dex
+m.life.ai.product.info,classes10.dex
+m.life.ai.vision.miniapp.stage.info,classes3.dex
+m.life.app.product.agreement.sign.info,classes2.dex
+m.life.device.init.guide.info,classes2.dex
+m.life.hybrid.user.unify.qrcode.info,classes9.dex
+m.life.user.parent.authorization.info,classes2.dex
+m.scene.user.warn.device.info,classes2.dex
+m.stripe.com,classes8.dex
+m.thing.aigc.basic.server.config.info,classes.dex
+m.voice.app.third.party.info,classes3.dex; classes8.dex
+maps.googleapis.com,classes6.dex
+market.android.com,classes5.dex
+measurement.sgtm.client.dev,classes6.dex
+mediation.goog,classes6.dex
+merchant-ui-api.stripe.com,classes8.dex
+message.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+mfcc.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+mobileads.google.com,classes6.dex
+mrect.top,classes10.dex
+mul.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+mutex.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+na.account.amazon.com,classes4.dex
+neg.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+nfa.cc,lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+node-properties.cc,lib/armeabi-v7a/libv8android.so
+ns.adobe.com,classes.dex; classes6.dex
+numbers.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+o.style.top,assets/miniapp_ide_dom.js
+onepass.cc,lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+oouc14.prod.google.com,lib/armeabi-v7a/libbarhopper_v3.so
+opensource.org,assets/open_source_description.html
+openssl.org,lib/armeabi-v7a/libThingCameraSDK.so; lib/armeabi-v7a/libcrypto.3.so; lib/armeabi-v7a/libsqlcipher.so; lib/armeabi-v7a/libthingmmkv.so
+opus-codec.org,assets/open_source_description.html
+p.com,lib/armeabi-v7a/libv8android.so
+pack.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+packet.cc,lib/armeabi-v7a/libThingMediaPipeSDK.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+pad.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+pag_open_icon_id,classes5.dex
+pagead2.googlesyndication.com,classes5.dex; classes6.dex
+parse.cc,lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+pay.stripe.com,classes.dex; classes8.dex
+perfetto.cc,lib/armeabi-v7a/libCHIPController.so
+perfetto.dev,lib/armeabi-v7a/libCHIPController.so
+places.googleapis.com,classes6.dex
+play.google.com,classes5.dex; classes6.dex
+plugin.app,classes9.dex
+plugin.net,classes9.dex
+plus.me,classes5.dex
+pool.ntp.org,classes5.dex
+pooling.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+pow.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+privacy-sandbox.appsflyersdk.com,classes4.dex
+ptrbuffer.cc,lib/armeabi-v7a/libthing-outpoint.so
+pubads.g.doubleclick.net,classes6.dex
+q.stripe.com,classes8.dex
+quantize.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+r.stripe.com,classes8.dex
+r.top,assets/miniapp_ide_dom.js
+range.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+rank.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+re2.cc,lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+reduce.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+regexp.cc,lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+registerer.cc,lib/armeabi-v7a/libbarhopper_v3.so
+resampler.cc,lib/armeabi-v7a/libThingAudioProcessSDK.so
+reshape.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+resources.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+reverse.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+rfft2d.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+round.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+s.c.smart321.com,classes3.dex
+s.info,lib/armeabi-v7a/libThingP2PSDK.so
+s.m.upgrade.info,classes9.dex
+s2builder.cc,lib/armeabi-v7a/libbarhopper_v3.so
+s2loop.cc,lib/armeabi-v7a/libbarhopper_v3.so
+s2polygon.cc,lib/armeabi-v7a/libbarhopper_v3.so
+scheduler.cc,lib/armeabi-v7a/libThingMediaPipeSDK.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+schemas.android.com,classes.dex; classes6.dex; res/raw/firebase_common_keep.xml; res/raw/keep.xml; res/raw/keep_cronet_api.xml; res/raw/places_keep.xml
+scripts.sil.org,assets/open_source_description.html
+search.ai,assets/activator_bluemesh_lottie_anim.json
+select.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+semaphore.cc,lib/armeabi-v7a/libgzlcore_android.so
+serializer-for-background-compilation.cc,lib/armeabi-v7a/libv8android.so
+sf16-static.i18n-pglstatp.com,classes.dex
+shape.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+sign.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+simplify.cc,lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+sink.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+slice.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+smartlife.m.device.latest.product.warn.info,classes10.dex
+split.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+squeeze.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+srjniutils.cc,lib/armeabi-v7a/libserval_svg.so
+srsvgsvg.cc,lib/armeabi-v7a/libserval_svg.so
+static.afterpay.com,classes8.dex
+status.stripe.com,classes8.dex
+statusor.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+streams.videolan.org,lib/armeabi-v7a/libavutil.so
+stripe.com,classes8.dex
+stripecdn.com,classes8.dex
+strutil.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+sub.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+subgraph.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+substitute.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+support.google.com,classes5.dex
+support.stripe.com,classes8.dex
+svdf.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+t.top,assets/miniapp_ide_dom.js
+tensor.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+thing.m.app.local.device.info,classes3.dex
+thing.m.app.third.party.info,classes10.dex; classes2.dex; classes3.dex
+thing.m.device.latest.product.warn.info,classes11.dex
+thing.m.device.upgrade.info,classes3.dex; classes9.dex
+thing.m.device.upgrade.process.info,classes3.dex; classes9.dex
+thing.m.local.device.upgrade.info,classes9.dex
+thing.m.minipro.card.info,classes7.dex
+thing.m.notification.subscribe.all.info,classes2.dex
+thing.m.notification.subscribe.info,classes10.dex; classes2.dex; classes3.dex
+thing.m.pull.config.data.for.app,classes10.dex
+thing.m.simcenter.card.info,classes.dex
+thing.m.user.qr.token.info,classes9.dex
+thing.m.user.third.bind.info,classes2.dex
+thing.miniapp.com,classes2.dex; classes7.dex
+thread.cc,lib/armeabi-v7a/libgzlcore_android.so
+threadenv.io,classes10.dex
+tile.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+timer.cc,lib/armeabi-v7a/libgzlcore_android.so
+timerfd.cc,lib/armeabi-v7a/libgzlcore_android.so
+timestamp.cc,lib/armeabi-v7a/libThingMediaPipeSDK.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+timinghandler.cc,lib/armeabi-v7a/liblynx.so
+tokenizer.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+topologicalsorter.cc,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+tostring.cc,lib/armeabi-v7a/libtensorflowlite_gpu_jni.so
+transpose.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+trmul.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+type.googleapis.com,classes.dex; classes10.dex; classes11.dex; classes2.dex; classes3.dex; classes4.dex; classes5.dex; classes6.dex; classes7.dex; classes8.dex; classes9.dex; lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+type.googleprod.com,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+typer.cc,lib/armeabi-v7a/libv8android.so
+unique.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+unpack.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+util.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+utilities.cc,lib/armeabi-v7a/libglog.so
+utils.cc,lib/armeabi-v7a/liblynx.so
+vertexposition.xyz,lib/armeabi-v7a/libeapilrender.so
+watchdog.cc,lib/armeabi-v7a/libbarhopper_v3.so
+webrtc.googlesource.com,assets/open_source_description.html
+webrtc.org,assets/open_source_description.html
+where.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+while.cc,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+window.gzlconstant.safeinsets.top,assets/mini_app_js/gzlConstantCommon.js; assets/mini_app_js/gzlStaticConstant.js
+www.android.com,classes5.dex
+www.apache.org,assets/open_source_description.html
+www.example.com,classes5.dex; classes6.dex
+www.facebook.com,classes5.dex
+www.gnu.org,assets/open_source_description.html
+www.google.com,classes2.dex; classes5.dex; classes6.dex
+www.googleadservices.com,classes6.dex
+www.googleapis.com,classes5.dex
+www.opus-codec.org,assets/open_source_description.html
+www.pangleglobal.com,classes5.dex
+www.slf4j.org,assets/open_source_description.html; classes8.dex
+www.tensorflow.org,lib/armeabi-v7a/libbarhopper_v3.so; lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so; lib/armeabi-v7a/libtensorflowlite_jni.so
+www.tiktok.com,classes3.dex
+www.w3.org,assets/miniapp_ide_dom.js; classes.dex; classes5.dex; classes6.dex; lib/armeabi-v7a/libavformat.so
+xmlpull.org,classes5.dex
+youtrack.jetbrains.com,classes3.dex
+z-google.golang.org,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+z.google.golang.org,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+z1google.golang.org,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+z2google.golang.org,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+z6google.golang.org,lib/armeabi-v7a/libmediapipe_tasks_vision_jni.so
+zloirock.ru,assets/kit_js/miniapp_AIKit.js; assets/kit_js/miniapp_AIStreamKit.js; assets/kit_js/miniapp_AVideoKit.js; assets/kit_js/miniapp_BaseKit.js; assets/kit_js/miniapp_BizKit.js; assets/kit_js/miniapp_CategoryCommonBizKit.js; assets/kit_js/miniapp_DeviceKit.js; assets/kit_js/miniapp_HealthKit.js; assets/kit_js/miniapp_HomeKit.js; assets/kit_js/miniapp_IPCKit.js; assets/kit_js/miniapp_LightKit.js; assets/kit_js/miniapp_MapKit.js; assets/kit_js/miniapp_MediaKit.js; assets/kit_js/miniapp_MediaPlayerKit.js; assets/kit_js/miniapp_MiniKit.js; assets/kit_js/miniapp_P2PKit.js; assets/kit_js/miniapp_PlayNetKit.js; assets/kit_js/miniapp_SweeperKit.js; assets/kit_js/miniapp_ThirdAuthKit.js; assets/kit_js/miniapp_ThirdPartyDeviceKit.js; assets/kit_js/miniapp_WearKit.js; assets/mini_app_js/polyfill.min.js; assets/miniapp_ide_dom.js

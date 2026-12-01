@@ -1,0 +1,34 @@
+Permission,Tag,Notes
+android.permission.BLUETOOTH_CONNECT,uses-permission,
+android.permission.BLUETOOTH_SCAN,uses-permission,
+android.permission.BLUETOOTH_ADVERTISE,uses-permission,
+android.permission.INTERNET,uses-permission,
+android.permission.CAMERA,uses-permission,
+android.permission.WRITE_EXTERNAL_STORAGE,uses-permission,Legacy scoped-storage permissions with limited/no effect on newer Android targets
+android.permission.READ_EXTERNAL_STORAGE,uses-permission,Legacy scoped-storage permissions with limited/no effect on newer Android targets
+android.permission.ACCESS_FINE_LOCATION,uses-permission,
+android.permission.ACCESS_COARSE_LOCATION,uses-permission,
+android.permission.ACCESS_NETWORK_STATE,uses-permission,
+android.permission.ACCESS_WIFI_STATE,uses-permission,
+android.permission.CHANGE_NETWORK_STATE,uses-permission,
+android.permission.CHANGE_WIFI_STATE,uses-permission,
+android.permission.CHANGE_WIFI_MULTICAST_STATE,uses-permission,
+android.permission.RECORD_AUDIO,uses-permission,
+android.permission.WAKE_LOCK,uses-permission,
+android.permission.POST_NOTIFICATIONS,uses-permission,
+android.permission.FOREGROUND_SERVICE_MICROPHONE,uses-permission,
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,uses-permission,
+android.permission.READ_PHONE_STATE,uses-permission,
+android.permission.NEARBY_WIFI_DEVICES,uses-permission,
+android.permission.FOREGROUND_SERVICE,uses-permission,
+android.permission.BLUETOOTH,uses-permission,Legacy Bluetooth; maxSdkVersion=30
+android.permission.MODIFY_AUDIO_SETTINGS,uses-permission,
+com.android.vending.BILLING,uses-permission,
+Manifest.permission.CAPTURE_AUDIO_OUTPUT,uses-permission,Literal string appears incorrectly qualified; not the protected platform CAPTURE_AUDIO_OUTPUT permission
+com.google.android.c2dm.permission.RECEIVE,uses-permission,
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,uses-permission,
+com.google.android.gms.permission.AD_ID,uses-permission,Google advertising ID
+com.eurocat.zigma.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,uses-permission,Custom signature-level permission declared by app
+android.permission.BLUETOOTH_ADMIN,uses-permission,
+android.permission.ACCESS_COARSE_LOCATION,uses-permission-sdk-23,Duplicate location declaration
+android.permission.ACCESS_FINE_LOCATION,uses-permission-sdk-23,Duplicate location declaration

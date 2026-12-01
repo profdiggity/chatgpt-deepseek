@@ -1,0 +1,115 @@
+hostname_or_string,evidence_members
+%s,classes6.dex; classes7.dex
+%s.thing.miniapp.com,classes7.dex
+127.0.0.1,classes3.dex
+accounts.google.com,classes6.dex
+android.googlesource.com,classes4.dex
+ant.apache.org,classes4.dex
+aomedia.org,classes.dex; classes6.dex
+apac.account.amazon.com,classes5.dex
+apache.org,classes4.dex
+api-sandbox.amazon.co.jp,classes5.dex
+api.amazon.co.jp,classes5.dex
+api.amazon.co.uk,classes5.dex
+api.amazon.com,classes5.dex
+api.sandbox.amazon.co.uk,classes5.dex
+api.sandbox.amazon.com,classes5.dex
+appassets.androidplatform.net,classes.dex
+b.cc,assets/miniapp_offline
+buildwithmatter.com,classes5.dex
+chromium.googlesource.com,assets/open_source_description.html
+cn.com,classes7.dex
+code.google.com,classes4.dex
+command.com,classes4.dex
+commons.apache.org,assets/open_source_description.html; classes4.dex
+core-js.io,assets/kit_js/miniapp_AIKit.js; assets/kit_js/miniapp_AIStreamKit.js; assets/kit_js/miniapp_BaseKit.js; assets/kit_js/miniapp_BizKit.js; assets/kit_js/miniapp_DeviceKit.js; assets/kit_js/miniapp_HealthKit.js; assets/kit_js/miniapp_HomeKit.js; assets/kit_js/miniapp_MapKit.js; assets/kit_js/miniapp_MediaKit.js; assets/kit_js/miniapp_MediaPlayerKit.js; assets/kit_js/miniapp_MiniKit.js; assets/kit_js/miniapp_WearKit.js
+cs.android.com,classes4.dex
+curl.haxx.se,assets/open_source_description.html
+default.url,classes.dex
+dev.to,classes4.dex
+developer.android.com,classes.dex; classes6.dex
+developer.apple.com,classes.dex; classes6.dex
+dispatchers.io,classes4.dex
+e.top,assets/kit_js/miniapp_BaseKit.js; assets/miniapp_ide_dom.js
+eu.account.amazon.com,classes5.dex
+exoplayer.dev,classes6.dex
+feross.org,assets/miniapp_ide_dom.js
+firebase.google.com,classes7.dex
+firebaseinstallations.googleapis.com,classes7.dex
+fonts.google.com,assets/open_source_description.html
+g.co,classes.dex
+gist.github.com,classes4.dex
+git.ffmpeg.org,assets/open_source_description.html
+github.com,assets/kit_js/miniapp_AIKit.js; assets/kit_js/miniapp_AIStreamKit.js; assets/kit_js/miniapp_BaseKit.js; assets/kit_js/miniapp_BizKit.js; assets/kit_js/miniapp_CategoryCommonBizKit.js; assets/kit_js/miniapp_DeviceKit.js; assets/kit_js/miniapp_HealthKit.js; assets/kit_js/miniapp_HomeKit.js; assets/kit_js/miniapp_IPCKit.js; assets/kit_js/miniapp_LightKit.js; assets/kit_js/miniapp_MapKit.js; assets/kit_js/miniapp_MediaKit.js; assets/kit_js/miniapp_MediaPlayerKit.js; assets/kit_js/miniapp_MiniKit.js; assets/kit_js/miniapp_P2PKit.js; assets/kit_js/miniapp_PlayNetKit.js; assets/kit_js/miniapp_SweeperKit.js; assets/kit_js/miniapp_WearKit.js; assets/miniapp_ide_dom.js; assets/open_source_description.html; classes3.dex; classes4.dex
+holder.homecameraview.co,classes10.dex
+issuetracker.google.com,classes.dex; classes4.dex
+java.sun.com,classes4.dex
+javax.xml.transform.sax.saxsource,classes4.dex
+l.style.top,assets/miniapp_ide_dom.js
+locale.us,classes4.dex
+m.life.agreement.info,classes11.dex
+m.life.ai.product.info,classes11.dex; classes3.dex
+m.life.app.product.agreement.sign.info,classes11.dex
+m.life.device.init.guide.info,classes11.dex
+m.life.hybrid.user.unify.qrcode.info,classes8.dex
+m.life.user.parent.authorization.info,classes11.dex
+m.scene.user.warn.device.info,classes11.dex
+m.thing.aigc.basic.server.config.info,classes6.dex
+m.voice.app.third.party.info,classes11.dex; classes3.dex
+maps.googleapis.com,classes6.dex
+na.account.amazon.com,classes5.dex
+ns.adobe.com,classes.dex
+o.style.top,assets/miniapp_ide_dom.js
+opensource.org,assets/open_source_description.html
+opus-codec.org,assets/open_source_description.html
+places.googleapis.com,classes6.dex
+play.google.com,classes3.dex
+plugin.app,classes11.dex
+plugin.net,classes11.dex
+plus.google.com,classes6.dex
+plus.me,classes6.dex
+pool.ntp.org,classes6.dex
+position.xyz,classes9.dex
+r.top,assets/miniapp_ide_dom.js
+s.m.upgrade.info,classes8.dex
+s.thing.miniapp.com,classes7.dex
+schemas.android.com,classes.dex; classes6.dex; res/raw/firebase_common_keep.xml; res/raw/keep.xml; res/raw/keep_cronet_api.xml; res/raw/places_keep.xml
+schemas.microsoft.com,classes.dex; classes6.dex
+scripts.sil.org,assets/open_source_description.html
+search.ai,assets/activator_bluemesh_lottie_anim.json
+smartlife.m.device.latest.product.warn.info,classes9.dex
+squ.re,classes4.dex
+square.github.io,classes4.dex
+sunw.io,classes4.dex
+support.google.com,classes6.dex
+t.top,assets/miniapp_ide_dom.js
+thing.m.app.local.device.info,classes3.dex
+thing.m.app.third.party.info,classes11.dex; classes9.dex
+thing.m.device.latest.product.warn.info,classes10.dex
+thing.m.device.upgrade.info,classes3.dex; classes8.dex
+thing.m.device.upgrade.process.info,classes3.dex; classes8.dex
+thing.m.local.device.upgrade.info,classes8.dex
+thing.m.minipro.card.info,classes7.dex
+thing.m.notification.subscribe.all.info,classes11.dex
+thing.m.notification.subscribe.info,classes11.dex; classes9.dex
+thing.m.pull.config.data.for.app,classes9.dex
+thing.m.simcenter.card.info,classes.dex
+thing.m.user.qr.token.info,classes8.dex
+thing.m.user.third.bind.info,classes11.dex
+thing.miniapp.com,classes11.dex; classes7.dex
+threadenv.io,classes9.dex
+time.android.com,classes.dex
+tukaani.org,classes4.dex
+type.googleapis.com,classes7.dex
+window.gzlconstant.safeinsets.top,assets/mini_app_js/gzlConstantCommon.js; assets/mini_app_js/gzlStaticConstant.js
+www.android.com,classes6.dex
+www.apache.org,assets/open_source_description.html
+www.gnu.org,assets/open_source_description.html
+www.googleapis.com,classes6.dex
+www.objectpeople.com,classes4.dex
+www.opus-codec.org,assets/open_source_description.html
+www.slf4j.org,assets/open_source_description.html; classes4.dex
+www.w3.org,assets/miniapp_ide_dom.js; classes.dex; classes4.dex; classes6.dex
+xml.apache.org,classes4.dex
+xml.org,classes4.dex
+zloirock.ru,assets/kit_js/miniapp_AIKit.js; assets/kit_js/miniapp_AIStreamKit.js; assets/kit_js/miniapp_BaseKit.js; assets/kit_js/miniapp_BizKit.js; assets/kit_js/miniapp_CategoryCommonBizKit.js; assets/kit_js/miniapp_DeviceKit.js; assets/kit_js/miniapp_HealthKit.js; assets/kit_js/miniapp_HomeKit.js; assets/kit_js/miniapp_IPCKit.js; assets/kit_js/miniapp_LightKit.js; assets/kit_js/miniapp_MapKit.js; assets/kit_js/miniapp_MediaKit.js; assets/kit_js/miniapp_MediaPlayerKit.js; assets/kit_js/miniapp_MiniKit.js; assets/kit_js/miniapp_P2PKit.js; assets/kit_js/miniapp_PlayNetKit.js; assets/kit_js/miniapp_SweeperKit.js; assets/kit_js/miniapp_WearKit.js; assets/mini_app_js/polyfill.min.js; assets/miniapp_ide_dom.js

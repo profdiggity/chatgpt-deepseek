@@ -1,0 +1,62 @@
+Group,Endpoint or template,Likely role,Static evidence,File within APK,Runtime status,Classification confidence,Notes
+Zigma backend,https://user.grit-cloud.com/prod,User/account API base,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma backend,https://user.grit-cloud.com/prod/oauth,OAuth/account authorization,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma backend,https://user.grit-cloud.com/prod/api/v1/payment/,Payment API base,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma backend,https://user.grit-cloud.com/prod/api/v1/payment/google/create_payment,Google purchase payment creation,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma backend,https://user.grit-cloud.com/prod/api/v1/payment/google/verify_purchase,Google purchase verification,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma backend CN,https://user.grit-cloud.cn/prod,China-region user API base,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma backend CN,https://user.grit-cloud.cn/prod/oauth,China-region OAuth,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma backend CN,https://user.grit-cloud.cn/prod/api/v1/payment/,China-region payments,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma backend,https://zigma.grit-cloud.com/prod/oauth,Zigma-specific OAuth,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma backend CN,https://user.zigma.grit-cloud.cn/prod/oauth,Zigma-specific China OAuth,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma AI,https://agent.api.eu-cat.com,AI agent backend,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma web content,https://www.grit-cfg.com/h5/flutter_web/release/index.html?jwt_token=,Token-authenticated embedded web interface,Direct Dart AOT URL template,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,"The URL template contains a JWT query parameter, but no token value was observed"
+Zigma web content CN,https://app.grit-tech.cn/h5/flutter_for_web/release/index.html?jwt_token=,Token-authenticated embedded web interface,Direct Dart AOT URL template,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,JWT token in URL may be exposed in request logs or referrers depending on implementation
+Zigma web content,https://www.grit-cfg.com/app/Zigma/rel/Agreement_Policy/html/policy/policy.html,Policy/terms hosting,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma web content CN,https://app.grit-tech.cn/app/Zigma/rel/Agreement_Policy/html/policy/policy.html,Policy/terms hosting,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma web content,https://www.grit-cfg.com/zigma/,OAuth/social redirect,Direct Dart AOT and ShareSDK XML URL,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so; com.eurocat.zigma.apk :: assets/ShareSDK.xml,Not observed,High,
+Zigma auth,https://www.grit-tech.link/echo/oauth,OAuth integration endpoint,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma cloud asset,https://grit-cfg.s3.amazonaws.com/customer_service/sales_profile/Jarvis/profile.png,S3-hosted profile image,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma cloud asset CN,https://s3.cn-north-1.amazonaws.com.cn/app.grit-tech.cn/app/Zigma/rel/ai_agreement/aimallserveren.html,China AWS-hosted AI service terms,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Zigma cloud asset CN,https://s3.cn-north-1.amazonaws.com.cn/app.grit-tech.cn/app/Zigma/rel/ai_agreement/aimallservercn.html,China AWS-hosted AI service terms,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Map service,https://tile.openstreetmap.org/{z}/{x}/{y}.png,Slippy-map tile requests,Direct Dart AOT URL literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,
+Local IoT provisioning,http://192.168.4.1/config?command=setwifi,Device Wi-Fi configuration,Direct Dart AOT URL literal and manifest cleartext exception,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so; com.eurocat.zigma.apk :: res/xml/network_security_config.xml,Not observed,High,HTTP unencrypted. Test whether Wi-Fi credentials are sent in request payload
+Local IoT provisioning,http://192.168.99.1,Local smart device access-point address,Direct Dart AOT URL literal and manifest cleartext exception,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so; com.eurocat.zigma.apk :: res/xml/network_security_config.xml,Not observed,High,HTTP unencrypted
+WebRTC/STUN,stun:112.74.131.42:3478,NAT traversal for WebRTC,Direct Dart AOT literal,config.arm64_v8a.apk :: lib/arm64-v8a/libapp.so,Not observed,High,"UDP/3478 is typical for STUN, but actual transport not captured"
+Firebase config,https://zigma-79355.firebaseio.com,Firebase Realtime Database project URL,Android resources string,com.eurocat.zigma.apk :: resources.arsc,Not observed,High,Configured URL does not prove a Realtime Database request is made
+Firebase config,zigma-79355.appspot.com,Firebase Storage bucket identifier,Android resources string,com.eurocat.zigma.apk :: resources.arsc,Not observed,High,Storage bucket name rather than a confirmed accessed endpoint
+Firebase/Google,firebaseinstallations.googleapis.com,Firebase installation registration,SDK string literal,com.eurocat.zigma.apk :: classes3.dex,Not observed,Medium,Present in Firebase Installations implementation; auto-init settings may affect requests
+Google measurement,https://app-measurement.com/a,Google/Firebase measurement collection,SDK URL literal,com.eurocat.zigma.apk :: classes3.dex,Not observed,Medium,Manifest sets firebase_analytics_collection_enabled=false
+Google Ads,https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps,Google ad/attribution ping,SDK URL literal,com.eurocat.zigma.apk :: classes3.dex,Not observed,Medium,Ads application ID is configured; full Google Mobile Ads SDK was not independently confirmed
+Google Ads,https://www.googleadservices.com/pagead/conversion/app/deeplink,Ad conversion/deeplink attribution,SDK URL template,com.eurocat.zigma.apk :: classes3.dex,Not observed,Medium,Includes advertising ID query parameters when used
+Stripe,https://api.stripe.com/v1/,Stripe payment API,SDK URL literal,com.eurocat.zigma.apk :: classes4.dex,Not observed,Medium,
+Stripe,https://api.stripe.com/v1/connections/auth_sessions,Stripe Financial Connections sessions,SDK URL literal,com.eurocat.zigma.apk :: classes4.dex,Not observed,Medium,
+Stripe,https://api.stripe.com/v1/link_account_sessions/complete,Stripe linked financial account completion,SDK URL literal,com.eurocat.zigma.apk :: classes4.dex,Not observed,Medium,
+Stripe,https://m.stripe.com/6,Stripe mobile telemetry,SDK URL literal,com.eurocat.zigma.apk :: classes4.dex,Not observed,Medium,
+Stripe,https://q.stripe.com,Stripe SDK network endpoint,SDK URL literal,com.eurocat.zigma.apk :: classes4.dex,Not observed,Medium,
+Stripe,https://r.stripe.com/0,Stripe SDK network endpoint,SDK URL literal,com.eurocat.zigma.apk :: classes4.dex,Not observed,Medium,
+Stripe,https://errors.stripe.com/api/,Stripe error reporting,SDK URL literal,com.eurocat.zigma.apk :: classes4.dex,Not observed,Medium,
+Stripe,https://files.stripe.com/v1/files,Stripe uploads,SDK URL literal,com.eurocat.zigma.apk :: classes4.dex,Not observed,Medium,
+Stripe,https://hooks.stripe.com/three_d_secure/authenticate,Stripe payment authentication,SDK URL literal,com.eurocat.zigma.apk :: classes5.dex,Not observed,Medium,
+Mob/ShareSDK,http://api.applink.mob.com,Mob link/deep-linking service,SDK URL literal,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,HTTP URL; may be subject to Android cleartext restrictions
+Mob/ShareSDK,api-share.mob.com,Mob share API,SDK hostname string,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Mob/ShareSDK,l.mob.com/url/ShareSDKEncryptMapping.do,Mob share-link mapping,SDK hostname/path string,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Mob/Fly SDK,cfgc.zztfly.com,Mob/Fly SDK service; precise purpose not confirmed,SDK hostname string,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Mob/Fly SDK,devc.zztfly.com,Mob/Fly SDK service; precise purpose not confirmed,SDK hostname string,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Mob/Fly SDK,errc.zztfly.com,Mob/Fly SDK service; precise purpose not confirmed,SDK hostname string,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Mob/Fly SDK,fdl.zztfly.com,Mob/Fly SDK service; precise purpose not confirmed,SDK hostname string,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Mob/Fly SDK,gd.zztfly.com,Mob/Fly SDK service; precise purpose not confirmed,SDK hostname string,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Mob/Fly SDK,tgc.zztfly.com,Mob/Fly SDK service; precise purpose not confirmed,SDK hostname string,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Mob/Fly SDK,upc.zztfly.com,Mob/Fly SDK service; precise purpose not confirmed,SDK hostname string,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Huawei GRS,https://grs.dbankcloud.com,Huawei region-dependent service discovery,Explicit GRS configuration,com.eurocat.zigma.apk :: assets/grs_sdk_server_config.json,Not observed,High,GRS query paths /grs/1.0/%1$s/router and /grs/2.0/router
+Huawei GRS,https://grs.dbankcloud.cn,Huawei region-dependent service discovery,Explicit GRS configuration,com.eurocat.zigma.apk :: assets/grs_sdk_server_config.json,Not observed,High,GRS query paths /grs/1.0/%1$s/router and /grs/2.0/router
+Huawei GRS,https://grs.dbankcloud.eu,Huawei region-dependent service discovery,Explicit GRS configuration,com.eurocat.zigma.apk :: assets/grs_sdk_server_config.json,Not observed,High,GRS query paths /grs/1.0/%1$s/router and /grs/2.0/router
+Huawei GRS,https://grs.dbankcloud.asia,Huawei region-dependent service discovery,Explicit GRS configuration,com.eurocat.zigma.apk :: assets/grs_sdk_server_config.json,Not observed,High,GRS query paths /grs/1.0/%1$s/router and /grs/2.0/router
+Alipay,https://mobilegw.alipay.com/mgw.htm,Alipay mobile gateway,SDK URL literal,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Alipay,https://loggw-exsdk.alipay.com/loggw/logUpload.do,Alipay SDK logging,SDK URL literal,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Alipay,https://mcgw.alipay.com/sdklog.do,Alipay SDK logging,SDK URL literal,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Alipay,https://mclient.alipay.com/cashier/mobilepay.htm,Alipay mobile checkout,SDK URL literal,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,
+Meta/Instagram,https://api.instagram.com/oauth/authorize,Instagram OAuth,Social ShareSDK URL literal,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,Static SDK URL; old API surfaces may be unused
+Meta/Facebook,https://graph.facebook.com/v13.0,Facebook Graph API,Social ShareSDK URL literal,com.eurocat.zigma.apk :: classes2.dex,Not observed,Medium,Static SDK URL
+WeChat,https://open.weixin.qq.com/connect/sdk/qrconnect,WeChat SDK QR authorization,SDK URL template,com.eurocat.zigma.apk :: classes5.dex,Not observed,Medium,
+Snapchat,https://auth.snapchat.com/oauth2/api/user.bitmoji.avatar,Snapchat social authentication support,Android resources string,com.eurocat.zigma.apk :: resources.arsc,Not observed,Low,May be bundled by social SDK and unused in this application

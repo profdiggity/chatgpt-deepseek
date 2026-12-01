@@ -1,0 +1,18 @@
+hostname,family,vendor_origin_not_server_location,evidence_type,example_static_urls,evidence_apk_members,interpretation
+127.0.0.1,Local device / loopback,Local,Literal URL + class/resource evidence,http://127.0.0.1/wvcache/photo.jpg?_wvcrc=1&t=,classes3.dex,Loopback cache URL; not an external service.
+accounts.google.com,Google Firebase / Play,United States,Literal URL + class/resource evidence,https://accounts.google.com/o/oauth2/revoke?token=,classes6.dex,Bundled SDK destination; no observed connection.
+apac.account.amazon.com,Amazon authentication,United States,Literal URL + class/resource evidence,https://apac.account.amazon.com,classes5.dex,Bundled auth/library support; may remain unused.
+api-sandbox.amazon.co.jp,Amazon authentication,United States,Literal URL + class/resource evidence,https://api-sandbox.amazon.co.jp,classes5.dex,Bundled auth/library support; may remain unused.
+api.amazon.co.jp,Amazon authentication,United States,Literal URL + class/resource evidence,https://api.amazon.co.jp,classes5.dex,Bundled auth/library support; may remain unused.
+api.amazon.co.uk,Amazon authentication,United States,Literal URL + class/resource evidence,https://api.amazon.co.uk,classes5.dex,Bundled auth/library support; may remain unused.
+api.amazon.com,Amazon authentication,United States,Literal URL + class/resource evidence,https://api.amazon.com,classes5.dex,Bundled auth/library support; may remain unused.
+api.sandbox.amazon.co.uk,Amazon authentication,United States,Literal URL + class/resource evidence,https://api.sandbox.amazon.co.uk,classes5.dex,Bundled auth/library support; may remain unused.
+api.sandbox.amazon.com,Amazon authentication,United States,Literal URL + class/resource evidence,https://api.sandbox.amazon.com,classes5.dex,Bundled auth/library support; may remain unused.
+eu.account.amazon.com,Amazon authentication,United States,Literal URL + class/resource evidence,https://eu.account.amazon.com,classes5.dex,Bundled auth/library support; may remain unused.
+firebaseinstallations.googleapis.com,Google Firebase / Play,United States,Domain string only; candidate,,classes7.dex,Bundled SDK destination; no observed connection.
+maps.googleapis.com,Google Firebase / Play,United States,Literal URL + class/resource evidence,https://maps.googleapis.com/,classes6.dex,Bundled SDK destination; no observed connection.
+na.account.amazon.com,Amazon authentication,United States,Literal URL + class/resource evidence,https://na.account.amazon.com,classes5.dex,Bundled auth/library support; may remain unused.
+places.googleapis.com,Google Firebase / Play,United States,Domain string only; candidate,,classes6.dex,Bundled SDK destination; no observed connection.
+s.thing.miniapp.com,Thingclips miniapp framework,China,Domain string only; candidate,,classes7.dex,Embedded miniapp/WebView code; dynamic host configuration likely.
+thing.miniapp.com,Thingclips miniapp framework,China,Literal URL + class/resource evidence,https://thing.miniapp.com/__webview__/ | https://thing.miniapp.com/font/ | https://thing.miniapp.com/framework/page-frame.html?webviewId=,classes11.dex | classes7.dex,Embedded miniapp/WebView code; dynamic host configuration likely.
+www.googleapis.com,Google Firebase / Play,United States,Literal URL + class/resource evidence,https://www.googleapis.com/auth/appstate | https://www.googleapis.com/auth/datastoremobile | https://www.googleapis.com/auth/drive,classes6.dex,Bundled SDK destination; no observed connection.

@@ -1,0 +1,27 @@
+Component,Likely function,Evidence,Confidence,Caveat
+Flutter / Dart,Primary cross-platform application framework,"libapp.so, libflutter.so, io/flutter/ and Flutter asset directory",Very high,Native Flutter AOT snapshot and Java bridge
+Zigma/Grit native integration,"App-specific native functionality, Bluetooth, media, push",com/grit/zigma/ classes and app manifest,Very high,280 DEX class definitions with com/grit/zigma prefix
+Google Firebase Cloud Messaging,Push notifications,"com/google/firebase/messaging/, MyFirebaseMessagingService in manifest",Very high,Manifest firebase_messaging_auto_init_enabled=false; may be enabled by code
+Google Firebase Analytics / Google Measurement,Analytics and attribution,"com/google/firebase/analytics/, com/google/android/gms/measurement/",Very high,Manifest firebase_analytics_collection_enabled=false
+Google Firebase Installations / DataTransport,Firebase installations and data transport,"com/google/firebase/installations/, ComponentDiscoveryService",Very high,Firebase project config embedded in Android resources
+Google Play Services,"Google Sign-In, location, wallet and maps APIs","com/google/android/gms/{auth,location,wallet,maps}/",Very high,Bundled code does not prove every API is used
+Google Play Billing 8.0.0,In-app purchases,"com/android/billingclient/api, manifest billingclient.version=8.0.0",Very high,Version explicitly in manifest
+Google Mobile Ads / AdMob configuration,Advertising ID and ad-related integration,Manifest com.google.android.gms.ads.APPLICATION_ID; AD_ID permission; ad-related URLs,High for configuration only,Full Google Mobile Ads client package not independently identified
+Stripe Android SDK,"PaymentSheet, PaymentIntent, 3DS2, Google Pay, Link, Financial Connections","com/stripe/android/ class family, Stripe activities in manifest",Very high,Includes payment and telemetry endpoint strings
+Alipay SDK,Payment authorization and Alipay web checkout,com/alipay/sdk/app and Alipay activities,Very high,Includes live and test/preproduction URLs
+WeChat OpenSDK / fluwx,"WeChat sharing, login and payments","com/tencent/mm/opensdk, com/jarvan/fluwx, manifest aliases",Very high,Sharing integrations may not call endpoints until user interaction
+MobTech MobSDK / ShareSDK / cn.fly,"Multi-social sharing, links, device-related services","cn/sharesdk/, cn/fly/, com/mob/, assets/ShareSDK.xml",Very high,Embedded Mob-AppKey/Mob-AppSecret and social client-secret fields
+Huawei HMS Scan Kit 2.1.0.300,Scanning QR/barcodes,"com/huawei/hms/scankit/, ScanKitActivity, manifest version",Very high,Scan Kit version explicitly in manifest
+Huawei AGConnect / GRS / ML Kit,Huawei services and regional routing,"com/huawei/agconnect/, assets/grs_sdk_server_config.json",Very high,Four configured Huawei GRS domains
+WebRTC / libjingle peer connection,"Video/voice calling, P2P networking",org/webrtc/ classes and libjingle_peerconnection_so.so,Very high,Hardcoded STUN server observed in Flutter AOT
+Twilio AudioSwitch,Audio routing / headset management,com/twilio/audioswitch/* class names,High,Does not prove Twilio cloud or Twilio Video usage
+Polidea RxAndroidBle / Multiplatform BLE adapter,Bluetooth Low Energy transport,com/polidea/rxandroidble/ class names,Very high,Also Flutter BLE plugin package references
+ONNX Runtime,Local neural network inference,libonnxruntime.so,Very high,Native binary bundled
+Sherpa-ONNX / Silero VAD,Speech processing and voice activity detection,"libsherpa-onnx-c-api.so, silero_vad.onnx asset",Very high,On-device processing capability; no proof audio stays on device
+"RNNoise, Opus, LAME",Noise suppression and audio encoding,"librnnoise_stream.so, libopus.so, libmp3lame.so",Very high,Bundled native libraries
+Flutter geolocator/location,Location functionality,"GeolocatorLocationService, FlutterLocationService, Dart packages",Very high,Requires appropriate runtime permissions
+Flutter Map / OpenStreetMap,Map rendering and tiles,package:flutter_map/ and tile.openstreetmap.org template,Very high,Tile requests conditionally occur on map usage
+Dio / OkHttp / Dart HTTP / WebSocket,"HTTP, socket transport","Dart package:dio/http/web_socket_channel, okhttp3 startup metadata",Very high,No explicit hardcoded WSS host established
+SQLite / DataStore / SharedPreferences,Local persistence,"Dart sqflite, androidx.datastore, shared_preferences",High,Library presence not evidence of database contents
+Google Tink / PointyCastle / Bouncy Castle,Cryptographic primitives,"com/google/crypto/tink, package:pointycastle, org/bouncycastle",Very high,Presence is not proof of specific application-level cryptographic use
+Face detection Flutter package,Face detection models,assets/flutter_assets/packages/face_detection/assets/,High,Model files included

@@ -1,0 +1,14 @@
+Type,Name,Intent filter actions/categories
+activity,com.grit.zigma.activity.GoogleAuthActivity,action:com.google.appflip-zigma; category:android.intent.category.DEFAULT
+activity,com.grit.zigma.activity.AlexaAuthActivity,
+activity,com.grit.zigma.MainActivity,action:android.intent.action.MAIN; category:android.intent.category.LAUNCHER
+activity-alias,com.eurocat.zigma.wxapi.WXEntryActivity,
+activity-alias,com.eurocat.zigma.wxapi.WXPayEntryActivity,
+activity,com.stripe.android.financialconnections.FinancialConnectionsSheetRedirectActivity,action:android.intent.action.VIEW; category:android.intent.category.DEFAULT; category:android.intent.category.BROWSABLE; data:None; data:None; data:None
+activity,com.stripe.android.payments.StripeBrowserProxyReturnActivity,action:android.intent.action.VIEW; category:android.intent.category.DEFAULT; category:android.intent.category.BROWSABLE; data:None
+receiver,com.google.firebase.iid.FirebaseInstanceIdReceiver,action:com.google.android.c2dm.intent.RECEIVE
+receiver,androidx.profileinstaller.ProfileInstallReceiver,action:androidx.profileinstaller.action.INSTALL_PROFILE; action:androidx.profileinstaller.action.SKIP_FILE; action:androidx.profileinstaller.action.SAVE_PROFILE; action:androidx.profileinstaller.action.BENCHMARK_OPERATION
+activity,com.alipay.sdk.app.PayResultActivity,
+activity,com.alipay.sdk.app.AlipayResultActivity,
+activity,com.mob.tools.MobUIShell,
+activity,cn.sharesdk.loopshare.LoopShareActivity,action:android.intent.action.VIEW; category:android.intent.category.DEFAULT; category:android.intent.category.BROWSABLE; data:None

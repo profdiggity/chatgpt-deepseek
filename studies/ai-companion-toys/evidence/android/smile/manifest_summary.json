@@ -1,0 +1,38 @@
+{
+  "package": "com.smile.ai",
+  "version": "1.0.1",
+  "version_code": "2",
+  "min_sdk": "23",
+  "target_sdk": "35",
+  "sha256": "444e8476f03c4b13f4a2effd665e6b6fe03d78de6733d49a0d237818c566626f",
+  "permissions_declarations": 36,
+  "permissions_unique_verbatim": 36,
+  "permissions_unique_trimmed": 35,
+  "component_registrations": 563,
+  "components_by_type": {
+    "activity": 488,
+    "activity-alias": 4,
+    "receiver": 24,
+    "service": 36,
+    "provider": 11
+  },
+  "exported_effective": 24,
+  "exported_explicit_true": 24,
+  "network_security_config_resource": "res/a867160v867160/b925039.xml",
+  "network_security_config_text": "<network-security-config>\n  <base-config cleartextTrafficPermitted=\"false\">\n    <trust-anchors>\n      <certificates src=\"system\" />\n    </trust-anchors>\n  </base-config>\n</network-security-config>",
+  "allow_backup": "false",
+  "Tracker matches": [
+    "Pangle"
+  ],
+  "third_party_sdk_families": [
+    "Thingclips/Tuya IoT platform",
+    "Pangle/ByteDance",
+    "Firebase and Google Play Services",
+    "Amazon authentication",
+    "Google Maps",
+    "React Native",
+    "MediaPipe",
+    "ML Kit",
+    "Matter"
+  ]
+}

@@ -1,0 +1,170 @@
+ZIGMA IN-APP PRIVACY POLICY
+Transcribed from screenshots captured inside the installed Zigma Android app (11 November 2026).
+On-screen interface elements (status bar, navigation, toolbars, overlays) have been removed. Text only.
+
+Note on provenance: the policy shown inside the app matches the variant also published at
+https://www.grit-cfg.com/app/Zigma/rel/Agreement_Policy/html/policy/policy.html
+(the version linked from the Apple App Store), not the variant at
+https://www.grit-cfg.com/echo/zigma/privacy_policy/zigma.html (linked from Google Play).
+Distinguishing features present in this in-app copy: MobTech is named; minors are defined as
+under 18; EU data stored in the EU and other-region data on the nearest server; signing place
+Longgang District, Shenzhen; latest update date October 2021.
+
+----------------------------------------------------------------------
+
+This policy only applies to Grit Technology's Zigma products or services.
+The latest update date: October 2021.
+If you have any questions, comments or suggestions, please contact us through the following contact information: support@zigma.co
+
+Zigma is a life tool product provided by Grit Technology. To state how Zigma records, uses and stores your personal information and what rights you have, Grit Technology will explain in detail to you via this guidelines. The key points are as follows:
+
+Zigma App will strictly abide by the EU GDPR standard:
+
+1. User login identity authentication. Zigma App will authenticate to the servers in the European Union via the mobile phone number or email.
+
+2. The devices connected to Zigma, except those do not update via the network, all subsequent access devices, user and device binding relationships, user control, and management operations are performed on servers in the AWS EU, and follow the AWS for GDPR standards https://amazonaws-china.com/compliance/gdpr-center/?nc1=h_ls.
+
+3. Users can cancel all personal data through the customer service within the App. Zigma does not make reservations.
+
+4. All devices accessing Zigma are strictly in accordance with AWS's security authentication standards to ensure data encryption and communication.
+
+5. We use a third-party (Shanghai Youkun Information Technology Co., Ltd., hereinafter referred to as "MobTech") MobTech ShareSDK service to provide you with the "social sharing" function. For details, please refer to the privacy policy (www.mob.com/about/policy) clause on the MobTech official website (www.mob.com).
+
+i. Grit Technology will explain each type of your personal information recorded by it and the corresponding use in detail, so that you can understand the type, reason and recording way of specific personal information that Grit Technology records for a particular function.
+
+ii. Grit Technology will record some of your information after obtaining your consent when you use some functions. For example, Grit Technology will record the information of your mobile phone number when you register your account with your mobile phone number. Refusal to provide such information will only make it impossible to use certain features, but will not affect your ability to use other features of Zigma, unless it must be recorded as required by applicable laws and regulations.
+
+iii. At present, Zigma does not actively share or transfer your personal information to any third parties. Grit Technology will ask for your express consent when there is any other situation to share or transfer your personal information.
+
+iv. At present, Zigma does not actively obtain your personal information from any third parties. If it needs to obtain your personal information indirectly from a third party for business development in the future, Grit Technology will clearly indicate to you the source, type and using the scope of your personal information before you obtain it. If the personal information processing activities required by Zigma to conduct business exceed the scope of your original authorization to provide personal information to a third party, Grit Technology will obtain your express consent before processing your personal information. In addition, Grit Technology also will strictly abide by the relevant laws and regulations and require third parties to guarantee the legality of the information provided by them.
+
+v. You may access, correct, or delete your personal information, withdraw your consent, cancel your account, report your complaint, and set privacy features all through the channels listed in this guidelines.
+
+If you would like to understand more detailed information, please read the corresponding section according to the following index:
+
+1. Information Grit Technology Records
+2. Information Storage
+3. Information Security
+4. How Grit Technology Uses that Information
+5. External Supply
+6. Your Rights
+7. Modifications
+8. Protection for Minors
+9. Others
+10. Contact Grit Technology
+
+1. Information Grit Technology Records
+
+In the course of your use of the Zigma service, Zigma records the information that you provide actively when you use the service, or the information generated by the use of the service, to provide services to you, optimize Grit Technology's services, and secure your account:
+
+1.1 When you register for the Zigma service, Grit Technology will record your name, profile picture, and mobile phone number. This information is recorded to help you complete your Zigma registration and to protect the security of your Zigma account. The mobile phone number is the information, and such information is recorded in order to meet the requirements of the network real-name system of relevant laws and regulations. If you do not provide such information, you may not be able to use Grit Technology's services properly. You can also choose to fill in the information such as gender and region according to your needs.
+
+1.2 When you use the function of the contacts, Grit Technology will irreversibly encrypt your contacts information and only records encrypted information. The above information is refusal to provide this information will only make you unable to use the above function, but will not affect your normal use of other functions of Zigma.
+
+1.3 The third-party services in the Zigma service are provided by external third-party entities, and Zigma is unable to obtain any information that you generate when using such third-party services.
+
+1.4 When you use Zigma to add a smart hardware device by scanning the QR code, Zigma will apply for the permission to call your camera. Refusal to provide this information will only make you unable to use the above functions, but will not affect your normal use of Zigma's other functions.
+
+Please note that at present, Zigma does not actively obtain your personal information from any third parties. If it needs to obtain your personal information indirectly from a third party for business development in the future, Grit Technology will clearly indicate to you the source, type and using the scope of your personal information before you obtain it. If the personal information processing activities required by Zigma to conduct business are exceed the scope of your original authorization to provide personal information to a third party, Grit Technology will obtain your express consent before processing your personal information. In addition, Grit Technology also will strictly abide by the relevant laws and regulations and require third parties to guarantee the legality of the information provided by them.
+
+2. Information Storage
+
+2.1 Place of information storage
+
+According to laws and regulations, Grit Technology will store the personal information of users recorded in the EU on the server within EU territory based on the GDPR standard. The personal information of users in other areas will be stored on the nearest server.
+
+2.2 Period of information retention
+
+In general, Grit Technology retains your personal information only for the time necessary to achieve its goals, such as:
+
+Mobile phone number: If you have registered a Zigma account with your mobile phone number and have been using Zigma services, Grit Technology needs to keep your mobile phone number to ensure that you can use the service normally. When you log out of your Zigma account, Grit Technology will delete the corresponding information;
+
+Should the operation of Grit Technology's products or service terminate, Grit Technology will inform you in the form of push notifications, announcements, etc., and delete or anonymize your personal information within a reasonable period of time.
+
+3. Information Security
+
+Grit Technology strives to protect the security of users' information to prevent loss, improper use, unauthorized access or disclosure.
+
+Grit Technology will work within the reasonable security standards and use a variety of security measures to protect the security of information. For example, Grit Technology will use encryption technologies (such as SSL), anonymization and other means to protect your personal information.
+
+Grit Technology has established a specialized management, processes and organizations system to ensure information security. For example, Grit Technology strictly restricts the scope of personnel who can access information, and requires them to comply with their confidentiality obligations and conduct audits.
+
+In the event of a breach of security incident of personal information, Grit Technology will activate the emergency response plan to prevent the expansion of such security incident and inform you in the form of push notifications, public announcements and etc.
+
+4. How Grit Technology Uses that Information
+
+Grit Technology may use the information recorded through certain functions for other Grit Technology services. For example, the information that Grit Technology records when you use one of Grit Technology's functions will be used in another service to provide you with specific content, including but not limited to the display ads.
+
+To ensure the security of the service and help Grit Technology better understand the operation of the Grit Technology application, Grit Technology may record relevant information such as how often you use the application, crash data, overall usage, performance data, and the source of the application. Grit Technology will not link the information that Grit Technology stores within the mobile analytics software to personally identifiable information you submit within the mobile application.
+
+If Grit Technology uses your personal information to exceed the stated purpose of the recordion and the range of direct or reasonable connection, Grit Technology will inform you and obtain your express consent before using your personal information.
+
+5. External Supply
+
+Currently, Grit Technology does not actively share or transfer your personal information to any third parties. Grit Technology will obtain your express consent if there is other sharing or transfer of your personal information.
+
+Grit Technology will not publicly disclose the personal information it records. If it is necessary to disclose it publicly, Grit Technology will inform you of the purpose of the public disclosure, the type of information disclosed and the information that may be involved, and obtain your express consent.
+
+With the continued development of Grit Technology's business, Grit Technology is likely to conduct mergers, acquisitions, asset transfers, etc. Grit Technology will inform you about the situation, continue to protect your personal information in accordance with laws and regulations and standards and not lower than the requirements of this guidelines or require the new controller to protect it continually.
+
+6. Your Rights
+
+During your use of Zigma, in order to make it easier for you to access, correct, and delete your personal information, and to protect your right to withdraw your consent to use personal information and to cancel your account, Grit Technology provides you with the corresponding operation settings in product design which you can refer to the guidelines below. In addition, Grit Technology has set up a complaint reporting channel, and your comments will be processed in a timely manner.
+
+6.1 Access to personal information
+6.1.1 Access basic information such as profile picture, name, and mobile phone number:
+1) After entering Zigma, click the Settings icon in the upper left corner;
+2) Click on Settings
+3) Access basic information such as profile picture, name, and cell phone number.
+
+6.2 Correcting personal information
+6.2.1 Edit the profile picture and name:
+1) After entering Zigma, click the Settings icon in the upper left corner;
+2) Click on Settings
+3) Click on the profile picture and name;
+4) Edit the profile picture and name.
+
+6.3 Edit the Zigma password:
+1) Enter the Zigma login page
+2) Click to forget the password
+3) Enter the account number and new password
+4) Change the password after obtaining the verification code
+
+6.4 Cancel the account
+1) After opening Zigma, click the settings icon in the upper left corner;
+2) Select "Account"-"Logout"-"Confirm logout";
+Note: After you cancel your account, Yugong Technology will delete or anonymize your personal information, which will take effect immediately.
+
+7. Modification
+
+Grit Technology may revise this guidelines in due course. When the terms of the guidelines are modified, Grit Technology will show you the modified guidelines in the form of pushing notifications and pop-ups when you log in and release updates. Please note that Grit Technology will record, use and store your personal information in accordance with the updated guidelines only after you click the agree button in the popup window.
+
+8. Protection for Minors
+
+Grit Technology attaches great importance to the protection of minors' personal information. According to the relevant laws and regulations, if you are a minor under the age of 18, you must obtain prior written consent from your parent or legal guardian before using the services of Zigma. If you are a guardian of a minor, please contact Grit Technology through the contact details in Section 10 when you have any questions about the personal information of the minor you are escorting.
+
+9. Others
+
+9.1 Grit Technology's Privacy Policy is a general privacy policy that Grit Technology applies uniformly, and the user rights and information security measures specified in it are applicable to Zigma users. If the Privacy Policy of Grit Technology is inconsistent with this guidelines, please refer to this guidelines.
+
+9.2 Your use of the Software is deemed to have been read and agreed to be bound by this Agreement. Grit Technology reserves the right to modify the terms of this Agreement as necessary. You can review the terms of the agreement in the latest version of the software. After the terms of this Agreement have been edited, if you continue to use the Software, you are deemed to have accepted the revised Agreement. If you do not accept the revised agreement, you should stop using the software.
+
+9.3 The signing place of this agreement is Longgang District, Shenzhen City, Guangdong Province, the People's Republic of China.
+
+9.4 The establishment, taking effect, performance, interpretation and dispute resolution of this Agreement shall be governed by the laws of the People's Republic of China (excluding the Conflict of laws).
+
+9.5 If there is any dispute between you and Grit Technology, you should first settle it through friendly negotiation; if the negotiation fails, you agree to submit the dispute to the jurisdiction of the people's court where the agreement is signed.
+
+9.6 The headings of all the terms of this Agreement are for convenient reading only, which have no actual meaning and cannot be used as a basis for interpretation of the meaning of this Agreement.
+
+9.7 The terms of this Agreement are partially invalid or unenforceable for any reason, and the remaining terms are still valid and binding on both parties.
+
+9.8 All notices sent to users can be sent via push messages, website announcements, emails or regular mail. Modifications to the Terms of Service, alteration to the Service, or notices of other important events will be made in these forms.
+
+10. Contact Grit Technology
+
+Please contact us at www.zigma.co when you have other complaints, suggestions, or problems of personal information about minors.
+You can also send your questions to the email support@zigma.co.
+We will review the queries as soon as possible and reply within 30 days after verifying your user identity.
+
+Grit Technology

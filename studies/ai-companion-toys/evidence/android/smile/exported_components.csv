@@ -1,0 +1,25 @@
+type,class_name,exported_explicit,exported_effective,permission,readPermission,writePermission,enabled,process,authorities,foregroundServiceType,intent_filter_count,intent_actions,intent_categories,data_schemes,data_hosts,data_paths
+activity,com.smart.ThingSplashActivity,true,true,,,,(default),,,,4,android.intent.action.MAIN; android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT; android.intent.category.LAUNCHER,@0x7f131dca; smileai,com.smile.ai,/deeplink
+activity-alias,com.thingclips.smart.hometab.activity.FamilyHomeActivity.alias,true,true,,,,(default),,,,1,com.thingclips.smart.action.router,android.intent.category.DEFAULT,,,
+activity-alias,com.thingclips.smart.hometab.activity.speech,true,true,,,,(default),,,,0,,,,,
+activity-alias,com.thingclips.smart.hometab.activity.shortcut,true,true,,,,(default),,,,0,,,,,
+service,com.google.android.gms.auth.api.signin.RevocationBoundService,true,true,com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION,,,(default),,,,0,,,,,
+service,com.thingclips.smart.fcmpush.service.ThingFcmListenerService,true,true,,,,(default),:fcmpush,,,1,com.google.firebase.MESSAGING_EVENT,,,,
+receiver,com.google.firebase.iid.FirebaseInstanceIdReceiver,true,true,com.google.android.c2dm.permission.SEND,,,(default),:fcmpush,,,1,com.google.android.c2dm.intent.RECEIVE,,,,
+service,androidx.work.impl.background.systemjob.SystemJobService,true,true,android.permission.BIND_JOB_SERVICE,,,@0x7f05002c,,,,0,,,,,
+receiver,androidx.work.impl.diagnostics.DiagnosticsReceiver,true,true,android.permission.DUMP,,,true,,,,1,androidx.work.diagnostics.REQUEST_DIAGNOSTICS,,,,
+receiver,androidx.profileinstaller.ProfileInstallReceiver,true,true,android.permission.DUMP,,,true,,,,4,androidx.profileinstaller.action.BENCHMARK_OPERATION; androidx.profileinstaller.action.INSTALL_PROFILE; androidx.profileinstaller.action.SAVE_PROFILE; androidx.profileinstaller.action.SKIP_FILE,,,,
+activity,com.thingclips.social.amazon.activity.TripleAlexaAccountLinkActivity,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,https,smileai.app.tuya.com; smileai.applink.smart321.com,/developerapp/triple/alexa; /triple/alexa
+activity,com.thingclips.smart.google_flip.view.GoogleFlipAuthActivity,true,true,,,,(default),,,,1,com.smile.ai.google_flip_intent,android.intent.category.DEFAULT,,,
+receiver,com.thingclips.smart.luncherwidget.provider.DeviceWidgetProvider,true,true,,,,(default),,,,1,android.appwidget.action.APPWIDGET_UPDATE; com.smile.ai.widget_action_grid_click; com.smile.ai.widget_action_start_app,,,,
+activity,com.thingclips.smart.speech.activity.AssisantMainActivity,true,true,,,,(default),,,,0,,,,,
+receiver,com.thingclips.smart.speech.shortcut.SpeechReceiver,true,true,,,,(default),,,,0,,,,,
+activity,com.thingclips.smart.netdiagnosis.NetDiagnosisModuleEntrance,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,module.entrance,netdiagnosis,
+service,com.thingclips.smart.messagepush.service.notify.SystemNotifyService,true,true,android.permission.BIND_NOTIFICATION_LISTENER_SERVICE,,,true,,,,1,android.service.notification.NotificationListenerService,,,,
+activity,com.thingclips.smart.activator.matter.ui.ui.MatterDeviceGuideActivity,true,true,,,,(default),,,,1,com.google.android.gms.home.matter.ACTION_COMMISSION_DEVICE,android.intent.category.DEFAULT,,,
+activity,com.thingclips.smart.activator.home.entrance.activity.NFCGuideActivity,true,true,,,,(default),,,,1,android.nfc.action.NDEF_DISCOVERED,android.intent.category.DEFAULT,https,,
+activity,com.thingclips.smart.message.base.activity.line.LineNotifyActivity,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,smileai,com.smile.ai,/path/lineNotify
+service,com.google.android.play.core.assetpacks.AssetPackExtractionService,true,true,,,,false,,,,0,,,,,
+activity,com.amazon.identity.auth.device.workflow.WorkflowActivity,true,true,,,,(default),,,,1,android.intent.action.VIEW,android.intent.category.BROWSABLE; android.intent.category.DEFAULT,amzn,com.smile.ai,
+service,com.thingclips.smart.rnplugin.trcthealthwatchmanager.MediaCaptureService,true,true,,,,true,,,0x00000020,0,,,,,
+receiver,com.thingclips.smart.rnplugin.trctlocalalarmmanager.alarm.receiver.LocalAlarmReceiver,true,true,,,,(default),:alarm,,,1,android.intent.action.NOTIFY,,,,
